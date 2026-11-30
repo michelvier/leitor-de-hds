@@ -1,0 +1,452 @@
+LEITOR DE HDs · v2.5 · THE YOUTH
+Programa para Windows e para Mac. Não precisa instalar nada.
+  Windows: Leitor de HDs v2.5 (Windows).exe
+  Mac:     Leitor de HDs v2.5 (Mac).zip  ->  Leitor de HDs v2.5 (aplicativo)
+Abre uma janela só, com o ícone da The Youth, sem janela de texto junto.
+
+
+O QUE ELE FAZ
+A janela tem cinco partes, na coluna da esquerda:
+- LER DISCOS: mostra as torres e os SSDs ligados, lê os que você marcar e manda
+  o resultado para a planilha. Torre que já foi lida antes é lida de novo
+  sozinha quando é ligada.
+- PROCURAR E COPIAR: acha em que torre está o bruto de cada clipe de um pedido
+  e copia para um SSD, com as mesmas pastas da torre.
+- JOBS DAS TORRES: os jobs de cada torre, direto da aba JOBS da planilha.
+- CATÁLOGO: na estação, o banco de dados com todas as leituras.
+- ETIQUETAS: gera as etiquetas das torres para imprimir.
+
+NAS TORRES ELE SÓ LÊ. Não apaga, não move, não renomeia e não grava nada
+nelas. Só grava fora da própria pasta quando você pede a cópia de arquivos
+para um SSD, e só nesse SSD, sem escrever por cima de nada. E só muda arquivo
+de lugar quando você pede para arrumar a pasta de um pedido, e só dentro
+dessa pasta, no SSD. O leitor não apaga nada, em disco nenhum.
+
+Ler um disco é olhar os nomes, os tamanhos e as datas dos arquivos, como o
+Finder e o Explorador de Arquivos fazem. O leitor não abre os arquivos do
+acervo. Por isso uma torre cheia leva de segundos a poucos minutos.
+
+
+COMO ABRIR
+
+Windows 10 ou 11
+  Dois cliques em "Leitor de HDs v2.5 (Windows).exe".
+  Se aparecer "O Windows protegeu o computador": clique em "Mais informações" e
+  depois em "Executar assim mesmo". O aviso aparece porque o programa não tem
+  assinatura.
+
+Mac (macOS 10.13 High Sierra ou mais novo)
+  Passo a passo em INSTALAR_NO_MAC_v2.5.txt. Mac com chip Apple (M1 em diante)
+  pode usar o "(Mac com chip Apple).zip", que dispensa o Rosetta.
+
+Para fechar o leitor, feche a janela ou clique em "Fechar o leitor". Se uma
+leitura ou uma cópia estiver em andamento, ele termina antes de fechar.
+Abrir o programa de novo com ele já aberto só traz a janela de volta.
+
+
+COMO LER (à mão)
+1. Ligue as torres e os SSDs. Eles aparecem sozinhos na janela em alguns
+   segundos (o botão "Atualizar" continua lá, se precisar).
+2. Marque os discos que quer ler. Nada vem marcado sozinho, e o disco do próprio
+   computador nunca aparece.
+3. Em cada disco marcado, escreva o código dele, como está na planilha:
+   T77 para a torre 77, W6 para o SSD W 06. Pelo código o leitor já sabe se é
+   torre (Cold) ou SSD (Hot). Disco que já foi lido vem com o código preenchido.
+4. Clique em "Ler os marcados". No fim, a planilha já está atualizada.
+
+
+LEITURA AUTOMÁTICA (desde a v2.1)
+Torre que já foi lida antes é lida de novo sozinha, sem ninguém clicar em
+nada. Assim a planilha e o banco ficam com o que a torre tinha na última vez
+em que foi ligada.
+
+Quando o leitor lê sozinho:
+- a torre acabou de ser ligada (uns 10 a 15 segundos depois de aparecer);
+- a torre continua ligada, o espaço livre dela mudou e depois ficou 3 minutos
+  parado (alguém copiou ou apagou coisas pelo Finder). Assim a leitura pega o
+  que mudou antes de a torre ser desligada. No máximo uma vez a cada 10 minutos;
+- o leitor foi aberto com a torre já ligada e o espaço livre não é o da última
+  leitura.
+A mesma torre não é lida sozinha duas vezes em menos de 10 minutos, nem
+desligando e ligando de novo.
+
+O que ele não lê sozinho, de propósito:
+- disco que nunca foi lido (a primeira leitura é sempre sua, com o código);
+- SSD e cartão;
+- torre cujo código foi dado depois a outro disco, ou com outra capacidade;
+- disco que já foi lido com dois códigos diferentes (trocou de código, ou é um
+  clone de outro, que leva o mesmo ID). Na dúvida, o leitor não lê sozinho.
+
+Como ele sabe qual torre é: pelo ID do volume, que fica gravado no próprio
+disco e é anotado em toda leitura (coluna ID DO VOLUME da aba LEITURAS). Uma
+torre lida em qualquer computador ligado à mesma planilha é reconhecida nos
+outros. O número de série da caixa não entra nisso: numa caixa ou dock ele é
+igual para todo HD que passar por ela. O Mac e o Windows dão IDs diferentes ao
+mesmo disco: a primeira leitura em cada sistema é à mão.
+
+Se nada mudou desde a leitura anterior (mesmos arquivos, tamanhos e datas, e o
+mesmo espaço livre), a planilha não recebe nada: ela já está certa. O
+resultado mostra "Nada mudou desde a leitura de ..." e fica guardado um
+registro pequeno de que a torre foi conferida naquele dia.
+Se mudou, é uma leitura como qualquer outra: vai para a planilha, para o
+índice e para o banco.
+
+A leitura automática espera a leitura ou a cópia que estiver em andamento
+acabar. "Parar" funciona igual. Para desligar: em "Discos ligados", desmarque
+"Ler sozinho as torres já lidas antes, quando forem ligadas".
+- Se a torre for desligada no meio da leitura automática, essa leitura é
+  descartada: nada é guardado nem enviado.
+- Se a leitura automática de uma torre ficar incompleta duas vezes seguidas
+  (pasta que não abre, disco ou cabo falhando), ela é suspensa para aquela
+  torre e o leitor avisa. Uma leitura sem erro, à mão, libera de novo.
+
+NA ESTAÇÃO, com a leitura automática ligada, fechar a janela não encerra o
+leitor: ele continua rodando e lê as torres que forem ligadas. O ícone fica no
+Dock; clicar nele traz a janela de volta. Para encerrar de verdade: "Fechar o
+leitor", na janela, ou Encerrar, no ícone do Dock.
+
+
+O QUE MUDOU DESDE A ÚLTIMA LEITURA (desde a v2.1)
+Quando o disco já tem uma leitura guardada neste computador, a leitura nova é
+comparada com ela, arquivo por arquivo, pelo caminho, tamanho e data. O
+resultado mostra quantos arquivos entraram, saíram, foram trocados (mesmo
+caminho, outro tamanho ou outra data) e mudaram de pasta. A mesma frase vai
+para a coluna OBS da leitura, na aba LEITURAS.
+Numa torre, arquivo que saiu vira um aviso em vermelho, com os nomes: nada
+deveria sumir de uma torre sem alguém saber.
+Se a leitura ficar incompleta (alguma pasta não abriu), o leitor não diz que
+arquivo saiu: o que ele não conseguiu ler não conta como saída, nem na janela
+nem no banco.
+
+
+TESTE DE LEITURA (opcional, disco por disco)
+No resultado de cada disco há "testar a leitura de cada arquivo". Ele abre e
+lê cada arquivo do começo ao fim e avisa quais não conseguiu ler. Demora o
+tempo de copiar o disco inteiro: num SSD, minutos; numa torre cheia, muitas
+horas. Ele nunca roda sozinho e não acrescenta nada ao catálogo. Serve para um
+disco suspeito, ou antes de apagar a única outra cópia de um job.
+"Parar o teste" interrompe só o teste: a leitura do disco continua valendo.
+O teste acha arquivo que não dá para ler. Ele não garante que o disco está bom.
+
+
+O QUE VAI PARA A PLANILHA
+- Aba LEITURAS: uma linha para o disco inteiro e uma para cada primeira pasta
+  (as pastas que aparecem quando você abre o disco; em geral, uma por job).
+- Aba LEITURAS DETALHE (se existir): as pastas do 2º e do 3º nível.
+- Aba CONFERÊNCIA (se existir, junto com a aba JOBS): os jobs anotados de cada
+  torre ao lado das pastas achadas nela.
+- Aba COLD TORRES: o ESPAÇO LIVRE da torre lida (a linha do mesmo número) e a
+  ordem das linhas, com mais espaço livre primeiro.
+- Aba SSDS WORKING STATUS: SSD lido e vazio passa a LIVRE na coluna STATUS, a
+  não ser que esteja EM USO ou DEFEITO (aí o leitor só avisa).
+- Aba JOBS: os jobs que você acrescentar ou remover pela janela.
+O leitor não mexe em JOB, RESPONSÁVEL nem em mais nada, não apaga nada e não
+cria linha para disco novo: a torre ou o SSD precisa já estar na planilha.
+A lista de todos os arquivos de cada disco vai para outra planilha, o ÍNDICE
+DE ARQUIVOS (o link dela fica na aba ÍNDICES).
+
+
+JOBS DE CADA TORRE
+Na parte "Jobs das torres" (aparece com a planilha ligada) já vem a lista da
+torre ligada. Para ver outra, escreva o código e clique em "Ver".
+- Acrescentar: escreva o ano (pode ficar em branco) e o nome do job e clique
+  em "Acrescentar". Vira uma linha nova na aba JOBS.
+- Remover: clique em "remover" e depois em "confirmar". Nada é apagado: o job
+  sai da lista da torre e a linha fica na aba JOBS, com a data em SAIU EM.
+- Depois de ler uma torre, o leitor mostra as pastas dela que não parecem estar
+  na lista. É só sugestão: ele nunca acrescenta job sozinho. Cada pasta
+  sugerida já vem com o ano: o da pasta de ano em que ela está (2020/NOME DO
+  JOB), o que está escrito no nome (NOME DO JOB 2025) ou, sem isso, o ano em
+  que está a maior parte dos arquivos. "usar o nome" põe o nome e o ano nos
+  campos, para ajustar; "acrescentar" grava direto.
+
+
+PROCURAR E COPIAR
+O pedido da pós costuma ser a lista de mídia do Avid: cada linha é um arquivo
+de "Avid MediaFiles" ou de uma pasta de transcodes. Esses arquivos não são o
+bruto. Desde a v2.3, o leitor procura o BRUTO de cada clipe: o original de
+câmera.
+
+Procurar
+- Cole o pedido (um arquivo por linha; pode colar o caminho inteiro ou as
+  linhas da planilha de mídias) e clique em "Procurar nas torres". A caixinha
+  "procurar o bruto de cada clipe" já vem marcada.
+- Como o leitor acha o bruto: pega o nome do clipe (o nome do arquivo sem a
+  extensão e sem a trilha de áudio "_A01") e procura um arquivo com esse nome,
+  de qualquer extensão, numa pasta de bruto. Se o clipe é uma pasta inteira
+  (sequência de DNG, segmentos de R3D), vai a pasta inteira.
+- Pasta de bruto é a que tem no caminho uma das palavras da lista "o que o
+  leitor trata como bruto": OCF, OAF, RAW, BRUTO, SOURCE FOOTAGE, RIP FOOTAGE,
+  CAMERA, MAKINGOF, SOM DIRETO, INGEST. Nunca é bruto o que está em
+  Avid MediaFiles, TRANSCODE, PROXY, PROXIES, DAILIES, FRAMES, REPORT,
+  BOLETIM, TO COLOR e CONSOLIDATED (desde a v2.5: o que vai para a cor é o
+  bruto cortado). As duas listas podem ser mudadas na janela (uma palavra do nome da
+  pasta, ou um caminho com a torre na frente) e ficam guardadas no computador.
+- Só nas pastas do job (desde a v2.5): arquivo de mesmo nome em outro job,
+  de outro cliente, nunca entra. Com "Onde procurar" vazio, o leitor
+  descobre as pastas do job pelo próprio pedido: a torre e a primeira pasta
+  de cada bruto de nome único (A014C002_260511_RO58) e de cada arquivo achado
+  no caminho pedido. Ele mostra essas pastas no alto do resultado e procura
+  só nelas. O mesmo nome achado fora delas aparece em cinza ("mesmo nome
+  fora das pastas do job, não entra"), com o botão "é do mesmo job". Use o
+  botão só se a pasta for mesmo do job: a busca é refeita incluindo ela.
+  Com "Onde procurar" preenchido, vale só o que estiver escrito ali.
+- Nome que é só um contador da câmera (C0038.MP4) se repete a cada dia: vale
+  o do dia que está no caminho do pedido. Se o pedido não diz o dia, o leitor
+  mostra as opções e não escolhe sozinho. Escreva em "Onde procurar" a torre
+  ou a pasta (ex.: T074/NOME_DO_JOB/02_FOOTAGE), ou marque, na cópia, para
+  levar todos.
+- Nome que já é único (A001C003_250101_R1AB) e aparece em mais de um tamanho
+  dentro das pastas de bruto: vai o mais pesado.
+- O resultado vem separado: os brutos que vão; os arquivos do próprio pedido
+  que vão (um áudio, uma arte: o pedido aponta para o arquivo de verdade); os
+  clipes sem bruto cujo nome aparece em outra pasta; os que só existem como
+  mídia do Avid, transcode ou proxy; e os não achados.
+- Clipe sem bruto cujo nome aparece em outra pasta: o leitor mostra as
+  pastas, da mais pesada para a mais leve. Se uma delas guarda o original,
+  clique em "é pasta de bruto" e a busca é refeita.
+- Desmarcando a caixinha, a busca é pelo nome do arquivo, como até a v2.2:
+  quando o mesmo nome existe em tamanhos diferentes, vai o mais pesado.
+
+Conferir por dentro das pastas (desde a v2.4)
+- Abaixo do resultado fica a árvore das torres lidas: torre, pasta, subpasta,
+  arquivo, cada linha com uma caixinha. O que o pedido achou já vem marcado.
+  Abra as pastas e marque ou desmarque o que quiser. A cópia leva exatamente
+  o que estiver marcado.
+- Cada pasta mostra quanto dela está marcado ("38 de 412 arquivos · 96 GB de
+  1,2 TB"). A caixinha de uma pasta marca ou desmarca tudo o que há dentro.
+- Sem pedido colado, a árvore abre desmarcada: dá para montar o lote só pelas
+  caixinhas.
+- No alto fica a conta: quantos arquivos e quanto pesam, quantos vieram do
+  pedido, quantos foram marcados à mão, quantos do pedido foram desmarcados,
+  de que torres saem e se cabe no SSD escolhido.
+- Cada arquivo diz de onde veio a marca: "do pedido", "à mão" ou "do pedido,
+  desmarcado". Quando o mesmo arquivo existe em mais de uma torre, o pedido
+  marca um lugar só (uma torre ligada, se houver) e os outros lugares avisam
+  "o pedido marcou este arquivo na T0xx".
+- Avisos da conta: clipe que é uma pasta inteira (DNG, R3D) marcado pela
+  metade; arquivos marcados que estão em torre desligada; dois arquivos
+  marcados com o mesmo nome e o mesmo tamanho (vão os dois, cada um na pasta
+  dele: se for repetido, desmarque um).
+- As pastas que nunca são bruto (Avid MediaFiles, proxies) aparecem apagadas,
+  mas podem ser marcadas: a decisão é sua.
+- Procurar de novo não desfaz o que foi marcado ou desmarcado à mão. "voltar
+  ao que o pedido marcou" desfaz; "desmarcar tudo" limpa.
+- Navegar pela árvore não toca nos discos: ela vem da última leitura de cada
+  torre. Por isso dá para conferir com a torre desligada; para copiar, ela
+  precisa estar ligada.
+
+Copiar
+- Ligue a(s) torre(s) e o SSD, escolha o SSD e a pasta e clique em "Copiar
+  para o SSD". Cada arquivo vai para a mesma pasta que tinha na torre:
+  <pasta do pedido>/<torre>/<caminho na torre>. No Mac, quem copia é o Finder.
+  Nada é escrito por cima no SSD, e no fim fica um relatório da cópia na pasta.
+  O relatório lista à parte o que foi marcado à mão e o que era do pedido e
+  foi desmarcado.
+- Na busca pelo bruto, o que já está no SSD no lugar espelhado dele, com o
+  tamanho certo, não é copiado de novo. Na busca por nome, vale o que está em
+  qualquer subpasta da pasta do pedido, com o mesmo nome e o mesmo tamanho.
+- Entrega em mais de um SSD: leia o primeiro SSD (em Ler discos) e, na cópia
+  para o segundo, escreva o código dele em "Já está em outro SSD". O leitor
+  pula o que a última leitura daquele SSD mostra. Leia o SSD logo antes: o que
+  vale é a última leitura.
+
+Conferir e arrumar
+- "Conferir o que já está nessa pasta" diz, clipe por clipe, se o bruto está
+  inteiro no SSD e de que torre vem o que falta. Não copia nada.
+- "Arrumar essa pasta" serve para uma pasta copiada do jeito antigo (tudo
+  junto, com mídia do Avid no meio). Cada arquivo que veio de torre vai para
+  a pasta espelhada (<torre>/<caminho na torre>); o que é mídia derivada vai
+  para a pasta "_nao e bruto", separada em "1 - tem bruto nas torres lidas" e
+  "2 - sem bruto achado nas torres lidas"; o que o leitor não reconhece (não
+  veio de torre lida, tem outro tamanho) fica onde está.
+  O leitor mostra antes o que vai mudar e só continua com o seu sim. Ele só
+  muda arquivos de lugar, dentro da pasta do pedido, no SSD: não apaga nada e
+  não escreve por cima. No fim fica um relatório na pasta. Só arruma pasta
+  que ele mesmo copiou (que tem relatório de cópia dele) e nunca numa torre.
+  Apagar a pasta "_nao e bruto" depois é decisão sua, pelo Finder.
+
+A busca em todas as torres só funciona na estação, que tem o banco. Nos
+outros computadores, o leitor procura nas leituras feitas neles.
+Só entram na busca, arquivo por arquivo, os discos lidos a partir da v0.28. As
+torres lidas antes entram só com o nome das pastas e aparecem como "reler" no
+Catálogo, até serem lidas de novo.
+
+
+SEM PLANILHA, SEM INTERNET: NADA SE PERDE
+Toda leitura é guardada em arquivo no computador antes de qualquer envio. Se na
+hora não havia planilha ligada, internet ou robô, a janela mostra "N leituras
+guardadas ainda fora da planilha". Quando a planilha estiver ligada, clique em
+"enviar agora": vão todas de uma vez, da mais antiga para a mais nova, e a
+planilha nunca recebe a mesma leitura duas vezes.
+
+
+O QUE CADA LEITURA GUARDA (leitura completa, desde a v2.0)
+Para não ser preciso ler as torres de novo mais tarde, o arquivo de cada
+leitura guarda mais do que vai para a planilha, sem demorar mais:
+- a árvore de pastas até o terceiro nível, com tamanho, quantidade de
+  arquivos, datas e a "impressão" de cada pasta (duas pastas com a mesma
+  impressão têm os mesmos arquivos, pelos nomes e tamanhos);
+- a lista de todos os arquivos: caminho, tamanho, data de modificação, data de
+  criação e, no Mac, o espaço que cada um ocupa no disco e se o mesmo arquivo
+  aparece em mais de um lugar;
+- as pastas vazias e os atalhos (que ficam fora da conta), com o lugar de cada
+  um;
+- a lista inteira do que não deu para ler (na planilha, a OBS mostra só os
+  cinco primeiros);
+- qual computador leu, com que sistema, e quanto tempo levou;
+- no Mac, o número de série e a velocidade da ligação USB do aparelho;
+- o que mudou desde a leitura anterior;
+- os arquivos MHL que já estão no disco. O MHL é a lista que os programas de
+  descarga de set gravam junto do material, com o hash de cada arquivo (a
+  "impressão digital" do conteúdo). O leitor lê esses arquivos (só eles) e
+  guarda o hash de cada arquivo que continua no mesmo lugar e com o mesmo
+  tamanho. É o que vai permitir, mais tarde, apontar duplicados com certeza
+  sem ler a torre inteira.
+
+
+A ESTAÇÃO E O BANCO DE DADOS
+A estação é o computador que fica sempre ligado na produtora. Só ela guarda o
+banco de dados (BKP-THE-YOUTH/banco/catalogo_v2.sqlite), com todos os arquivos
+de todos os discos lidos, em qualquer computador. Para fazer de um computador
+a estação: aba Catálogo > "Este computador é a estação".
+- As leituras feitas nos outros computadores chegam à estação sozinhas, pela
+  planilha TRANSPORTE DE LEITURAS (o link fica na aba ÍNDICES, célula C2). A
+  estação olha de 5 em 5 minutos e confere cada arquivo que chega.
+- O banco guarda o histórico: cada leitura de cada disco e o que mudou entre
+  uma e outra (o que entrou, o que saiu, o que foi trocado, o que só mudou de
+  pasta). Ele é montado a partir das leituras guardadas e pode ser refeito a
+  qualquer momento: a fonte são as leituras, que nunca são alteradas.
+- Cópias do banco: na aba Catálogo, marque os discos internos que guardam uma
+  cópia inteira. Em cada um fica a pasta "BKP-THE-YOUTH (copia do banco)" com
+  duas cópias (A e B), conferidas pelo conteúdo. Só discos internos do próprio
+  computador; nunca torres nem SSDs.
+- Cópia das leituras (desde a v2.2): a mesma pasta guarda uma cópia de todas
+  as leituras, as da estação e as que chegaram de outros computadores, cada
+  arquivo conferido pelo conteúdo. As leituras são a fonte de tudo (o banco é
+  refeito a partir delas). A cópia só cresce: o leitor nunca tira dela uma
+  leitura. O Catálogo mostra, em cada disco, quantas já foram copiadas.
+- O Catálogo mostra os totais, o espaço livre de cada disco e os prováveis
+  duplicados (mesmo nome e tamanho, 100 MB ou mais). O leitor só aponta: ele
+  nunca apaga nada.
+
+
+LIGAR O COMPUTADOR À PLANILHA (uma vez por computador)
+O leitor escreve na planilha em nome de um "robô" do Google (conta de serviço).
+O robô é criado uma vez só: passo a passo em CRIAR_O_ROBO_v2.5.txt.
+Em cada computador:
+1. Coloque a chave do robô (chave-leitor-de-hds.json) na pasta BKP-THE-YOUTH,
+   dentro da sua pasta de usuário.
+2. Abra o leitor, cole o link da planilha no campo do alto da janela e clique
+   em "Ligar". (Para trocar de planilha depois: "trocar", ao lado do nome dela.)
+
+
+ONDE AS LEITURAS FICAM GUARDADAS
+Na pasta BKP-THE-YOUTH/leituras deste computador. Para a equipe toda guardar no
+mesmo lugar, dá para usar uma pasta do Google Drive ou do Dropbox: no pé da
+janela, clique em "trocar", cole o caminho da pasta e clique em "Usar".
+Ficam só no computador: a chave do robô e a ligação com a planilha. A chave dá
+acesso de edição à planilha, por isso não vai para a pasta compartilhada.
+Essa pasta é a fonte de tudo (o banco é refeito a partir dela). Na estação, o
+leitor guarda uma cópia dela nos discos internos marcados no Catálogo.
+
+
+VERSÃO NOVA
+As versões são publicadas em https://github.com/michelvier/leitor-de-hds
+No Mac, o leitor se atualiza sozinho ao abrir: se houver versão nova, ele
+baixa, instala ao lado da atual (em Aplicativos), abre a nova e fecha a
+antiga. Para pegar uma versão nova, feche o leitor e abra de novo (na estação,
+que fica sempre aberta, é preciso fazer isso quando aparecer a faixa amarela).
+No Windows, aparece uma faixa amarela no alto da janela: "Saiu a vX.Y do
+leitor. Baixar a versão nova". Feche o leitor, baixe pelo link e abra.
+Nos dois, as leituras, os códigos dos discos, a chave e a ligação com a
+planilha continuam.
+Para voltar a uma versão anterior: ela continua em Aplicativos (o leitor não
+apaga nada) e na pasta versoes do GitHub.
+
+
+SE DER ERRADO
+- O disco não aparece na lista: veja se ele aparece no Explorador de Arquivos
+  (no Mac, no Finder). Se aparece lá e não na lista, marque "Mostrar também os
+  discos de dentro do computador".
+- A torre foi ligada e não foi lida sozinha: ela nunca foi lida neste sistema
+  (Mac ou Windows), ou a caixinha da leitura automática está desmarcada, ou há
+  outra leitura ou cópia em andamento. Leia à mão: o código já vem preenchido.
+- O Mac diz que a torre não pode ser ejetada porque o Leitor de HDs está
+  usando: há uma leitura dela em andamento (pode ser a automática). Espere
+  acabar ou clique em "Parar", e ejete de novo.
+- Disco formatado para Mac não abre no Windows. Se o Windows oferecer para
+  FORMATAR o disco, NÃO ACEITE: formatar apaga tudo.
+- "A lista de discos mudou depois que você marcou": um disco foi ligado ou
+  desligado nesse meio tempo. Confira e clique de novo.
+- "não chegou à planilha": a leitura está guardada. Com a planilha ligada,
+  clique em "enviar agora".
+- "não está compartilhada com o robô": compartilhe a planilha com o e-mail do
+  robô (aparece na janela, com o botão "copiar") como Editor.
+- "Quota exceeded" ou "o Google limitou os pedidos": o leitor espera e tenta
+  de novo sozinho; se ainda assim não der, a leitura fica guardada.
+- A janela não abriu: depois de um minuto o leitor mostra um aviso com o
+  endereço. Copie esse endereço no navegador.
+
+
+SEGURANÇA DOS ARQUIVOS
+- Nos discos lidos, o leitor só lista as pastas e abre arquivos para ler: os
+  MHL, na leitura; cada arquivo, se você pedir o teste de leitura; e os
+  arquivos pedidos, na cópia para o SSD. O programa não tem nenhuma função de
+  apagar, mover, renomear, formatar, trocar data ou permissão de arquivo em
+  disco lido. Um teste automático confere isso a cada versão.
+- Ele só grava na pasta BKP-THE-YOUTH e na pasta de leituras que você escolher.
+  Recusa pasta que fique dentro de um disco externo, e o disco onde a pasta
+  de leituras está nunca aparece na lista para ser lido. As duas exceções,
+  sempre a seu pedido: a cópia de arquivos para um SSD (só cria arquivo novo)
+  e a cópia do banco e das leituras em disco interno da estação.
+- A única mudança de lugar que o leitor faz é a arrumação da pasta de um
+  pedido, no SSD, a seu pedido e depois de mostrar o que vai mudar: só dentro
+  dessa pasta, sem escrever por cima e sem apagar. Nunca numa torre.
+- A leitura automática só lê torre reconhecida com certeza (o ID do volume, o
+  código e a capacidade têm de bater). Na dúvida, não lê.
+- O único detalhe que o sistema do computador pode mudar sozinho ao ler é a
+  "data do último acesso" de um arquivo (em discos FAT/exFAT). O conteúdo, o
+  nome e a data de modificação não mudam.
+- Na planilha, o leitor só escreve o que está em "O QUE VAI PARA A PLANILHA".
+- Se o Windows oferecer para FORMATAR um disco, ou o Mac para "Inicializar",
+  isso vem do sistema, não do leitor. Não aceite.
+
+
+O QUE MUDOU EM CADA VERSÃO (da mais nova para a mais antiga)
+v2.5  Procurar e copiar só procura nas pastas do job do pedido: arquivo de
+      mesmo nome em outro job nunca entra. TO COLOR e CONSOLIDATED passam a
+      ser "nunca é bruto". Linha com o caminho de um bruto de nome repetido
+      (C0038.MP4) leva o arquivo desse caminho.
+v2.4  Árvore de pastas com caixinhas em Procurar e copiar: o pedido marca o
+      bruto sozinho e você confere por dentro das pastas, marca e desmarca
+      antes de copiar. Sem pedido, o lote pode ser montado só pelas caixinhas.
+v2.3  Procurar e copiar acha o bruto de cada clipe do pedido (o original de
+      câmera), e não a mídia do Avid com o mesmo nome. A cópia mantém as
+      pastas da torre. Entrega em mais de um SSD. Conferência pelo bruto e
+      arrumação da pasta de um pedido já copiado.
+v2.2  Na estação, cópia de todas as leituras nos discos internos, junto da
+      cópia do banco.
+v2.1  Leitura automática das torres já lidas, quando são ligadas. A lista de
+      discos se atualiza sozinha. Cada leitura mostra o que mudou desde a
+      anterior e avisa quando um arquivo sai de uma torre. Na estação, fechar
+      a janela não encerra o leitor.
+v2.0  Leitura completa (data de criação, pastas vazias, atalhos, lista inteira
+      de erros, computador e duração, USB no Mac, hashes dos arquivos MHL) e
+      banco de dados com histórico (catalogo_v2.sqlite).
+v1.10 Jobs das torres: o ano da pasta já vem preenchido; botão "acrescentar".
+v1.9  Várias cópias para SSD ao mesmo tempo.
+v1.7  Cópia de todas as versões diferentes de cada nome.
+v1.6  A cópia olha o que já está no SSD; troca de versão mais leve.
+v1.5  Leituras de qualquer computador chegam ao banco da estação.
+v1.4  Na cópia, vale a versão mais pesada.
+v1.3  Conferir o que já está na pasta do SSD.
+v1.2  O caminho pedido escolhe a versão quando o nome se repete.
+v1.1  O banco fica só na estação, com cópias nos discos internos.
+v1.0  Janela própria no Mac, banco de dados, Catálogo e Etiquetas.
+v0.32 No Mac, a cópia para o SSD é feita pelo Finder.
+v0.30 Índice de arquivos na nuvem.
+v0.29 No Mac, o leitor se atualiza sozinho ao abrir.
+v0.28 Lista de todos os arquivos de cada disco e busca por nome.
+v0.20 Leituras guardadas vão depois para a planilha; Mac antigo (10.13).
+v0.19 Leitura rápida (só nomes, tamanhos e datas); teste de leitura opcional.
