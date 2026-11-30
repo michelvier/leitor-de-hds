@@ -1,7 +1,7 @@
 {
-  "versao": "2.2",
-  "windows": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v2.2/Leitor%20de%20HDs%20v2.2%20(Windows).exe",
-  "mac": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v2.2/Leitor%20de%20HDs%20v2.2%20(Mac).zip",
-  "mac_apple": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v2.2/Leitor%20de%20HDs%20v2.2%20(Mac%20com%20chip%20Apple).zip",
+  "versao": "2.3",
+  "windows": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Windows).exe",
+  "mac": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Mac).zip",
+  "mac_apple": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Mac%20com%20chip%20Apple).zip",
   "pagina": "https://github.com/michelvier/leitor-de-hds"
 }

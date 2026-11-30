@@ -3,20 +3,21 @@
 Programa que lê as torres e os SSDs da The Youth e manda o resultado para a planilha de controle.
 Nas torres ele **só lê**: não apaga, não move, não renomeia e não grava nada nelas.
 Ele só grava fora da própria pasta quando alguém pede a cópia de arquivos para um SSD, e só nesse SSD.
+E só muda arquivo de lugar quando alguém pede para arrumar a pasta de um pedido, só dentro dessa pasta, no SSD. Ele não apaga nada.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v2.2**
+Última versão: **v2.3**
 
-- Windows 10 ou 11: [Leitor de HDs v2.2 (Windows).exe](versoes/v2.2/Leitor%20de%20HDs%20v2.2%20(Windows).exe)
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v2.2 (Mac).zip](versoes/v2.2/Leitor%20de%20HDs%20v2.2%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v2.2 (Mac com chip Apple).zip](versoes/v2.2/Leitor%20de%20HDs%20v2.2%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Leitor de HDs v2.3 (Windows).exe](versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Windows).exe)
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v2.3 (Mac).zip](versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v2.3 (Mac com chip Apple).zip](versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v2.2](versoes/v2.2)):
+Textos da versão, na mesma pasta ([versoes/v2.3](versoes/v2.3)):
 
 - `LEIA-ME`: como usar, o que vai para a planilha e o que mudou em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
