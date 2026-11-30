@@ -1,26 +1,28 @@
 # Leitor de HDs · The Youth
 
 Programa que lê as torres e os SSDs da The Youth e manda o resultado para a planilha de controle.
-Ele **só lê**: não apaga, não move, não renomeia e não grava nada nos discos.
+As torres **só são lidas**: o programa não apaga, não move, não renomeia e não grava nada nelas.
+Ele só grava fora da própria pasta quando alguém pede a cópia de arquivos para um SSD, e só nesse SSD.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v1.9**
+Última versão: **v1.10**
 
-- Windows 10 ou 11: [Leitor de HDs v1.9 (Windows).exe](versoes/v1.9/Leitor%20de%20HDs%20v1.9%20(Windows).exe)
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v1.9 (Mac).zip](versoes/v1.9/Leitor%20de%20HDs%20v1.9%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v1.9 (Mac com chip Apple).zip](versoes/v1.9/Leitor%20de%20HDs%20v1.9%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Leitor de HDs v1.10 (Windows).exe](versoes/v1.10/Leitor%20de%20HDs%20v1.10%20(Windows).exe)
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v1.10 (Mac).zip](versoes/v1.10/Leitor%20de%20HDs%20v1.10%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v1.10 (Mac com chip Apple).zip](versoes/v1.10/Leitor%20de%20HDs%20v1.10%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v1.9](versoes/v1.9)):
+Textos da versão, na mesma pasta ([versoes/v1.10](versoes/v1.10)):
 
 - `LEIA-ME`: como usar
 - `INSTALAR_NO_MAC`: instalação passo a passo
-- `CRIAR_O_ROBO`: criar o robô do Google (uma vez, com a conta da The Youth)
+- `CRIAR_O_ROBO`: criar o robô do Google (uma vez)
 
 ## Versão nova
 
-O programa avisa sozinho quando sai uma versão nova aqui (ele lê o `versao.json`), com uma faixa amarela no alto da janela e o link para baixar. Ele não se troca sozinho.
+No Mac, o programa se atualiza sozinho ao abrir: ele lê o `versao.json` daqui, baixa a versão nova e abre nela.
+No Windows, ele avisa com uma faixa amarela no alto da janela e o link para baixar; é preciso trocar o programa à mão.
