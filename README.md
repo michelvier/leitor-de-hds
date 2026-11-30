@@ -9,15 +9,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v2.3**
+Última versão: **v2.4**
 
-- Windows 10 ou 11: [Leitor de HDs v2.3 (Windows).exe](versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Windows).exe)
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v2.3 (Mac).zip](versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v2.3 (Mac com chip Apple).zip](versoes/v2.3/Leitor%20de%20HDs%20v2.3%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Leitor de HDs v2.4 (Windows).exe](versoes/v2.4/Leitor%20de%20HDs%20v2.4%20(Windows).exe)
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v2.4 (Mac).zip](versoes/v2.4/Leitor%20de%20HDs%20v2.4%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v2.4 (Mac com chip Apple).zip](versoes/v2.4/Leitor%20de%20HDs%20v2.4%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v2.3](versoes/v2.3)):
+Textos da versão, na mesma pasta ([versoes/v2.4](versoes/v2.4)):
 
 - `LEIA-ME`: como usar, o que vai para a planilha e o que mudou em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
