@@ -99,7 +99,7 @@ coluna PROJETOS da COLD TORRES, só para ver.
 - Depois de ler uma torre, o leitor mostra as pastas dela que não parecem estar
   na lista. É só sugestão: ele nunca acrescenta job sozinho.
 - Cada pasta sugerida já vem com o ano: o da pasta de ano em que ela está
-  (2020/COPEL), o que está escrito no nome (DORITOS 2025) ou, sem isso, o ano
+  (2020/NOME DO JOB), o que está escrito no nome (NOME DO JOB 2025) ou, sem isso, o ano
   em que está a maior parte dos arquivos. "usar o nome" põe o nome e o ano nos
   campos, para ajustar; "acrescentar" grava direto. Trocar o ano é opcional.
 A aba JOBS tem um job por linha: TORRE, ANO, JOB, ENTROU EM, SAIU EM, ORIGEM.
