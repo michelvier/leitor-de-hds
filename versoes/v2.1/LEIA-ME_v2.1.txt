@@ -71,7 +71,9 @@ desligando e ligando de novo.
 O que ele não lê sozinho, de propósito:
 - disco que nunca foi lido (a primeira leitura é sempre sua, com o código);
 - SSD e cartão;
-- torre cujo código foi dado depois a outro disco, ou com outra capacidade.
+- torre cujo código foi dado depois a outro disco, ou com outra capacidade;
+- disco que já foi lido com dois códigos diferentes (trocou de código, ou é um
+  clone de outro, que leva o mesmo ID). Na dúvida, o leitor não lê sozinho.
 
 Como ele sabe qual torre é: pelo ID do volume, que fica gravado no próprio
 disco e é anotado em toda leitura (coluna ID DO VOLUME da aba LEITURAS). Uma
