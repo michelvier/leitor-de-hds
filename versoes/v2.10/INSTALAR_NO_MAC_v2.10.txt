@@ -1,0 +1,141 @@
+INSTALAR O LEITOR DE HDs NO MAC · v2.10 · THE YOUTH
+Uma vez por computador, uns 10 minutos. Como usar: LEIA-ME_v2.10.txt.
+
+O QUE VOCÊ PRECISA
+- O arquivo "Leitor de HDs v2.10 (Mac).zip", baixado de
+  https://github.com/michelvier/leitor-de-hds (pasta versoes)
+- O robô da The Youth e a chave dele (chave-leitor-de-hds.json). Se ainda não
+  existem, crie antes, com a conta Google da produtora: passo a passo em
+  CRIAR_O_ROBO_v2.10.txt. A chave funciona como senha: não deixe em pasta
+  compartilhada, e-mail nem chat.
+- O link da planilha que vai receber as leituras.
+
+Funciona em macOS 10.13 (High Sierra) ou mais novo. Mac com chip Apple (M1 em
+diante): pode usar o "(Mac com chip Apple).zip". Para ver a versão do Mac:
+menu da maçã > Sobre Este Mac.
+
+
+1. INSTALAR O PROGRAMA
+Jeito mais rápido (sem o aviso de segurança do Mac): abra o Terminal
+(Cmd + Espaço, escreva Terminal, Enter), cole a linha abaixo inteira e dê Enter.
+Ela baixa, coloca em Aplicativos e abre:
+
+curl -L -o /tmp/leitor.zip "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v2.10/Leitor%20de%20HDs%20v2.10%20(Mac).zip" && ditto -xk /tmp/leitor.zip /Applications && open "/Applications/Leitor de HDs v2.10.app"
+
+Ou, pelo navegador:
+1. Baixe o "Leitor de HDs v2.10 (Mac).zip" e dê dois cliques nele. Sai o
+   aplicativo "Leitor de HDs v2.10", com o ícone da The Youth.
+2. Arraste o aplicativo para a pasta Aplicativos.
+3. Primeira vez: o Mac recusa abrir, porque o programa não é da App Store.
+   - Clique com o botão direito no aplicativo > Abrir > Abrir.
+   - Se não aparecer a opção (macOS 15): tente abrir uma vez, depois vá em
+     Ajustes do Sistema > Privacidade e Segurança, desça até o aviso do
+     "Leitor de HDs" e clique em "Abrir Mesmo Assim". Confirme com a senha.
+   Isso só acontece na primeira vez.
+4. O leitor abre uma janela com a marca da The Youth no alto.
+   Feche a janela por enquanto.
+
+Quem já tem uma versão anterior instalada não precisa fazer nada disso: ao
+abrir, o leitor baixa a versão nova, instala ao lado da antiga e abre nela.
+
+
+2. COLOCAR A CHAVE DO ROBÔ
+1. No Finder, aperte Cmd + Shift + H (abre a sua pasta de usuário, a da
+   casinha).
+2. Ali já deve existir a pasta BKP-THE-YOUTH (o leitor cria quando abre pela
+   primeira vez). Se não existir, crie com esse nome, tudo em maiúsculas.
+3. Copie o arquivo chave-leitor-de-hds.json para dentro de BKP-THE-YOUTH.
+   O nome tem que ser exatamente esse.
+4. Abra o leitor de novo. No alto da janela aparece "Compartilhe a planilha
+   como Editor com o robô:" e o e-mail dele, com o botão "copiar".
+
+
+3. LIGAR À PLANILHA
+1. Na planilha: Compartilhar > cole o e-mail do robô (botão "copiar" na
+   janela do leitor; termina em .iam.gserviceaccount.com) > Editor >
+   desmarque "Notificar pessoas" > Compartilhar.
+2. Copie o link da planilha (o endereço do navegador, com a planilha aberta).
+3. Cole o link no campo do alto da janela do leitor e clique em "Ligar".
+   Aparece o nome da planilha com uma bolinha verde.
+   Se der erro:
+   - "não está compartilhada com o robô": refaça o passo 1 (como Editor).
+   - "não tem a aba LEITURAS": a planilha ainda não foi preparada para o
+     leitor (falta a aba LEITURAS, e a aba JOBS para os jobs).
+   - "não achei a planilha": confira o link.
+
+
+4. PRIMEIRA LEITURA (uma torre)
+1. Ligue a torre e espere ela aparecer no Finder. Em alguns segundos ela
+   aparece também na janela do leitor, num cartão.
+2. Se o Mac perguntar se o Leitor de HDs pode acessar volumes removíveis,
+   clique em OK.
+3. Marque a torre e escreva o código dela, como está na coluna Nº da COLD
+   TORRES: T77 para a torre 77. Aparece "TORRE · COLD" ao lado.
+4. Clique em "Ler os marcados". Leva de segundos a poucos minutos: o leitor
+   só olha nomes, tamanhos e datas. No fim, a planilha já recebeu a leitura
+   (aba LEITURAS) e o ESPAÇO LIVRE da torre.
+5. Não desligue a torre enquanto aparecer "Lendo".
+Daí em diante, essa torre é lida sozinha toda vez que for ligada neste Mac
+(veja "LEITURA AUTOMÁTICA" no LEIA-ME).
+
+
+5. SE ESTE MAC FOR A ESTAÇÃO
+A estação é o computador que fica sempre ligado na produtora e guarda o banco
+de dados. Só um computador é a estação.
+1. Na aba Catálogo, segure Option e clique no texto sobre o banco de dados.
+   Escreva ESTACAO no campo que aparece e confirme. (O caminho é escondido de
+   propósito: só um computador pode ser a estação.)
+2. Marque os discos internos que vão guardar uma cópia do banco. Os mesmos
+   discos guardam também uma cópia de todas as leituras (desde a v2.2).
+3. Deixe o leitor aberto. Com a leitura automática ligada, fechar a janela não
+   encerra o leitor: ele continua lendo as torres que forem ligadas, e o ícone
+   fica no Dock. Para encerrar de verdade: "Fechar o leitor", na janela, ou
+   botão direito no ícone do Dock > Encerrar.
+4. Ajustes do Sistema (Preferências do Sistema) > Economizador de Energia:
+   deixe o Mac sem dormir. Os discos podem dormir; o Mac não.
+5. Quando aparecer a faixa amarela de versão nova: encerre o leitor e abra de
+   novo. Ele se atualiza ao abrir.
+Na primeira vez que a estação abrir a v2.0 ou mais nova, o banco é montado de
+novo a partir das leituras guardadas (catalogo_v2.sqlite). Leva alguns
+minutos; a janela mostra "Atualizando o banco de dados". O banco anterior
+(catalogo_v1.sqlite) e as cópias dele ficam onde estão, sem serem tocados.
+
+
+NO MAC
+- Com o leitor aberto, o ícone da The Youth aparece no Dock. Clicar nele traz
+  a janela do leitor para a frente (ou abre de novo, se ela foi fechada).
+- Disco que não responde (com defeito, ou ainda acordando) não trava o
+  leitor: depois de 15 segundos ele fica fora da lista. Se um HD pisca e não
+  aparece nem no Finder, é o Mac que não está conseguindo montar o disco:
+  separe e anote. Se o Mac oferecer "Inicializar", NÃO ACEITE.
+- O Mac pergunta se quer usar cada torre no Time Machine: clique em
+  "Don't Use" (Não Usar). Nunca em "Use as Backup Disk".
+- Copiar para um SSD: quem copia é o Finder. Na primeira vez, o Mac pergunta
+  se o Leitor de HDs pode controlar o Finder: clique em OK. Se recusou sem
+  querer: Preferências do Sistema > Segurança e Privacidade > Privacidade >
+  Automação > Leitor de HDs > marcar Finder.
+- A versão antiga fica em Aplicativos depois de uma atualização (o leitor não
+  apaga nada). Pode jogar as antigas no Lixo quando quiser, ou guardar a
+  anterior por uns dias, para o caso de precisar voltar.
+
+
+SE ALGO NÃO FUNCIONAR NO DIA
+- Sem robô, sem planilha ou sem internet: leia os discos do mesmo jeito. Cada
+  leitura fica guardada no Mac (pasta BKP-THE-YOUTH/leituras) e a janela mostra
+  quantas estão fora da planilha. Depois, com a planilha ligada, "enviar agora"
+  manda todas.
+- A torre não aparece na lista: marque "Mostrar também os discos de dentro do
+  computador". Os discos das baias internas do Mac (ligação SATA) ficam
+  escondidos; uma torre ligada por dentro, numa baia, também.
+- "operation not permitted" ao ler: Ajustes do Sistema (Preferências do
+  Sistema) > Privacidade e Segurança > Acesso Total ao Disco > adicione o
+  Leitor de HDs e abra de novo.
+- A janela não abriu: espere um minuto; aparece um aviso com um endereço.
+  Copie o endereço no Safari ou no Chrome.
+- A versão nova não funcionou neste Mac: encerre o leitor e abra a versão
+  anterior, que continua em Aplicativos. Ela vai tentar se atualizar de novo
+  ao abrir; para ficar nela, abra sem internet e avise quem cuida do leitor.
+
+NAS TORRES O LEITOR SÓ LÊ. Ele não apaga, não move e não grava nada na torre.
+Se o Mac oferecer para "inicializar" ou formatar um disco, isso vem do macOS,
+não do leitor. NÃO ACEITE.
