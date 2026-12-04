@@ -14,21 +14,22 @@ Da v3.2 em diante, ele se atualiza sozinho também no Windows e com ele aberto: 
 Da v3.1 em diante, ele guarda também a duração, o timecode, o codec e os outros metadados de cada mídia, e o texto dos boletins de câmera em PDF (sem dado pessoal).
 Da v4.0 em diante, disco externo de 1 TB ou mais que ele não conhece é perguntado antes de qualquer leitura, e o disco que alguém marcou como pessoal num computador nunca é lido nele. A janela ganhou o visual Etiqueta (padrão) e o Simples, em claro e escuro, com a letra Inter (SIL Open Font License 1.1, licença na pasta da versão) dentro do programa.
 Da v4.1 em diante, ele é um aplicativo como os outros. No Windows vem com instalador: menu Iniciar, Configurações > Aplicativos > Aplicativos instalados e "Desinstalar", sem pedir administrador. A instalação e a desinstalação nunca mexem na pasta BKP-THE-YOUTH. No Mac, as versões antigas saem da pasta Aplicativos para uma pasta dentro da BKP-THE-YOUTH (nada é apagado), para ficar um ícone só.
+Da v4.2 em diante, ele respeita quem está usando o computador (modo cortesia, o padrão fora da estação): só lê sozinho uma torre conhecida quando ninguém mexe no mouse e no teclado há 2 minutos, e com prioridade baixa. Para isso ele só consulta o sistema (no Mac, os comandos `ioreg` e `pmset -g batt`); não lê nem grava nada nos discos. O que a pessoa pede à mão roda na hora.
 E guarda as leituras, cifradas, no cofre: uma pasta num SSD da equipe (nunca numa torre), criada com uma senha que não fica em arquivo nenhum. No cofre ele só cria arquivos novos, dentro da pasta do cofre, e nunca escreve por cima de nada. Cada computador só grava no cofre criado nele ou conferido nele com a senha.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v4.1**
+Última versão: **v4.2**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v4.1 (Windows).exe](versoes/v4.1/Instalar%20Leitor%20de%20HDs%20v4.1%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v4.1](versoes/v4.1))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v4.1 (Mac).zip](versoes/v4.1/Leitor%20de%20HDs%20v4.1%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v4.1 (Mac com chip Apple).zip](versoes/v4.1/Leitor%20de%20HDs%20v4.1%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v4.2 (Windows).exe](versoes/v4.2/Instalar%20Leitor%20de%20HDs%20v4.2%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v4.2](versoes/v4.2))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v4.2 (Mac).zip](versoes/v4.2/Leitor%20de%20HDs%20v4.2%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v4.2 (Mac com chip Apple).zip](versoes/v4.2/Leitor%20de%20HDs%20v4.2%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v4.1](versoes/v4.1)):
+Textos da versão, na mesma pasta ([versoes/v4.2](versoes/v4.2)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que vai para a planilha e o que mudou em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
