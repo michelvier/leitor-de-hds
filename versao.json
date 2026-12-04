@@ -1,7 +1,17 @@
 {
-  "versao": "3.1",
-  "windows": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v3.1/Leitor%20de%20HDs%20v3.1%20(Windows).exe",
-  "mac": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v3.1/Leitor%20de%20HDs%20v3.1%20(Mac).zip",
-  "mac_apple": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v3.1/Leitor%20de%20HDs%20v3.1%20(Mac%20com%20chip%20Apple).zip",
-  "pagina": "https://github.com/michelvier/leitor-de-hds"
+  "versao": "3.2",
+  "windows": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v3.2/Leitor%20de%20HDs%20v3.2%20(Windows).exe",
+  "mac": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v3.2/Leitor%20de%20HDs%20v3.2%20(Mac).zip",
+  "mac_apple": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v3.2/Leitor%20de%20HDs%20v3.2%20(Mac%20com%20chip%20Apple).zip",
+  "pagina": "https://github.com/michelvier/leitor-de-hds",
+  "sha256": {
+    "windows": "0f6ae3f8d7d38260a1257b64def8202b9ddd130b65d4e3cc7abf844a78334017",
+    "mac": "98930b30ac21ed43263a27fe3ec7efe3c8a8b2b3ca8165ab2c7b3f8e324aa974",
+    "mac_apple": "49ec9a85ea0c087e1bbdd82dd949d76cc3236fce534ba74c14a3233a49b72361"
+  },
+  "tamanho": {
+    "windows": 19176448,
+    "mac": 10606311,
+    "mac_apple": 10195629
+  }
 }
