@@ -18,6 +18,9 @@ A coluna da esquerda tem duas partes e a engrenagem:
   (modo cortesia ou dedicado ao leitor), a aparência da janela e as
   ferramentas de uso raro: Banco de dados e estação (antes, a aba Catálogo),
   Jobs das torres e Etiquetas.
+Desde a v4.2, a janela mostra só o essencial. A explicação de cada parte fica
+no "?" ao lado dela: passe o mouse, chegue nele com a tecla Tab ou clique;
+Esc fecha. O leitor de tela do sistema lê a explicação junto.
 
 NAS TORRES ELE SÓ LÊ. Não apaga, não move, não renomeia e não grava nada
 nelas. Só grava fora da própria pasta quando você pede a cópia de arquivos
@@ -190,7 +193,7 @@ espera ninguém estar usando o computador e lê com prioridade baixa.
 
 A leitura automática espera a leitura ou a cópia que estiver em andamento
 acabar. "Parar" funciona igual. Para desligar: em "Discos ligados", desmarque
-"Ler sozinho as torres já lidas antes, quando forem ligadas".
+"Ler sozinho as torres conhecidas".
 - Se a torre for desligada no meio da leitura automática, essa leitura é
   descartada: nada é guardado nem enviado.
 - Se a leitura automática de uma torre ficar incompleta duas vezes seguidas
@@ -222,7 +225,7 @@ Em Configurar (a engrenagem) > Este computador:
   que fica para o leitor, como a estação, sem ser a estação: lê as torres
   conhecidas assim que são ligadas, a qualquer hora, em velocidade normal.
   Pede confirmação. A estação já trabalha assim, sem precisar marcar.
-- "Pausar o trabalho automático": por 1 hora, ou até as 7h da manhã. Vale em
+- "Pausar": por 1 hora, ou até as 7h da manhã. Vale em
   qualquer computador, também na estação e no dedicado. "Retomar agora"
   desfaz. O que você pede à mão continua funcionando durante a pausa.
 - "Agora:" diz se o leitor vê o computador em uso ou parado.
@@ -539,8 +542,7 @@ VER A CÓPIA ARQUIVO POR ARQUIVO (desde a v2.11)
   cada um: na fila, copiando (com a porcentagem), chegou, ok (conferido), já
   estava ou falhou (com o motivo).
 - Cada arquivo marcado vem só da torre marcada. Para aceitar o mesmo arquivo
-  de outra torre ligada, marque "se o arquivo marcado também está em outra
-  torre, aceitar copiar de lá".
+  de outra torre ligada, marque "aceitar o mesmo arquivo de outra torre".
 
 
 QUANDO A CÓPIA DÁ ERRO (desde a v2.15)
@@ -682,30 +684,34 @@ A coleta só lê. Arquivo que não abre ou disco que sai no meio deixam a coleta
 marcada como incompleta, e a lista de arquivos continua valendo.
 
 
-O COFRE DAS LEITURAS (desde a v3.0)
-O cofre junta, cifradas, as leituras de todos os computadores num SSD (por
+O COFRE DAS LEITURAS (desde a v3.0; sem senha desde a v4.2)
+O cofre junta as leituras de todos os computadores num SSD da equipe (por
 exemplo, o W13). É a garantia enquanto a nuvem gratuita não tem espaço: a
 leitura das torres nunca para por falta de nuvem.
-- Criar (uma vez): em Configurar > Banco de dados e estação, em "Cofre das
-  leituras", escolha o SSD, escreva a senha duas vezes (pelo menos 10
-  caracteres) e clique em "Criar o cofre neste SSD". ANOTE A SENHA num lugar
-  seguro: ela não fica em nenhum arquivo, e sem ela ninguém abre o cofre, nem
-  o leitor.
-- Depois disso, o computador onde o cofre foi criado grava cada leitura nele
-  sozinho, sempre que o SSD estiver ligado. Gravar não pede senha. O que foi
-  lido com o SSD desligado fica na fila (o pé da tela Ler discos diz quantas
-  esperam) e entra quando ele voltar.
-- Outro computador só grava no cofre depois de conferir o cofre com a senha
-  nele (uma vez). Assim, um SSD qualquer com uma pasta de cofre (de outra
-  pessoa, com outra chave) nunca recebe as leituras: o leitor avisa e não
-  grava nada nele.
+- Escolher o SSD (uma vez): em Configurar > Banco de dados e estação, em
+  "Cofre das leituras", escolha o SSD e clique em "Usar este SSD como cofre".
+  Não tem senha.
+- Daí em diante, o computador grava cada leitura nele sozinho, sempre que o
+  SSD estiver ligado. O que foi lido com o SSD desligado fica na fila (o pé de
+  Ler discos diz quantas esperam) e entra quando ele voltar.
+- Outro computador: com o SSD do cofre ligado, clique uma vez em "Guardar as
+  leituras neste cofre". Um SSD qualquer com uma pasta de cofre nunca recebe
+  as leituras sozinho: alguém tem de escolher.
+- As leituras vão para o cofre como estão (os mesmos arquivos da pasta
+  BKP-THE-YOUTH/leituras), e cada leitura leva um arquivo .sha256 com a
+  impressão digital de cada arquivo. "Conferir o cofre" relê tudo e compara,
+  sem gravar nada. No Mac, dá para conferir também no Terminal:
+  shasum -a 256 -c <arquivo>.sha256, dentro da pasta "leituras" do cofre.
+- Sem senha, quem tiver o SSD consegue ler as listas de arquivos e os
+  metadados (nenhuma imagem nem som sai das torres; é o mesmo que já está na
+  pasta BKP-THE-YOUTH de cada computador). A proteção é o SSD ficar com a
+  equipe.
+- Cofre criado com senha (v3.0 a v4.1): o computador que já usava aquele
+  cofre passa sozinho para o cofre sem senha, no mesmo SSD; os outros, com o
+  clique acima. Os arquivos cifrados de antes ficam no SSD como estavam: nada
+  é apagado. As leituras do computador entram de novo, agora sem cifra.
 - As leituras continuam também no computador que leu e continuam indo para a
   nuvem sozinhas. O cofre é a cópia que junta tudo.
-- "Conferir o cofre com a senha" abre cada arquivo do cofre, sem gravar nada
-  nele, e confere que todos abrem e estão inteiros. Se alguém tiver mexido na
-  chave do cofre, a senha certa acusa e nada é gravado.
-- Quem achar o SSD sem a senha vê só nomes de arquivo com o código do disco e
-  a data. O conteúdo é cifrado (AES-256, com a chave protegida pela senha).
 - A pasta do cofre ("LEITOR DE HDs - COFRE DAS LEITURAS") fica fora da leitura
   do SSD e fora das cópias. Não apague nem mexa nela. O leitor nunca apaga nada
   nela; só cria arquivos novos.
@@ -806,7 +812,8 @@ SEGURANÇA DOS ARQUIVOS
   de arquivos para um SSD (só cria arquivo novo), a cópia do banco e das
   leituras em disco interno da estação e, desde a v3.0, o cofre das leituras
   num SSD que você escolheu (só cria arquivo novo, dentro da pasta do cofre;
-  nunca numa torre).
+  nunca numa torre). Desde a v4.2 o cofre não é cifrado: a proteção é o SSD
+  ficar com a equipe.
 - A única mudança de lugar que o leitor faz em disco é a arrumação da pasta de
   um pedido, no SSD, a seu pedido e depois de mostrar o que vai mudar: só
   dentro dessa pasta, sem escrever por cima e sem apagar. Nunca numa torre.
@@ -842,7 +849,10 @@ v4.2  Modo cortesia: fora da estação, o leitor só lê sozinho com ninguém us
       janela mostra a torre que espera, com "Ler agora". "Dedicado ao leitor"
       para um computador que fica para o leitor, e "Pausar" por 1 hora ou até
       as 7h. Jobs das torres, Catálogo e Etiquetas saem da coluna da esquerda
-      e vão para Configurar (a engrenagem), junto com a Aparência.
+      e vão para Configurar (a engrenagem), junto com a Aparência. O cofre
+      das leituras deixa de ter senha (o cofre antigo passa sozinho, sem
+      apagar nada). A janela fica com bem menos texto: as explicações vão
+      para o "?" ao lado de cada parte.
 v4.1  O leitor vira um aplicativo como os outros. Windows: instalador (menu
       Iniciar, Aplicativos instalados, desinstalar sem mexer na BKP-THE-YOUTH),
       e as versões novas vêm por ele. Mac: as versões antigas saem da pasta
