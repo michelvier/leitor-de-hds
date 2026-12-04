@@ -12,29 +12,31 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 Da v3.0 em diante, na leitura feita à mão e no mutirão, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 Da v3.2 em diante, ele se atualiza sozinho também no Windows e com ele aberto: a versão nova é baixada daqui, conferida pela impressão digital (SHA-256) do `versao.json` e instalada ao lado da atual (no Windows, na pasta BKP-THE-YOUTH), sem apagar a antiga.
 Da v3.1 em diante, ele guarda também a duração, o timecode, o codec e os outros metadados de cada mídia, e o texto dos boletins de câmera em PDF (sem dado pessoal).
+Da v4.0 em diante, disco externo de 1 TB ou mais que ele não conhece é perguntado antes de qualquer leitura, e o disco que alguém marcou como pessoal num computador nunca é lido nele. A janela ganhou o visual Etiqueta (padrão) e o Simples, em claro e escuro, com a letra Inter (SIL Open Font License 1.1, licença na pasta da versão) dentro do programa.
 E guarda as leituras, cifradas, no cofre: uma pasta num SSD da equipe (nunca numa torre), criada com uma senha que não fica em arquivo nenhum. No cofre ele só cria arquivos novos, dentro da pasta do cofre, e nunca escreve por cima de nada. Cada computador só grava no cofre criado nele ou conferido nele com a senha.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v3.2**
+Última versão: **v4.0**
 
-- Windows 10 ou 11: [Leitor de HDs v3.2 (Windows).exe](versoes/v3.2/Leitor%20de%20HDs%20v3.2%20(Windows).exe) (guarde na pasta BKP-THE-YOUTH, dentro da sua pasta de usuário)
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v3.2 (Mac).zip](versoes/v3.2/Leitor%20de%20HDs%20v3.2%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v3.2 (Mac com chip Apple).zip](versoes/v3.2/Leitor%20de%20HDs%20v3.2%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Leitor de HDs v4.0 (Windows).exe](versoes/v4.0/Leitor%20de%20HDs%20v4.0%20(Windows).exe) (guarde na pasta BKP-THE-YOUTH, dentro da sua pasta de usuário)
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v4.0 (Mac).zip](versoes/v4.0/Leitor%20de%20HDs%20v4.0%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v4.0 (Mac com chip Apple).zip](versoes/v4.0/Leitor%20de%20HDs%20v4.0%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v3.2](versoes/v3.2)):
+Textos da versão, na mesma pasta ([versoes/v4.0](versoes/v4.0)):
 
 - `LEIA-ME`: como usar, o que vai para a planilha e o que mudou em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
 - `CRIAR_O_ROBO`: criar o robô do Google (uma vez)
+- `LICENCA_DA_LETRA_INTER`: a licença da letra da janela (desde a v4.0)
 
 ## Versão nova
 
 O programa lê o `versao.json` daqui ao abrir e a cada hora. Havendo versão nova, ele baixa o pacote do seu sistema, confere o tamanho e a impressão digital (SHA-256) escritos no `versao.json`, instala ao lado da atual e troca quando o leitor está parado; a versão antiga só fecha depois que a nova responde. Pacote que não confere não é instalado.
-No Mac isso vale desde a v0.29 (ao abrir) e, desde a v3.2, também com o leitor aberto. No Windows, desde a v3.2: quem tem uma versão anterior instala a v3.2 uma vez à mão (o LEIA-ME tem uma linha para o PowerShell que faz isso).
+No Mac isso vale desde a v0.29 (ao abrir) e, desde a v3.2, também com o leitor aberto. No Windows, desde a v3.2: quem tem uma versão anterior à v3.2 instala a versão nova uma vez à mão (o LEIA-ME tem uma linha para o PowerShell que faz isso).
 
 As versões anteriores continuam na pasta [versoes](versoes).
