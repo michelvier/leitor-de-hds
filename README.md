@@ -10,21 +10,22 @@ Da v2.16 em diante ele também manda as leituras para o banco da produtora na nu
 Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e no mutirão, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
+Da v3.1 em diante, ele guarda também a duração, o timecode, o codec e os outros metadados de cada mídia, e o texto dos boletins de câmera em PDF (sem dado pessoal).
 E guarda as leituras, cifradas, no cofre: uma pasta num SSD da equipe (nunca numa torre), criada com uma senha que não fica em arquivo nenhum. No cofre ele só cria arquivos novos, dentro da pasta do cofre, e nunca escreve por cima de nada. Cada computador só grava no cofre criado nele ou conferido nele com a senha.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v3.0**
+Última versão: **v3.1**
 
-- Windows 10 ou 11: [Leitor de HDs v3.0 (Windows).exe](versoes/v3.0/Leitor%20de%20HDs%20v3.0%20(Windows).exe)
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v3.0 (Mac).zip](versoes/v3.0/Leitor%20de%20HDs%20v3.0%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v3.0 (Mac com chip Apple).zip](versoes/v3.0/Leitor%20de%20HDs%20v3.0%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Leitor de HDs v3.1 (Windows).exe](versoes/v3.1/Leitor%20de%20HDs%20v3.1%20(Windows).exe)
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v3.1 (Mac).zip](versoes/v3.1/Leitor%20de%20HDs%20v3.1%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v3.1 (Mac com chip Apple).zip](versoes/v3.1/Leitor%20de%20HDs%20v3.1%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v3.0](versoes/v3.0)):
+Textos da versão, na mesma pasta ([versoes/v3.1](versoes/v3.1)):
 
 - `LEIA-ME`: como usar, o que vai para a planilha e o que mudou em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
