@@ -15,21 +15,22 @@ Da v3.1 em diante, ele guarda também a duração, o timecode, o codec e os outr
 Da v4.0 em diante, disco externo de 1 TB ou mais que ele não conhece é perguntado antes de qualquer leitura, e o disco que alguém marcou como pessoal num computador nunca é lido nele. A janela ganhou o visual Etiqueta (padrão) e o Simples, em claro e escuro, com a letra Inter (SIL Open Font License 1.1, licença na pasta da versão) dentro do programa.
 Da v4.1 em diante, ele é um aplicativo como os outros. No Windows vem com instalador: menu Iniciar, Configurações > Aplicativos > Aplicativos instalados e "Desinstalar", sem pedir administrador. A instalação e a desinstalação nunca mexem na pasta BKP-THE-YOUTH. No Mac, as versões antigas saem da pasta Aplicativos para uma pasta dentro da BKP-THE-YOUTH (nada é apagado), para ficar um ícone só.
 Da v4.2 em diante, ele respeita quem está usando o computador (modo cortesia, o padrão fora da estação): só lê sozinho uma torre conhecida quando ninguém mexe no mouse e no teclado há 2 minutos, e com prioridade baixa. Para isso ele só consulta o sistema (no Mac, os comandos `ioreg` e `pmset -g batt`); não lê nem grava nada nos discos. O que a pessoa pede à mão roda na hora.
+Da v4.4 em diante, fechar a janela não encerra o leitor: ele fica num ícone perto do relógio (a bandeja, no Windows; a barra de menus, no Mac) e segue lendo sozinho as torres conhecidas. O menu do ícone diz o que ele está fazendo e tem "Abrir o Leitor de HDs" e "Fechar o leitor". O ícone só conversa com o sistema (no Windows, `Shell_NotifyIconW`; no Mac, a barra de menus); não lê nem grava nada nos discos.
 E guarda as leituras no cofre: uma pasta num SSD da equipe (nunca numa torre). No cofre ele só cria arquivos novos, dentro da pasta do cofre, e nunca escreve por cima de nada. Cada computador só grava no cofre criado nele ou escolhido nele. Da v4.3 em diante o cofre não tem senha: cada leitura vai como está, com a impressão digital (SHA-256) de cada arquivo, e a proteção é o SSD ficar com a equipe.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v4.3**
+Última versão: **v4.4**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v4.3 (Windows).exe](versoes/v4.3/Instalar%20Leitor%20de%20HDs%20v4.3%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v4.3](versoes/v4.3))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v4.3 (Mac).zip](versoes/v4.3/Leitor%20de%20HDs%20v4.3%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v4.3 (Mac com chip Apple).zip](versoes/v4.3/Leitor%20de%20HDs%20v4.3%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v4.4 (Windows).exe](versoes/v4.4/Instalar%20Leitor%20de%20HDs%20v4.4%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v4.4](versoes/v4.4))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v4.4 (Mac).zip](versoes/v4.4/Leitor%20de%20HDs%20v4.4%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v4.4 (Mac com chip Apple).zip](versoes/v4.4/Leitor%20de%20HDs%20v4.4%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v4.3](versoes/v4.3)):
+Textos da versão, na mesma pasta ([versoes/v4.4](versoes/v4.4)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que vai para a planilha e o que mudou em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
