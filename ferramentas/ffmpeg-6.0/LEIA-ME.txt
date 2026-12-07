@@ -1,0 +1,21 @@
+FFmpeg 6.0, para o Leitor de HDs (v5.1 em diante)
+
+O leitor usa o FFmpeg só para tirar imagens (quadros) dos filmes prontos: ele
+lê o arquivo e devolve a imagem ao leitor. Não grava nada nos discos lidos.
+
+O leitor baixa daqui o arquivo do sistema em que está, confere a impressão
+digital (SHA-256) escrita no código dele e só então usa.
+
+Arquivo                  Sistema                         SHA-256 do arquivo .gz
+ffmpeg-darwin-x64.gz     Mac Intel (macOS 10.9 ou mais)  a12354fce7eb62361473bbe10d53a1893695babd35869ec8e92e5dfea8d0440b
+ffmpeg-darwin-arm64.gz   Mac com chip Apple (macOS 12+)  6be74d6f449889c2e87a75873894f8520cad56c08ac76f2a628d85b0519daaca
+ffmpeg-win32-x64.gz      Windows 64 bits                 450d66226c79405c724e821f291cab0911e934bfa9fa2231adcab587f3e07b50
+
+De onde vieram: pacote ffmpeg-static b6.0
+(https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.0), que reúne as
+compilações de evermeet.cx (Mac Intel), osxexperts.net (Mac Apple) e gyan.dev
+(Windows), sem mudança nenhuma.
+
+Licença: GNU GPL versão 3 (os arquivos *.LICENSE.txt e *.README.txt desta
+pasta vêm de cada compilação). Código-fonte: FFmpeg 6.0,
+https://ffmpeg.org/releases/ffmpeg-6.0.tar.xz (https://github.com/FFmpeg/FFmpeg, n6.0).
