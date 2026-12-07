@@ -1,38 +1,39 @@
 # Leitor de HDs · The Youth
 
-Programa que lê as torres e os SSDs da The Youth e manda o resultado para a planilha de controle.
+Programa que lê as torres e os SSDs da The Youth e manda o resultado para o banco de dados da produtora (e, no computador que estiver ligado a ela, para a planilha de controle).
 Nas torres ele **só lê**: não apaga, não move, não renomeia e não grava nada nelas.
 Ele só grava fora da própria pasta quando alguém pede a cópia de arquivos para um SSD, e só nesse SSD.
 E só muda arquivo de lugar quando alguém pede para arrumar a pasta de um pedido, só dentro dessa pasta, no SSD. Ele não apaga nada.
-No mutirão de leitura ele pode ejetar cada disco ao terminar de ler, o mesmo que ejetar pelo Finder: nada é gravado no disco.
+Na leitura de vários discos em sequência (o "mutirão" das versões até a v4.4) ele pode ejetar cada disco ao terminar de ler, o mesmo que ejetar pelo Finder: nada é gravado no disco.
 
 Da v2.16 em diante ele também manda as leituras para o banco da produtora na nuvem, assinadas com a chave do robô.
 Para isso ele só lê os arquivos das leituras, no próprio computador.
 
-Da v3.0 em diante, na leitura feita à mão e no mutirão, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
+Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 Da v3.2 em diante, ele se atualiza sozinho também no Windows e com ele aberto: a versão nova é baixada daqui, conferida pela impressão digital (SHA-256) do `versao.json` e instalada ao lado da atual (no Windows, na pasta BKP-THE-YOUTH), sem apagar a antiga.
 Da v3.1 em diante, ele guarda também a duração, o timecode, o codec e os outros metadados de cada mídia, e o texto dos boletins de câmera em PDF (sem dado pessoal).
 Da v4.0 em diante, disco externo de 1 TB ou mais que ele não conhece é perguntado antes de qualquer leitura, e o disco que alguém marcou como pessoal num computador nunca é lido nele. A janela ganhou o visual Etiqueta (padrão) e o Simples, em claro e escuro, com a letra Inter (SIL Open Font License 1.1, licença na pasta da versão) dentro do programa.
 Da v4.1 em diante, ele é um aplicativo como os outros. No Windows vem com instalador: menu Iniciar, Configurações > Aplicativos > Aplicativos instalados e "Desinstalar", sem pedir administrador. A instalação e a desinstalação nunca mexem na pasta BKP-THE-YOUTH. No Mac, as versões antigas saem da pasta Aplicativos para uma pasta dentro da BKP-THE-YOUTH (nada é apagado), para ficar um ícone só.
 Da v4.2 em diante, ele respeita quem está usando o computador (modo cortesia, o padrão fora da estação): só lê sozinho uma torre conhecida quando ninguém mexe no mouse e no teclado há 2 minutos, e com prioridade baixa. Para isso ele só consulta o sistema (no Mac, os comandos `ioreg` e `pmset -g batt`); não lê nem grava nada nos discos. O que a pessoa pede à mão roda na hora.
 Da v4.4 em diante, fechar a janela não encerra o leitor: ele fica num ícone perto do relógio (a bandeja, no Windows; a barra de menus, no Mac) e segue lendo sozinho as torres conhecidas. O menu do ícone diz o que ele está fazendo e tem "Abrir o Leitor de HDs" e "Fechar o leitor". O ícone só conversa com o sistema (no Windows, `Shell_NotifyIconW`; no Mac, a barra de menus); não lê nem grava nada nos discos.
+Da v5.0 (a Beta) em diante, a janela mostra o banco de dados no lugar da planilha, e só é lido disco com código de torre (T) ou de SSD (W). Se o disco sair no meio da leitura, ele espera o disco voltar (até 30 minutos) e continua de onde parou; o que faltar, ele completa sozinho quando a torre for ligada de novo. Enquanto lê ou copia, pede ao sistema para o computador e os discos não adormecerem por falta de uso (no Mac, com o programa `caffeinate`, do próprio macOS, que sai junto com o leitor; no Windows, `SetThreadExecutionState`); para isso não lê nem grava nada nos discos e não muda ajuste do sistema. Cada leitura guarda quanto tempo levou cada etapa. Uma torre nunca é destino de cópia.
 E guarda as leituras no cofre: uma pasta num SSD da equipe (nunca numa torre). No cofre ele só cria arquivos novos, dentro da pasta do cofre, e nunca escreve por cima de nada. Cada computador só grava no cofre criado nele ou escolhido nele. Da v4.3 em diante o cofre não tem senha: cada leitura vai como está, com a impressão digital (SHA-256) de cada arquivo, e a proteção é o SSD ficar com a equipe.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v4.4**
+Última versão: **v5.0 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v4.4 (Windows).exe](versoes/v4.4/Instalar%20Leitor%20de%20HDs%20v4.4%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v4.4](versoes/v4.4))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v4.4 (Mac).zip](versoes/v4.4/Leitor%20de%20HDs%20v4.4%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v4.4 (Mac com chip Apple).zip](versoes/v4.4/Leitor%20de%20HDs%20v4.4%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.0 (Windows).exe](versoes/v5.0/Instalar%20Leitor%20de%20HDs%20v5.0%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.0](versoes/v5.0))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.0 (Mac).zip](versoes/v5.0/Leitor%20de%20HDs%20v5.0%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.0 (Mac com chip Apple).zip](versoes/v5.0/Leitor%20de%20HDs%20v5.0%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v4.4](versoes/v4.4)):
+Textos da versão, na mesma pasta ([versoes/v5.0](versoes/v5.0)):
 
-- `LEIA-ME`: como instalar, usar e desinstalar, o que vai para a planilha e o que mudou em cada versão
+- `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
 - `CRIAR_O_ROBO`: criar o robô do Google (uma vez)
 - `LICENCA_DA_LETRA_INTER`: a licença da letra da janela (desde a v4.0)
