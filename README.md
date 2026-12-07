@@ -10,6 +10,8 @@ Da v2.16 em diante ele também manda as leituras para o banco da produtora na nu
 Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
+
+Da v5.2 em diante, ao ler de novo um disco ele só abre os arquivos novos ou que mudaram (o resto vem da leitura anterior, guardada no computador), acha o filme pronto também pelo export mais recente de cada pasta de export, e manda a capa e duas alternativas de cada filme, comprimidas, para o banco de dados interno da produtora, de onde o Acervo mostra.
 Da v3.2 em diante, ele se atualiza sozinho também no Windows e com ele aberto: a versão nova é baixada daqui, conferida pela impressão digital (SHA-256) do `versao.json` e instalada ao lado da atual (no Windows, na pasta BKP-THE-YOUTH), sem apagar a antiga.
 Da v3.1 em diante, ele guarda também a duração, o timecode, o codec e os outros metadados de cada mídia, e o texto dos boletins de câmera em PDF (sem dado pessoal).
 Da v4.0 em diante, disco externo de 1 TB ou mais que ele não conhece é perguntado antes de qualquer leitura, e o disco que alguém marcou como pessoal num computador nunca é lido nele. A janela ganhou o visual Etiqueta (padrão) e o Simples, em claro e escuro, com a letra Inter (SIL Open Font License 1.1, licença na pasta da versão) dentro do programa.
@@ -25,15 +27,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.1 (Beta)**
+Última versão: **v5.2 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.1 (Windows).exe](versoes/v5.1/Instalar%20Leitor%20de%20HDs%20v5.1%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.1](versoes/v5.1))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.1 (Mac).zip](versoes/v5.1/Leitor%20de%20HDs%20v5.1%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.1 (Mac com chip Apple).zip](versoes/v5.1/Leitor%20de%20HDs%20v5.1%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.2 (Windows).exe](versoes/v5.2/Instalar%20Leitor%20de%20HDs%20v5.2%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.2](versoes/v5.2))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.2 (Mac).zip](versoes/v5.2/Leitor%20de%20HDs%20v5.2%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.2 (Mac com chip Apple).zip](versoes/v5.2/Leitor%20de%20HDs%20v5.2%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.1](versoes/v5.1)):
+Textos da versão, na mesma pasta ([versoes/v5.2](versoes/v5.2)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
