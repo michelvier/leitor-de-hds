@@ -17,21 +17,23 @@ Da v4.1 em diante, ele é um aplicativo como os outros. No Windows vem com insta
 Da v4.2 em diante, ele respeita quem está usando o computador (modo cortesia, o padrão fora da estação): só lê sozinho uma torre conhecida quando ninguém mexe no mouse e no teclado há 2 minutos, e com prioridade baixa. Para isso ele só consulta o sistema (no Mac, os comandos `ioreg` e `pmset -g batt`); não lê nem grava nada nos discos. O que a pessoa pede à mão roda na hora.
 Da v4.4 em diante, fechar a janela não encerra o leitor: ele fica num ícone perto do relógio (a bandeja, no Windows; a barra de menus, no Mac) e segue lendo sozinho as torres conhecidas. O menu do ícone diz o que ele está fazendo e tem "Abrir o Leitor de HDs" e "Fechar o leitor". O ícone só conversa com o sistema (no Windows, `Shell_NotifyIconW`; no Mac, a barra de menus); não lê nem grava nada nos discos.
 Da v5.0 (a Beta) em diante, a janela mostra o banco de dados no lugar da planilha, e só é lido disco com código de torre (T) ou de SSD (W). Se o disco sair no meio da leitura, ele espera o disco voltar (até 30 minutos) e continua de onde parou; o que faltar, ele completa sozinho quando a torre for ligada de novo. Enquanto lê ou copia, pede ao sistema para o computador e os discos não adormecerem por falta de uso (no Mac, com o programa `caffeinate`, do próprio macOS, que sai junto com o leitor; no Windows, `SetThreadExecutionState`); para isso não lê nem grava nada nos discos e não muda ajuste do sistema. Cada leitura guarda quanto tempo levou cada etapa. Uma torre nunca é destino de cópia.
+
+Da v5.1 em diante, na leitura feita à mão, ele também tira imagens (quadros) dos filmes prontos do disco e guarda num arquivo ao lado da leitura, no computador. Para isso usa o FFmpeg 6.0, que baixa da pasta [ferramentas/ffmpeg-6.0](ferramentas/ffmpeg-6.0) deste repositório e confere pela impressão digital (SHA-256) antes de usar. O FFmpeg só lê o arquivo e devolve a imagem ao leitor: nada é gravado no disco lido.
 E guarda as leituras no cofre: uma pasta num SSD da equipe (nunca numa torre). No cofre ele só cria arquivos novos, dentro da pasta do cofre, e nunca escreve por cima de nada. Cada computador só grava no cofre criado nele ou escolhido nele. Da v4.3 em diante o cofre não tem senha: cada leitura vai como está, com a impressão digital (SHA-256) de cada arquivo, e a proteção é o SSD ficar com a equipe.
 
 Este repositório tem só as versões prontas do programa. Nada da planilha, das leituras ou das chaves fica aqui.
 
 ## Baixar
 
-Última versão: **v5.0 (Beta)**
+Última versão: **v5.1 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.0 (Windows).exe](versoes/v5.0/Instalar%20Leitor%20de%20HDs%20v5.0%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.0](versoes/v5.0))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.0 (Mac).zip](versoes/v5.0/Leitor%20de%20HDs%20v5.0%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.0 (Mac com chip Apple).zip](versoes/v5.0/Leitor%20de%20HDs%20v5.0%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.1 (Windows).exe](versoes/v5.1/Instalar%20Leitor%20de%20HDs%20v5.1%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.1](versoes/v5.1))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.1 (Mac).zip](versoes/v5.1/Leitor%20de%20HDs%20v5.1%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.1 (Mac com chip Apple).zip](versoes/v5.1/Leitor%20de%20HDs%20v5.1%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.0](versoes/v5.0)):
+Textos da versão, na mesma pasta ([versoes/v5.1](versoes/v5.1)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
