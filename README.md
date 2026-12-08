@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.4 em diante, ele olha também a saúde inteira de cada disco, na mesma passada da leitura: o SMART (o que o próprio disco guarda sobre ele mesmo), pelo smartctl do smartmontools, que baixa da pasta [ferramentas/smartmontools](ferramentas/smartmontools) deste repositório e confere pela impressão digital (SHA-256) antes de usar; o smartctl só pergunta ao disco (sempre "-j -a"), não começa teste e não grava nada. Na leitura pedida, no Mac, verifica também o sistema de arquivos das torres HFS+ e APFS com o "diskutil verifyVolume" do próprio macOS, o mesmo do Primeiros Socorros do Utilitário de Disco, só verificando: nada é consertado nem gravado. Filme que já tem quadros (o mesmo arquivo, em qualquer torre) não é processado de novo. No Mac, a versão nova chega numa pasta dentro da BKP-THE-YOUTH, fora da pasta Aplicativos, e toma o lugar da anterior assim que ela fecha: o leitor aparece uma vez só na pasta Aplicativos (a anterior vai para a pasta das versões antigas, sem apagar nada). Com menos de 10 GB livres na pasta de trabalho, nenhuma leitura nova começa.
+
 Da v5.3 em diante, ele pergunta ao banco de dados interno da produtora quais discos já têm código, para reconhecer em qualquer computador uma torre lida em outro (só lê esse cadastro: nada é gravado). O código de um disco reconhecido fica travado; para mudar, é preciso destravar e confirmar. Quando a última leitura de uma torre conhecida ficou sem os metadados ou sem as capas, a leitura sozinha completa (fora da estação, só com o computador parado). A janela ganhou Torres (com o mapa da torre), Saúde, Comparar e Espaço, todas só de leitura, a partir das leituras guardadas no computador. No Mac, o aplicativo passa a se chamar só "Leitor de HDs" (a versão anterior vai para a pasta das versões antigas, sem apagar nada).
 
 Da v5.2 em diante, ao ler de novo um disco ele só abre os arquivos novos ou que mudaram (o resto vem da leitura anterior, guardada no computador), acha o filme pronto também pelo export mais recente de cada pasta de export, e manda a capa e duas alternativas de cada filme, comprimidas, para o banco de dados interno da produtora, de onde o Acervo mostra.
@@ -29,15 +31,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.3 (Beta)**
+Última versão: **v5.4 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.3 (Windows).exe](versoes/v5.3/Instalar%20Leitor%20de%20HDs%20v5.3%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.3](versoes/v5.3))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.3 (Mac).zip](versoes/v5.3/Leitor%20de%20HDs%20v5.3%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.3 (Mac com chip Apple).zip](versoes/v5.3/Leitor%20de%20HDs%20v5.3%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.4 (Windows).exe](versoes/v5.4/Instalar%20Leitor%20de%20HDs%20v5.4%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.4](versoes/v5.4))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.4 (Mac).zip](versoes/v5.4/Leitor%20de%20HDs%20v5.4%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.4 (Mac com chip Apple).zip](versoes/v5.4/Leitor%20de%20HDs%20v5.4%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.3](versoes/v5.3)):
+Textos da versão, na mesma pasta ([versoes/v5.4](versoes/v5.4)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
@@ -46,7 +48,7 @@ Textos da versão, na mesma pasta ([versoes/v5.3](versoes/v5.3)):
 
 ## Versão nova
 
-O programa lê o `versao.json` daqui ao abrir e a cada hora. Havendo versão nova, ele baixa o pacote do seu sistema, confere o tamanho e a impressão digital (SHA-256) escritos no `versao.json`, instala ao lado da atual e troca quando o leitor está parado; a versão antiga só fecha depois que a nova responde. Pacote que não confere não é instalado.
+O programa lê o `versao.json` daqui ao abrir e a cada hora. Havendo versão nova, ele baixa o pacote do seu sistema, confere o tamanho e a impressão digital (SHA-256) escritos no `versao.json`, instala ao lado da atual (no Mac, da v5.4 em diante, numa pasta da BKP-THE-YOUTH, fora da pasta Aplicativos) e troca quando o leitor está parado; a versão antiga só fecha depois que a nova responde. Pacote que não confere não é instalado.
 No Mac isso vale desde a v0.29 (ao abrir) e, desde a v3.2, também com o leitor aberto. No Windows, desde a v3.2: quem tem uma versão anterior à v3.2 instala a versão nova uma vez à mão (o LEIA-ME tem uma linha para o PowerShell que faz isso). Da v4.1 em diante, o leitor instalado pelo instalador se atualiza pelo instalador da versão nova (o `windows_instalador` do `versao.json`), rodado em silêncio.
 
 As versões anteriores continuam na pasta [versoes](versoes).

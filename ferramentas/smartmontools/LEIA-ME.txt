@@ -1,0 +1,44 @@
+smartmontools (smartctl), para o Leitor de HDs (v5.4 em diante)
+
+O leitor usa o smartctl só para ler o SMART de cada disco: o que o próprio disco
+guarda sobre ele mesmo (a avaliação, os setores realocados, pendentes e
+incorrigíveis, as horas ligado, a temperatura, o registro de erros e o dos
+testes). O leitor chama sempre do mesmo jeito, "smartctl -j -a" e o disco:
+o smartctl só pergunta ao disco. Não começa teste, não liga nem desliga nada e
+não grava nada nos discos.
+
+O leitor baixa daqui o arquivo do sistema em que está, confere a impressão
+digital (SHA-256) escrita no código dele, antes e depois de descomprimir, e só
+então usa.
+
+Arquivo                        Sistema                                  SHA-256 do arquivo .gz
+smartctl-7.3-darwin-x64.gz     Mac Intel (macOS 10.7 ou mais)           1278a0e23531c8a064881d278b18992b57be844923781f1857e03328819e50be
+smartctl-7.4-darwin-arm64.gz   Mac com chip Apple (macOS 11 ou mais)    f4ad8ba4875dd55bd820d2e9448e9bee4128c3d4174b49995d85fdaf024f0e3d
+smartctl-7.4-win64.exe.gz      Windows 64 bits                          ae2ca8ec69416c32a6ec8def73bf611c61164a255b99c9e6e235135ad3585663
+
+SHA-256 do programa, descomprimido:
+smartctl-7.3-darwin-x64        fc210a358cab02b5ab0f6c4d344131fde3d1b051683ce9d7495562db6d4c7061
+smartctl-7.4-darwin-arm64      4bd83bace8ad7321a96195433e1752193fced763b9c24aa9286e0047b03f1537
+smartctl-7.4-win64.exe         cdd8ea133bb5a62f67fc1684425c032f5e408621c6fd48ddbee73a9272510f81
+
+De onde vieram: os pacotes oficiais do smartmontools
+(https://www.smartmontools.org, https://sourceforge.net/projects/smartmontools),
+sem mudança nenhuma:
+- Mac Intel: o smartctl do pacote smartmontools-7.3-1.dmg, só a parte feita
+  para Intel (o pacote junta Intel e Apple). A 7.4 do Mac exige o macOS 11, e
+  há Macs da produtora no 10.13 e no 10.14;
+- Mac com chip Apple: o smartctl do pacote smartmontools-7.4-1.dmg, só a parte
+  feita para o chip Apple;
+- Windows: o smartctl.exe de 64 bits do instalador
+  smartmontools-7.4-1.win32-setup.exe.
+
+No Mac, o SMART de um disco ligado pela USB só aparece com um driver de USB (o
+do DriveDX, por exemplo). No Windows, o smartctl precisa do leitor aberto como
+administrador. Sem isso, a leitura segue e a tela Saúde do leitor diz o motivo.
+
+Licença: GNU GPL versão 2 (COPYING.txt, nesta pasta). Código-fonte das duas
+versões, nesta pasta: smartmontools-7.3.tar.gz (SHA-256
+a544f8808d0c58cfb0e7424ca1841cb858a974922b035d505d4e4c248be3a22b) e
+smartmontools-7.4.tar.gz (SHA-256
+e9a61f641ff96ca95319edfb17948cd297d0cd3342736b2c49c99d4716fb993d), os mesmos
+da página do smartmontools (https://github.com/smartmontools/smartmontools).
