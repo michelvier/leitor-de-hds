@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.3 em diante, ele pergunta ao banco de dados interno da produtora quais discos já têm código, para reconhecer em qualquer computador uma torre lida em outro (só lê esse cadastro: nada é gravado). O código de um disco reconhecido fica travado; para mudar, é preciso destravar e confirmar. Quando a última leitura de uma torre conhecida ficou sem os metadados ou sem as capas, a leitura sozinha completa (fora da estação, só com o computador parado). A janela ganhou Torres (com o mapa da torre), Saúde, Comparar e Espaço, todas só de leitura, a partir das leituras guardadas no computador. No Mac, o aplicativo passa a se chamar só "Leitor de HDs" (a versão anterior vai para a pasta das versões antigas, sem apagar nada).
+
 Da v5.2 em diante, ao ler de novo um disco ele só abre os arquivos novos ou que mudaram (o resto vem da leitura anterior, guardada no computador), acha o filme pronto também pelo export mais recente de cada pasta de export, e manda a capa e duas alternativas de cada filme, comprimidas, para o banco de dados interno da produtora, de onde o Acervo mostra.
 Da v3.2 em diante, ele se atualiza sozinho também no Windows e com ele aberto: a versão nova é baixada daqui, conferida pela impressão digital (SHA-256) do `versao.json` e instalada ao lado da atual (no Windows, na pasta BKP-THE-YOUTH), sem apagar a antiga.
 Da v3.1 em diante, ele guarda também a duração, o timecode, o codec e os outros metadados de cada mídia, e o texto dos boletins de câmera em PDF (sem dado pessoal).
@@ -27,15 +29,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.2 (Beta)**
+Última versão: **v5.3 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.2 (Windows).exe](versoes/v5.2/Instalar%20Leitor%20de%20HDs%20v5.2%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.2](versoes/v5.2))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.2 (Mac).zip](versoes/v5.2/Leitor%20de%20HDs%20v5.2%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.2 (Mac com chip Apple).zip](versoes/v5.2/Leitor%20de%20HDs%20v5.2%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.3 (Windows).exe](versoes/v5.3/Instalar%20Leitor%20de%20HDs%20v5.3%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.3](versoes/v5.3))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.3 (Mac).zip](versoes/v5.3/Leitor%20de%20HDs%20v5.3%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.3 (Mac com chip Apple).zip](versoes/v5.3/Leitor%20de%20HDs%20v5.3%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.2](versoes/v5.2)):
+Textos da versão, na mesma pasta ([versoes/v5.3](versoes/v5.3)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
