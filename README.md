@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.7 em diante, as leituras de 20 a 23/11/2026 (testes com aparelhos pessoais) e as de disco com menos de 200 GB ficam fora de tudo, e a capacidade de um disco só é medida nele mesmo. A janela Histórico mostra o que o leitor já fez no banco de dados, leitura por leitura, com as vezes que o disco saiu no meio; a Saúde guarda essas saídas. O mapa de todo o armazenamento, em Torres e em Espaço, mostra todas as torres como no WinDirStat e abre pasta por pasta até os arquivos; o Tetris desenha cada jogada (a peça que sai, a seta e onde ela cai) e mostra o antes e o depois. SSD não conta como cópia: os SSDs estão sempre em trânsito. Continua só lendo: nada é gravado nos discos lidos.
+
 Da v5.6 em diante, ele lê até 3 discos ao mesmo tempo (os volumes do mesmo HD, um depois do outro) e, antes de olhar a saúde de um disco que saiu e voltou, confere com o sistema que é o mesmo disco. Ler de novo uma torre que não mudou leva segundos: o leitor compara a lista com a última leitura completa guardada no computador e, se é igual, guarda só uma conferência. Pen drives e cartões de memória não aparecem para ler. Quando um job não tem filme pronto, as imagens do "melhor palpite" saem de até 3 vídeos do job, fugindo dos clipes de câmera. Continua só lendo: nada é gravado nos discos lidos.
 
 Da v5.5 em diante, a pessoa entra no leitor uma vez, em cada computador, com a mesma conta do Acervo (e-mail e senha). A senha não fica guardada: o leitor guarda só a entrada, num arquivo da pasta de trabalho que só o dono do computador lê. Com a conta, as telas Torres, Saúde e Espaço mostram o banco inteiro, e Espaço ganhou o "Tetris" das torres: cada torre é uma coluna e cada pasta é uma peça, com o roteiro para juntar os jobs repartidos e onde descarregar os SSDs. É só um roteiro: o leitor não move nada.
@@ -35,15 +37,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.6 (Beta)**
+Última versão: **v5.7 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.6 (Windows).exe](versoes/v5.6/Instalar%20Leitor%20de%20HDs%20v5.6%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.6](versoes/v5.6))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.6 (Mac).zip](versoes/v5.6/Leitor%20de%20HDs%20v5.6%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.6 (Mac com chip Apple).zip](versoes/v5.6/Leitor%20de%20HDs%20v5.6%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.7 (Windows).exe](versoes/v5.7/Instalar%20Leitor%20de%20HDs%20v5.7%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.7](versoes/v5.7))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.7 (Mac).zip](versoes/v5.7/Leitor%20de%20HDs%20v5.7%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.7 (Mac com chip Apple).zip](versoes/v5.7/Leitor%20de%20HDs%20v5.7%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.6](versoes/v5.6)):
+Textos da versão, na mesma pasta ([versoes/v5.7](versoes/v5.7)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
