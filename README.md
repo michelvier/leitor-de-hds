@@ -1,15 +1,17 @@
 # Leitor de HDs · The Youth
 
-Programa que lê as torres e os SSDs da The Youth e manda o resultado para o banco de dados da produtora (e, no computador que estiver ligado a ela, para a planilha de controle).
+Programa que lê as torres e os SSDs da The Youth e manda o resultado para o banco de dados da produtora. Da v5.5 em diante ele não escreve mais na planilha de controle: só a lê.
 Nas torres ele **só lê**: não apaga, não move, não renomeia e não grava nada nelas.
 Ele só grava fora da própria pasta quando alguém pede a cópia de arquivos para um SSD, e só nesse SSD.
 E só muda arquivo de lugar quando alguém pede para arrumar a pasta de um pedido, só dentro dessa pasta, no SSD. Ele não apaga nada.
 Na leitura de vários discos em sequência (o "mutirão" das versões até a v4.4) ele pode ejetar cada disco ao terminar de ler, o mesmo que ejetar pelo Finder: nada é gravado no disco.
 
-Da v2.16 em diante ele também manda as leituras para o banco da produtora na nuvem, assinadas com a chave do robô.
+Da v2.16 em diante ele também manda as leituras para o banco da produtora na nuvem, assinadas com a chave do robô; da v5.5 em diante, com a conta do Acervo de quem entrou no leitor (a chave do robô continua valendo até cada computador entrar).
 Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
+
+Da v5.5 em diante, a pessoa entra no leitor uma vez, em cada computador, com a mesma conta do Acervo (e-mail e senha). A senha não fica guardada: o leitor guarda só a entrada, num arquivo da pasta de trabalho que só o dono do computador lê. Com a conta, as telas Torres, Saúde e Espaço mostram o banco inteiro, e Espaço ganhou o "Tetris" das torres: cada torre é uma coluna e cada pasta é uma peça, com o roteiro para juntar os jobs repartidos e onde descarregar os SSDs. É só um roteiro: o leitor não move nada.
 
 Da v5.4 em diante, ele olha também a saúde inteira de cada disco, na mesma passada da leitura: o SMART (o que o próprio disco guarda sobre ele mesmo), pelo smartctl do smartmontools, que baixa da pasta [ferramentas/smartmontools](ferramentas/smartmontools) deste repositório e confere pela impressão digital (SHA-256) antes de usar; o smartctl só pergunta ao disco (sempre "-j -a"), não começa teste e não grava nada. Na leitura pedida, no Mac, verifica também o sistema de arquivos das torres HFS+ e APFS com o "diskutil verifyVolume" do próprio macOS, o mesmo do Primeiros Socorros do Utilitário de Disco, só verificando: nada é consertado nem gravado. Filme que já tem quadros (o mesmo arquivo, em qualquer torre) não é processado de novo. No Mac, a versão nova chega numa pasta dentro da BKP-THE-YOUTH, fora da pasta Aplicativos, e toma o lugar da anterior assim que ela fecha: o leitor aparece uma vez só na pasta Aplicativos (a anterior vai para a pasta das versões antigas, sem apagar nada). Com menos de 10 GB livres na pasta de trabalho, nenhuma leitura nova começa.
 
@@ -31,19 +33,19 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.4 (Beta)**
+Última versão: **v5.5 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.4 (Windows).exe](versoes/v5.4/Instalar%20Leitor%20de%20HDs%20v5.4%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.4](versoes/v5.4))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.4 (Mac).zip](versoes/v5.4/Leitor%20de%20HDs%20v5.4%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.4 (Mac com chip Apple).zip](versoes/v5.4/Leitor%20de%20HDs%20v5.4%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.5 (Windows).exe](versoes/v5.5/Instalar%20Leitor%20de%20HDs%20v5.5%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.5](versoes/v5.5))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.5 (Mac).zip](versoes/v5.5/Leitor%20de%20HDs%20v5.5%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.5 (Mac com chip Apple).zip](versoes/v5.5/Leitor%20de%20HDs%20v5.5%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.4](versoes/v5.4)):
+Textos da versão, na mesma pasta ([versoes/v5.5](versoes/v5.5)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
-- `CRIAR_O_ROBO`: criar o robô do Google (uma vez)
+- `CRIAR_O_ROBO`: criar o robô do Google (uma vez; da v5.5 em diante, só para a planilha e para a estação)
 - `LICENCA_DA_LETRA_INTER`: a licença da letra da janela (desde a v4.0)
 
 ## Versão nova
