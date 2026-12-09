@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.9 em diante, os metadados de cada mídia (duração, timecode, fps, resolução, codec, áudio) vão para o banco de dados e aparecem no Acervo, na ficha de cada arquivo, a partir das leituras já feitas, sem religar as torres.
+
 Da v5.8 em diante, o leitor faz uma miniatura de cada vídeo, de cada sequência de imagens e de cada foto das torres, sozinho, com a torre ligada e quando o computador está livre. Elas aparecem na árvore de Procurar e copiar e no mapa. A torre continua só lida: a miniatura fica na pasta de trabalho do leitor.
 
 Da v5.7 em diante, as leituras de 20 a 23/11/2026 (testes com aparelhos pessoais) e as de disco com menos de 200 GB ficam fora de tudo, e a capacidade de um disco só é medida nele mesmo. A janela Histórico mostra o que o leitor já fez no banco de dados, leitura por leitura, com as vezes que o disco saiu no meio; a Saúde guarda essas saídas. O mapa de todo o armazenamento, em Torres e em Espaço, mostra todas as torres como no WinDirStat e abre pasta por pasta até os arquivos; o Tetris desenha cada jogada (a peça que sai, a seta e onde ela cai) e mostra o antes e o depois. SSD não conta como cópia: os SSDs estão sempre em trânsito. Continua só lendo: nada é gravado nos discos lidos.
@@ -39,15 +41,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.8 (Beta)**
+Última versão: **v5.9 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.8 (Windows).exe](versoes/v5.8/Instalar%20Leitor%20de%20HDs%20v5.8%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.8](versoes/v5.8))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.8 (Mac).zip](versoes/v5.8/Leitor%20de%20HDs%20v5.8%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.8 (Mac com chip Apple).zip](versoes/v5.8/Leitor%20de%20HDs%20v5.8%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.9 (Windows).exe](versoes/v5.9/Instalar%20Leitor%20de%20HDs%20v5.9%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.9](versoes/v5.9))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.9 (Mac).zip](versoes/v5.9/Leitor%20de%20HDs%20v5.9%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.9 (Mac com chip Apple).zip](versoes/v5.9/Leitor%20de%20HDs%20v5.9%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.8](versoes/v5.8)):
+Textos da versão, na mesma pasta ([versoes/v5.9](versoes/v5.9)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
