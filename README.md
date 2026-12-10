@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.15 em diante, a leitura pedida (à mão ou em sequência) roda sempre na velocidade máxima, mesmo com uma torre sendo lida sozinha ao mesmo tempo; as duas formas de ler dividem as vagas, e quantos discos ao mesmo tempo (de 1 a 8) é escolhido ao lado dos botões. O código do disco pode ser dado durante a leitura, e o job de cada pasta pode ser anotado para o Acervo. Ejetar confere que o disco saiu mesmo. Continua só lendo.
+
 Da v5.14 em diante, ler e ler em sequência ficam juntos: "Ler todas em sequência" começa com um clique, sem número inicial, e lê as torres reconhecidas já ligadas e cada torre ligada depois; a torre desconhecida é lida com o código provisório e numerada depois, sem reler. O disco ligado no meio de uma leitura entra nela. A janela mostra as torres que faltam ler desde o começo da releitura, na ordem escolhida. No Mac, a torre conhecida é ejetada sozinha depois de lida. Continua só lendo: ejetar não grava nada no disco.
 
 Da v5.13 em diante, a torre sem número escrito pode ser identificada e lida: "Identificar / ler sem número" mostra os dados do disco e as torres parecidas do banco de dados, e a torre é lida com um código provisório (SN- e o começo do ID do volume). Depois, "Dar número" troca o provisório pelo código da etiqueta, sem reler. Continua só lendo: nada é escrito, renomeado ou apagado nos discos lidos.
@@ -51,15 +53,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.14 (Beta)**
+Última versão: **v5.15 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.14 (Windows).exe](versoes/v5.14/Instalar%20Leitor%20de%20HDs%20v5.14%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.14](versoes/v5.14))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.14 (Mac).zip](versoes/v5.14/Leitor%20de%20HDs%20v5.14%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.14 (Mac com chip Apple).zip](versoes/v5.14/Leitor%20de%20HDs%20v5.14%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.15 (Windows).exe](versoes/v5.15/Instalar%20Leitor%20de%20HDs%20v5.15%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.15](versoes/v5.15))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.15 (Mac).zip](versoes/v5.15/Leitor%20de%20HDs%20v5.15%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.15 (Mac com chip Apple).zip](versoes/v5.15/Leitor%20de%20HDs%20v5.15%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.14](versoes/v5.14)):
+Textos da versão, na mesma pasta ([versoes/v5.15](versoes/v5.15)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
