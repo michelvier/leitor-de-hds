@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.10 em diante, a leitura guarda, de cada mídia, o que o próprio arquivo diz de onde ele veio: o programa ou o aparelho que o gravou, o rolo, o nome do clipe escrito dentro dele e a data de criação. É o que o banco de dados vai usar, mais adiante, para separar o original de câmera das cópias de trabalho (transcodes e proxies). Dos projetos de edição (bins do Avid, AAF, DaVinci, After Effects, Nuke, OpenTimelineIO) fica só a lista dos nomes das mídias que eles citam; o arquivo do projeto não sai do disco. Nome de pessoa e lugar não são guardados. Disco de formato Mac (APFS, HFS+) não é mais lido no Windows, onde as datas e alguns nomes dos arquivos saem diferentes dos do Mac: o leitor avisa e pede para ler num Mac. Continua só lendo: nada é gravado nos discos lidos, e o leitor não apaga nada.
+
 Da v5.9 em diante, os metadados de cada mídia (duração, timecode, fps, resolução, codec, áudio) vão para o banco de dados e aparecem no Acervo, na ficha de cada arquivo, a partir das leituras já feitas, sem religar as torres.
 
 Da v5.8 em diante, o leitor faz uma miniatura de cada vídeo, de cada sequência de imagens e de cada foto das torres, sozinho, com a torre ligada e quando o computador está livre. Elas aparecem na árvore de Procurar e copiar e no mapa. A torre continua só lida: a miniatura fica na pasta de trabalho do leitor.
@@ -41,15 +43,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.9 (Beta)**
+Última versão: **v5.10 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.9 (Windows).exe](versoes/v5.9/Instalar%20Leitor%20de%20HDs%20v5.9%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.9](versoes/v5.9))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.9 (Mac).zip](versoes/v5.9/Leitor%20de%20HDs%20v5.9%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.9 (Mac com chip Apple).zip](versoes/v5.9/Leitor%20de%20HDs%20v5.9%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.10 (Windows).exe](versoes/v5.10/Instalar%20Leitor%20de%20HDs%20v5.10%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.10](versoes/v5.10))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.10 (Mac).zip](versoes/v5.10/Leitor%20de%20HDs%20v5.10%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.10 (Mac com chip Apple).zip](versoes/v5.10/Leitor%20de%20HDs%20v5.10%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.9](versoes/v5.9)):
+Textos da versão, na mesma pasta ([versoes/v5.10](versoes/v5.10)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
