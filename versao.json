@@ -1,20 +1,20 @@
 {
-  "versao": "5.11",
-  "windows": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.11/Leitor%20de%20HDs%20v5.11%20(Windows).exe",
-  "mac": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.11/Leitor%20de%20HDs%20v5.11%20(Mac).zip",
-  "mac_apple": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.11/Leitor%20de%20HDs%20v5.11%20(Mac%20com%20chip%20Apple).zip",
-  "windows_instalador": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.11/Instalar%20Leitor%20de%20HDs%20v5.11%20(Windows).exe",
+  "versao": "5.12",
+  "windows": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.12/Leitor%20de%20HDs%20v5.12%20(Windows).exe",
+  "mac": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.12/Leitor%20de%20HDs%20v5.12%20(Mac).zip",
+  "mac_apple": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.12/Leitor%20de%20HDs%20v5.12%20(Mac%20com%20chip%20Apple).zip",
+  "windows_instalador": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v5.12/Instalar%20Leitor%20de%20HDs%20v5.12%20(Windows).exe",
   "pagina": "https://github.com/michelvier/leitor-de-hds",
   "sha256": {
-    "windows": "1c14f2eaf7d47272372843971972dfdd9712854761c754b58df81c6f1073a216",
-    "mac": "502a0a8e772f89f5b407f9bd23097ad0b41050d040864f64f2bbf9b7887be6dc",
-    "mac_apple": "91c1317331878270b908a13f22534a52e4b7c6186a4f28ba1838d4757102bb92",
-    "windows_instalador": "d4d25234070d881564fc4cfb739c77f6d3997a2f0a91807b2469455ee62a4a26"
+    "windows": "71e8586d2023e63ff2e42f639c528f2917e4e25cb75ed14c81a1249648f1b919",
+    "mac": "c4513acf3d79be1e7c12cc7a11f3ccb844972b80c6384af6ab2c8acc0361fb11",
+    "mac_apple": "89096d57879b571c5eab25c72e7776d9d5e40033c96381a043d29499c26d1c61",
+    "windows_instalador": "8019259c00e8bef0b79be55828a292ae03702cba9c3efc6a70965271357db4da"
   },
   "tamanho": {
-    "windows": 20892672,
-    "mac": 11528798,
-    "mac_apple": 11098715,
-    "windows_instalador": 10608772
+    "windows": 20906496,
+    "mac": 11536222,
+    "mac_apple": 11102132,
+    "windows_instalador": 10610526
   }
 }
