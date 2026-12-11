@@ -1,0 +1,1680 @@
+LEITOR DE HDs · Beta · v5.16 · THE YOUTH
+Programa para Windows e para Mac. Não precisa instalar nada.
+  Windows: Instalar Leitor de HDs v5.16 (Windows).exe  ->  Leitor de HDs (menu Iniciar)
+  Mac:     Leitor de HDs v5.16 (Mac).zip  ->  Leitor de HDs (aplicativo, na pasta Aplicativos)
+Abre uma janela só, com o ícone da The Youth, sem janela de texto junto.
+Fechar a janela não encerra o leitor: ele fica num ícone perto do relógio (veja
+O ÍCONE PERTO DO RELÓGIO).
+
+
+O QUE MUDOU NA v5.16 (Beta)
+- "Procurar e copiar" agora se chama COLLECT, e a parte principal dele são
+  as pastas: todas as torres numa tela só, pasta por pasta, sem precisar
+  ligar nenhuma. Com a conta do Acervo, aparecem também as torres que este
+  computador nunca leu (vêm do banco de dados).
+- As pastas abrem em colunas, lado a lado, como no Finder: clique na torre,
+  depois na pasta, e assim por diante; a última coluna mostra o arquivo, com
+  a miniatura quando existe. Quem preferir a lista antiga troca em "Ver:
+  colunas | lista" (fica lembrado).
+- A barra de baixo acompanha a tela: quanto está marcado, de quantas torres
+  sai e quais estão ligadas ou desligadas.
+- Filtros: por job (o número ou o nome, como no Acervo), por ano, só as
+  torres ligadas, e sem as pastas de transcode e proxy.
+- O pedido por texto continua, recolhido em "Colar um pedido (lista de
+  arquivos)…": serve para quando já existe uma lista fechada de arquivos.
+- Nome repetido (o mesmo C0001 em dois dias de filmagem): o leitor não
+  escolhe sozinho. Mostra os candidatos lado a lado, com a miniatura, a pasta
+  e o tamanho, e só vai para o SSD o que você apontar com "é este".
+- Jobs das pastas sem a torre ligada: o botão "jobs" continua na ficha depois
+  de ejetar, e aparece também no Collect ("jobs desta torre…") e em
+  Configurar > Jobs das torres (escreva o código da torre).
+- Palpite do job e do ano: para cada pasta sem job, o leitor já procura no
+  Acervo o que o nome da pasta ou a lista antiga da planilha sugerem; você
+  confirma com "é este". O ano vem da lista antiga, do nome da pasta ou das
+  datas dos arquivos; sem nenhum, a pasta fica em S/A (sem ano).
+- O botão "descartar" saiu da leitura em sequência.
+- Banco de dados sem espaço: se o banco parar de aceitar escritas, a janela
+  diz isso com todas as letras. As leituras ficam guardadas neste computador
+  e sobem sozinhas quando o espaço for aumentado.
+
+
+O QUE MUDOU NA v5.15 (Beta)
+- Velocidade: a leitura que você pede (Ler os marcados ou a sequência) roda
+  sempre na velocidade máxima. Até a v5.14, uma torre lida sozinha ao ser
+  ligada (com prioridade baixa, para não pesar no computador) deixava lentas
+  também as outras leituras. E a sequência e "Ler os marcados" dividem as
+  vagas, em vez de uma esperar a outra acabar.
+- Quantos discos ao mesmo tempo: escolha ao lado dos botões de ler (de 1 a 8;
+  fica lembrado). Vale para as duas formas de ler.
+- O código do disco pode ser dado ou trocado enquanto ele é lido: a leitura é
+  guardada com o código que estiver no campo quando acabar. Na sequência,
+  digitar o número já confirma (se o número for de outro disco, o leitor
+  pergunta).
+- O painel da leitura em sequência só fica vermelho para um problema que
+  acabou de acontecer. Disco desligado antes de ser lido não é erro, e o disco
+  lido por "Ler os marcados" sai da fila da sequência como lido.
+- Ejetar: o leitor confere que o disco saiu mesmo; se não saiu, ejeta o HD
+  inteiro e, se ainda continuar, avisa em vez de dizer "pode desligar".
+- "jobs", em cada disco e em cada ficha da sequência: as pastas da raiz da
+  torre, com o job de cada uma, procurado pelo número ou pelo nome. Pode ser
+  feito enquanto a torre é lida. Vai para o Acervo (a pasta ligada ao filme
+  do job) assim que a leitura chega ao banco de dados. Pede a conta do Acervo
+  de administração.
+
+O QUE MUDOU NA v5.14 (Beta)
+- Ler discos e ler em sequência ficaram juntos, embaixo dos discos ligados:
+  "Ler todas em sequência", "Ler os marcados" e "opções…".
+- "Ler todas em sequência" começa com um clique, sem número inicial e sem
+  quantidade: lê as torres reconhecidas que já estão ligadas e cada torre
+  que você ligar depois, com o número que ela já tem no cadastro.
+- Torre que o leitor não reconhece é lida com o código provisório (SN- e o
+  começo do ID do volume), guardada sozinha e numerada depois, sem reler. Não
+  ganha mais um número novo inventado.
+- As opções (quantas ao mesmo tempo, ejetar, o modo antigo de numerar torres
+  novas em ordem) ficam em "opções…" e são lembradas da última vez.
+- Com um disco sendo lido, o disco ligado depois aparece na lista e pode ser
+  marcado: ele entra na mesma leitura, na vaga livre seguinte (até 3 ao
+  mesmo tempo), sem esperar a primeira acabar.
+- Perto do limite de espaço, a janela mostra quanto do computador é do
+  próprio leitor, e de quê. O leitor não apaga nada sozinho.
+- A sugestão de número não pula mais para a T10000 (o disco de teste T9999).
+- "Faltam ler N de M torres desde [dia]": as torres lidas antes do começo da
+  releitura (e as nunca lidas), na ordem que você escolher: número (o
+  padrão), tamanho, ocupado, ano ou última leitura.
+- No Mac, a torre que o leitor já conhece é ejetada sozinha depois de lida e
+  guardada, também com "Ler os marcados" (desliga em "opções…"). A leitura
+  sozinha, de torre ligada para outra coisa, não ejeta.
+- Toda leitura, também a conferência sem mudança, guarda o modelo do HD e a
+  caixa (fabricante e produto, como "LaCie d2 Professional").
+
+O QUE MUDOU NA v5.13 (Beta)
+- Torre sem número escrito: em cada disco da lista, "Identificar / ler sem
+  número". Só lê: nada é escrito, renomeado ou apagado no disco.
+- Identificar mostra o nome do volume, o ID, o formato, a capacidade, o
+  modelo, a série e as pastas da raiz. Se o banco de dados conhece o volume,
+  diz qual torre é, quando foi lida e quantos arquivos o banco tem dela (e
+  oferece reler, se a leitura anterior ficou vazia ou sem lista). Se não
+  conhece, mostra as torres de mesmo modelo e capacidade, para comparar.
+- Ler sem número: a torre é lida com um código provisório, "SN-" e o começo
+  do ID do volume. Ela entra na busca, na cópia e na entrega como as outras,
+  e vai para o banco de dados marcada como provisória.
+- Dar número: troca o código provisório pelo da etiqueta, sem reler (no
+  painel do disco ou em Torres). Se o número já existe com outro volume, o
+  leitor avisa e pergunta antes. As leituras provisórias ficam guardadas.
+- No Mac, a série do disco é procurada também fora da USB (SATA e NVMe).
+
+O QUE MUDOU NA v5.12 (Beta)
+- Em Procurar e copiar, "Onde procurar" aceita torres, pastas e jobs,
+  misturados: "T075; T074/NOME_DA_PASTA; 1132". O job pode ser o número
+  ("1132", "DC 1132", "1132 Google") ou o nome do filme.
+- As pastas de um job não levam o número no nome: quem liga o job às pastas
+  é o Acervo. O leitor mostra as pastas do job, com caixinhas, e só procura
+  depois de "Procurar nestas pastas". Cada pasta diz se foi confirmada no
+  Acervo ou se é só sugestão.
+- Pasta de mídia derivada (Avid MediaFiles, proxy) vem desmarcada: nunca
+  vale como bruto.
+- Pede a conta do Acervo (Configurar > Banco de dados). Sem ela, o que você
+  escreveu vale como palavras no nome da pasta, como antes, e a janela avisa.
+
+O QUE MUDOU NA v5.11 (Beta)
+- O número do disco não muda ao formatar. Até a v5.10 o leitor reconhecia o
+  disco só pelo volume, e formatar cria um volume novo: um SSD formatado
+  aparecia como disco nunca lido. Agora o disco tem também a identidade do
+  aparelho: o número de série, o modelo e a capacidade. SSD formatado com o
+  mesmo nome volta com o código dele, com cadeado.
+- A primeira leitura do volume novo é feita por alguém: a torre reconhecida
+  pelo aparelho não é lida sozinha. Na leitura em sequência, o código vem
+  para confirmar.
+- Formatar vira um evento no Histórico: "volume novo no mesmo aparelho
+  (formatado depois de 02/12/2026)". A lista anterior fica no histórico.
+- Série de caixa nunca vale: numa caixa ou dock, a USB dá a série da caixa,
+  igual para todo HD que passa por ela. A série vista em dois discos de
+  códigos diferentes nunca mais serve para reconhecer.
+- Com outro nome de volume, o código só é sugerido (um HD novo num dock que
+  já leu outro HD tem a série do dock, mas não o nome do outro).
+- A série que o próprio disco dá no SMART (por dentro da caixa) também é
+  guardada.
+
+O QUE MUDOU NA v5.10 (Beta)
+- Bruto, transcode e proxy: a leitura passa a guardar, de cada mídia, o que
+  diz de onde ela veio: o programa ou o aparelho que gravou o arquivo
+  (câmera, Resolve, Avid, Media Encoder), o nome do rolo, o nome do clipe
+  escrito dentro do arquivo (a mídia do Avid tem o nome do arquivo
+  embaralhado), a identidade do material e a data de criação do cabeçalho.
+  Vale também para as sequências de imagens (DPX, EXR) e para as fotos.
+  Com o nome do clipe, o timecode e a duração, que já saíam, é o que liga um
+  transcode ao bruto dele. Isso só se lê com a torre ligada.
+- Vale para todos os arquivos: antes, parte disso só ficava na cópia do
+  cabeçalho, que para em 2 GB por torre.
+- Projetos: além do Premiere, entram os bins do Avid (.avb), os AAF, os
+  projetos do DaVinci (.drp, .drt, .drb), do After Effects (.aep, .aepx), os
+  roteiros do Nuke (.nk) e o OpenTimelineIO. Do projeto fica só a lista dos
+  nomes das mídias que ele cita; o arquivo do projeto não sai do disco. As
+  cópias automáticas (Avid Attic, Auto-Save) não entram. Cada leitura
+  olha até 40 GB de projetos; se a torre tiver mais, a leitura seguinte
+  continua de onde esta parou.
+- Nome de pessoa e lugar (operador, diretor, GPS) não são guardados.
+- Torre de formato Mac (APFS, HFS+) não é mais lida no Windows: lá as datas
+  e alguns nomes dos arquivos saem diferentes dos do Mac, e o banco de
+  dados registrava a torre inteira como mudada. O leitor avisa e pede para
+  ler num Mac. Torre de formato exFAT continua sendo lida nos dois.
+- Torre já lida com a v5.9: na próxima leitura, o leitor aproveita o que já
+  tinha guardado e só abre de novo os arquivos que precisar.
+- O leitor nunca apaga nada. Dizer o que é transcode e quanto espaço ele
+  ocupa vem depois, no banco de dados, a partir do que a leitura guarda.
+
+O QUE MUDOU NA v5.9 (Beta)
+- Os metadados de cada mídia vão para o banco de dados e aparecem no Acervo,
+  na ficha do arquivo: duração, timecode, quadros e fps, resolução, codec,
+  câmera (fotos) e áudio (canais e amostragem); num quadro de uma sequência
+  de imagens, os da sequência inteira.
+- O leitor manda o que a coleta já calcula, depois que a leitura está no
+  banco: a coleta mais nova de cada torre, de 1.000 em 1.000. Vale também
+  para as leituras que já estão no computador: nada precisa ser relido.
+- Só torres (SSD não é armazenamento) e nunca aparelho pessoal.
+
+O QUE MUDOU NA v5.8 (Beta)
+- Miniaturas: uma imagem pequena de cada vídeo, de cada sequência de imagens
+  (DPX, EXR, DNG… numerados: a do quadro do meio) e de cada foto das torres.
+  Aparecem na árvore de Procurar e copiar (clique na miniatura para aumentar)
+  e dentro dos blocos dos arquivos no mapa.
+- Quem faz: o próprio leitor, sozinho, com a torre ligada e quando o trabalho
+  pesado pode rodar (nos computadores de quem trabalha, com o computador
+  parado há 10 minutos e na tomada; na estação e no computador dedicado ao
+  leitor, sempre). Nunca durante uma leitura ou uma cópia, e "Pausar" vale
+  também aqui. A primeira tela mostra o andamento ("Miniaturas da T084: 1.234
+  de 20.000 arquivos"). Pode desligar o disco quando quiser: continua do mesmo
+  ponto na próxima vez que ele for ligado. O que já foi feito não é refeito.
+- A torre só é lida: o programa das imagens abre cada arquivo para leitura e
+  a miniatura é guardada na pasta de trabalho do leitor (pasta "miniaturas").
+- Só torres. SSD não entra (SSD não é armazenamento), nem aparelho pessoal.
+- Ficam sem miniatura: RED (.r3d), Blackmagic RAW (.braw), ARRIRAW e RAW de
+  câmera fotográfica (pedem o programa do fabricante; o proxy da mesma pasta,
+  se houver, tem a dele), arquivos escondidos e as pastas de cache dos
+  programas de edição (Avid MediaFiles, Media Cache, Render Files…).
+- Banco de dados: as miniaturas vão para o banco (com o sigilo do Acervo: o
+  que não pode subir fica só no computador que fez) e as que outro computador
+  fez vêm de lá quando alguém abre a pasta. Enquanto o banco estiver com as
+  miniaturas desligadas, elas ficam só no computador que fez.
+
+O QUE MUDOU NA v5.7 (Beta)
+- Os testes dos aparelhos pessoais ficam fora de tudo: as leituras de 20 a
+  23/11/2026 (os dias em que pen drives, cartões e HDs pessoais foram
+  testados) não aparecem em Torres, Saúde, Espaço nem no Histórico, não vão
+  para o banco de dados nem para a planilha de transporte, e não fazem o
+  leitor reconhecer um pen drive como torre. Os arquivos delas continuam na
+  pasta das leituras: o leitor só deixa de olhar para elas.
+- Disco com menos de 200 GB não aparece para ler, mesmo com código (nenhuma
+  torre ou SSD da produtora é tão pequeno). Leitura de disco com menos de
+  200 GB de capacidade e de ocupado não vai para lugar nenhum.
+- A capacidade e o espaço livre do fim da leitura só valem medidos no próprio
+  disco. Se o disco sai e volta, e o leitor não consegue conferir que é o
+  mesmo volume, no mesmo lugar e com a mesma capacidade, ficam os números do
+  começo da leitura. (Antes, a T035 chegou ao banco com 121 GB, que eram do
+  SSD do computador.)
+- Histórico, um botão novo na barra da esquerda: o que o leitor já fez no
+  banco de dados, leitura por leitura, de todos os computadores. Quando, que
+  disco, de que computador e versão, o que aconteceu (entrou no banco,
+  conferida sem mudança, recebida, descartada), o que mudou, quanto tempo
+  levou, os erros e as vezes que o disco saiu durante a leitura. Embaixo, as
+  leituras deste computador que ainda não foram para o banco. Dá para filtrar
+  por disco (T92 ou T092), computador ou versão, e ver só as com problema. O
+  banco inteiro aparece com a conta do Acervo.
+- Saúde mostra todas as vezes que o disco saiu durante uma leitura (e se ela
+  ficou cortada), com a data, o computador e quanto tempo o leitor esperou.
+- Mapa de todo o armazenamento, em Espaço e em Torres: todas as torres
+  juntas, cada uma do tamanho da capacidade, com as pastas e o espaço livre
+  dentro, como no WinDirStat. Clicar numa torre entra nela; clicar numa pasta
+  entra na pasta, nível por nível, até os arquivos (vídeo, áudio, imagem e os
+  outros, cada um com uma cor). As migalhas no alto voltam para qualquer
+  nível, e "abrir na árvore de Procurar e copiar" leva a pasta para a árvore.
+  Os níveis vêm do banco, com a conta do Acervo, ou das leituras deste
+  computador.
+- O Tetris ficou como o WinDirStat: em cada coluna, as pastas são retângulos
+  do tamanho que ocupam, com as mesmas cores do mapa. Em Jogadas, "ver no
+  Tetris" desenha a jogada: a peça que sai fica tracejada, uma seta vai até a
+  torre de destino e "cai aqui" mostra onde ela entra. "depois" mostra as
+  colunas como ficam, e "ver o Tetris depois de todas as jogadas" mostra o fim
+  de todas. Só mostra: o leitor não move nada.
+- Conferir pelos arquivos vale para pastas de qualquer nível (por exemplo, a
+  pasta do bruto de um job que está em duas torres).
+- SSD não conta como cópia: os SSDs estão sempre em trânsito (emprestados,
+  para limpar ou limpos), então "também em", em Torres e em Espaço, só diz
+  torres, e o mapa de todo o armazenamento é o das torres. No cartão de um
+  SSD, "também em" diz as torres onde aquilo já está guardado.
+
+O QUE MUDOU NA v5.6 (Beta)
+- Vários discos ao mesmo tempo: os discos marcados são lidos juntos, até 3
+  (os volumes do mesmo HD, um depois do outro, porque dividem a mesma
+  cabeça de leitura). A janela mostra um quadro por disco, com a fila
+  embaixo, e "Parar" vale para todos. O ícone perto do relógio diz quais
+  discos estão sendo lidos.
+- Ler de novo uma torre que não mudou leva segundos: se os arquivos, os
+  tamanhos e as datas são os mesmos da última leitura completa dela neste
+  computador, os metadados das mídias e as capas dessa leitura continuam
+  valendo. Fica guardada só uma conferência pequena, sem arquivo novo, e o
+  banco de dados não recebe a lista de novo. Se algo mudou, o leitor abre só
+  o que mudou.
+- A verificação do sistema de arquivos (Mac) é feita numa torre por vez; as
+  outras continuam lendo e esperam a vez. A que deu certo vale por um dia: a
+  mesma torre, no mesmo dia, não é verificada de novo (a Saúde diz de quando
+  ela é). Se achou problema, ela é feita de novo em toda leitura pedida.
+- Antes do SMART, da verificação e da USB, o leitor confere que o disco no
+  lugar ainda é o mesmo (um disco que sai e volta ganha outro nome no
+  sistema, que podia ser o de outro disco). Se não der para conferir, essas
+  três partes ficam de fora da leitura, com o motivo.
+- Pen drives e cartões de memória não aparecem na lista e não são lidos
+  (removíveis, com menos de 900 GB, sem código da produtora no nome e nunca
+  lidos antes). Aparelho pessoal nunca entra no banco de dados.
+- A capa por palpite ficou melhor: o leitor foge dos clipes de câmera e tira
+  as imagens de até 3 vídeos do job. Veja OS QUADROS DOS FILMES PRONTOS.
+- Espaço tem botões fixos no alto (Tetris, Jogadas, Próximas peças, Onde
+  cabe, Espaço livre, Cópias inteiras, Mesmo job em mais de uma torre), que
+  levam direto a cada parte.
+- Tudo ligado, com um clique:
+  - no Tetris, a peça acende o mesmo job nas outras torres, diz onde mais ele
+    está e mostra o mapa da torre logo abaixo, com a pasta do job acesa; a
+    coluna mostra a torre e o mapa dela. Com poucas torres, as colunas ficam
+    mais largas;
+  - a pasta do mapa (em Espaço e em Torres) abre na árvore de Procurar e
+    copiar;
+  - "também em T092" (em Torres e no Tetris), as cópias inteiras, o mesmo job
+    em mais de uma torre e as jogadas levam para Comparar, já comparando as
+    duas pastas;
+  - Comparar sugere os pares das leituras e completa os códigos dos discos
+    lidos.
+- O resultado da leitura aparece na ordem da lista dos discos, e o "?" de
+  ajuda ficou mais fácil de clicar.
+- No Mac antigo (macOS 10.13), os botões e o fundo da janela ficam no lugar
+  certo.
+
+
+O QUE MUDOU NA v5.5 (Beta)
+- A conta do Acervo no leitor: em Configurar > Banco de dados, entre uma vez
+  em cada computador com o mesmo e-mail e a mesma senha do Acervo. É com ela
+  que as leituras e as capas vão para o banco de dados, no lugar da chave do
+  robô. Veja A CONTA DO ACERVO NO LEITOR.
+- O leitor não escreve mais na planilha da equipe (a V2) nem no ÍNDICE DE
+  ARQUIVOS. As leituras vão para o banco de dados e aparecem no Acervo. A
+  planilha continua sendo lida, e a planilha de transporte continua levando
+  as leituras até a estação. Nada foi apagado da planilha.
+- Torres, Saúde e Espaço com o banco inteiro: com a conta do Acervo, as telas
+  mostram todas as torres e SSDs do banco, lidos em qualquer computador, e
+  não só as leituras guardadas neste. De cada disco vale a leitura mais nova.
+- O Tetris das torres, em Espaço. Veja O TETRIS DAS TORRES.
+
+
+A CONTA DO ACERVO NO LEITOR (desde a v5.5)
+- Em Configurar > Banco de dados > Conta do Acervo: e-mail e senha do Acervo,
+  e "Entrar". Uma vez em cada computador. Sem conta, a primeira tela mostra
+  "entrar com a conta do Acervo".
+- Mandar as leituras e as capas pede a conta com o papel de leitura de HD (ou
+  de administração) no Acervo, ativa e liberada. A conta só de consulta, ou
+  ainda esperando a liberação, entra, mas as leituras continuam guardadas
+  neste computador (ou vão pela chave do robô, se ela estiver aqui) até um
+  administrador mudar o papel. O leitor confere o papel de tempos em tempos.
+- A senha não fica guardada: ela vai uma vez para a Supabase. O leitor guarda
+  só a entrada, num arquivo escondido da pasta BKP-THE-YOUTH
+  (.conta-do-acervo), que só o dono do computador lê e que nunca vai para o
+  cofre, para "levar" nem para o banco. A entrada se renova sozinha.
+- "Sair" encerra a entrada na Supabase e tira a entrada do arquivo.
+- Se a entrada vencer (por exemplo, a senha foi trocada no Acervo), a janela
+  pede para entrar de novo. Nenhuma leitura se perde.
+- A chave do robô continua valendo onde ela está, até cada computador entrar
+  com a conta. Ela também continua servindo para o que é do Google: ler a
+  planilha da equipe e levar as leituras até a estação.
+
+
+O TETRIS DAS TORRES (desde a v5.5)
+Em Espaço, no alto. Só mostra: o leitor não move nada.
+- Cada torre é uma coluna, da altura da capacidade. Cada pasta do primeiro
+  nível (um job, quase sempre) é uma peça, da altura do tamanho. A cor diz se
+  a pasta só existe ali, se tem uma cópia inteira em outra torre (mesmo nome,
+  mesmo tamanho e mesmo número de arquivos) ou se o job está repartido (o
+  mesmo nome, com outro tamanho, em mais de uma torre). Listrado: a torre só
+  tem os totais (lida por uma versão antiga: leia de novo) ou nunca foi lida
+  (vem do inventário da planilha).
+- O placar: torres lidas, espaço livre, jobs com cópia inteira, jobs
+  repartidos, linhas completas, combos e quanto muda de torre.
+- Jogadas: o roteiro para juntar cada job repartido numa torre só. O destino
+  é a torre que já tem a maior parte, se o resto couber nela; senão, uma torre
+  onde o job inteiro cabe. "Linha completa": o job fica inteiro numa torre.
+  "Combo": a torre de onde ele sai fica vazia. Job que já tem cópia inteira em
+  outra torre não entra nas jogadas.
+- Clique (desde a v5.6): numa peça, o mesmo job acende nas outras torres e o
+  mapa da torre aparece logo abaixo; numa pasta do mapa, ela abre na árvore de
+  Procurar e copiar; "comparar as partes", em cada jogada, compara as duas
+  partes do job pelas listas de arquivos.
+- Próximas peças: as pastas dos SSDs que ainda não estão inteiras numa
+  torre, com a torre sugerida (a que já tem parte do mesmo job; senão, a mais
+  justa onde a pasta cabe inteira). Quando nada cabe: "Falta espaço", com o
+  tamanho da torre nova que resolveria.
+- Cada torre guarda 5% livres: o Tetris nunca enche uma torre até o fim. Torre
+  com defeito, para aposentar ou em revisão (no inventário) não recebe peças.
+- "conferir pelos arquivos": pergunta ao banco, arquivo por arquivo (mesmo
+  caminho dentro da pasta e mesmo tamanho), o que cada parte do job tem que as
+  outras não têm. "Tudo também está em outra parte" quer dizer que aquela
+  parte está inteira em outro lugar.
+- Cada jogada é feita pela equipe: copiar, conferir pelos arquivos e só então
+  liberar na torre de origem.
+
+
+O QUE MUDOU NA v5.4 (Beta)
+- A saúde inteira de cada disco, na mesma passada da leitura (como o DriveDX e
+  o Utilitário de Disco). Veja A SAÚDE DO DISCO.
+- Torres, Saúde e Espaço têm o botão Torres | SSDs: as torres aparecem por
+  padrão, sem os SSDs no meio.
+- Quadros sem repetir: filme que já tem quadros (o mesmo arquivo, numa
+  leitura anterior de qualquer torre deste computador ou no banco de dados)
+  não vai de novo para o ffmpeg. O leitor reconhece o filme pela impressão
+  rápida (tamanho, começo e fim do arquivo), mesmo em outra pasta ou em outra
+  torre. Na leitura pedida, os quadros podem levar até 90 minutos por torre.
+- No Mac, um aplicativo só, sempre: a versão nova chega numa pasta da
+  BKP-THE-YOUTH, fora da pasta Aplicativos, e toma o lugar do "Leitor de
+  HDs" assim que a anterior fecha. A anterior vai para a pasta das versões
+  antigas, sem apagar nada. Na pasta Aplicativos (e no Launchpad), o leitor
+  aparece uma vez só.
+- No Mac, a janela é sempre a do próprio leitor. Se uma janela do navegador
+  sobrar de uma versão anterior, ela avisa e fecha sozinha.
+- Espaço na pasta de trabalho: com menos de 10 GB livres, nenhuma leitura
+  nova começa (a leitura em massa não enche o computador). A janela avisa
+  quando faltar pouco.
+
+
+A SAÚDE DO DISCO (desde a v5.4)
+Com o disco ainda ligado, depois dos quadros, o leitor olha:
+- O SMART, em toda leitura (inclusive na leitura sozinha): o que o próprio
+  disco guarda sobre ele. A avaliação do disco (aprovado ou falhando),
+  setores realocados, pendentes e incorrigíveis, erros de cabo, horas ligado,
+  temperatura, o registro de erros e o último teste. Quem lê é o smartctl
+  (smartmontools), um programa de fora: ele só pergunta ao disco, não começa
+  teste, não liga nem desliga nada e não grava nada. Na primeira vez o leitor
+  baixa o smartctl (menos de 1 MB) do mesmo lugar das atualizações, confere a
+  impressão digital e guarda em BKP-THE-YOUTH/ferramentas.
+  - No Mac, o SMART de disco USB só aparece com um driver de USB (o do DriveDX,
+    por exemplo). Sem ele, a tela Saúde diz isso.
+  - No Windows, o SMART precisa do leitor aberto como administrador. Sem isso,
+    a tela Saúde diz isso.
+- A verificação do sistema de arquivos, só na leitura pedida (à mão ou em
+  sequência) e só no Mac, nas torres HFS+ e APFS: é o Primeiros Socorros do
+  Utilitário de Disco, só verificando ("diskutil verifyVolume"). Nada é
+  consertado nem gravado. O leitor deixa o disco montado durante a
+  verificação. As torres ExFAT ficam de fora (verificar nelas exige
+  desmontar). Pode levar alguns minutos por torre. Desde a v5.6, uma torre
+  por vez, e a verificação sem problema vale por um dia (a mesma torre, no
+  mesmo dia, não é verificada de novo).
+- Os sinais da própria leitura: erros, disco que saiu no meio e arquivos que
+  demoraram a abrir (setor fraco costuma aparecer assim).
+A nota: RISCO quando o disco diz que está falhando, há setor pendente ou
+incorrigível, os setores realocados aumentaram de uma leitura para a outra, ou
+a verificação achou problema (não é para consertar a torre: copie o que importa
+primeiro). ATENÇÃO com setores realocados, erros no registro, temperatura alta,
+disco velho (40 mil horas ou mais), erro de leitura, disco que saiu no meio ou
+arquivos lentos. Tudo vai junto com a leitura para o banco de dados.
+
+
+O QUE MUDOU NA v5.3 (Beta)
+- Torres reconhecidas em qualquer computador: o leitor pergunta ao banco de
+  dados quais discos já têm código (pelo volume, lido no Mac ou no Windows, e
+  pelo número de série do HD) e guarda a resposta neste computador. Funciona
+  quando a função "cadastro" estiver no banco; até lá, vale o de antes.
+- Cadeado no código: disco reconhecido fica com o código travado. Para
+  mudar, clique em "travado", leia o aviso e confirme.
+- A leitura sozinha completa o que falta: torre conhecida cuja última leitura
+  ficou sem os metadados das mídias ou sem as capas é lida por inteiro quando
+  é ligada (uma vez por ligada). Fora da estação, só com o computador parado
+  (modo cortesia). Se nada mudou nos arquivos, o resultado diz isso e que a
+  leitura completou o que faltava.
+- Capas: a janela mostra quantos filmes já foram para o banco. Se o leitor
+  for fechado no meio, o envio continua do mesmo ponto quando ele abrir.
+- Procurar e copiar acha também pastas (até o terceiro nível) e jobs, pelo
+  nome da pasta ou pelo número do job, com "abrir na árvore" e "marcar
+  para copiar".
+- Botões novos na barra lateral, todos só de leitura, com o que está guardado
+  neste computador (na estação, todas as torres):
+  - Torres: cada torre e SSD, com as pastas, onde mais cada pasta está, a
+    saúde e o mapa (retângulos do tamanho das pastas, como o WinDirStat).
+    Desde a v5.6, a pasta do mapa abre na árvore de Procurar e copiar, e
+    "também em T092" compara as duas pastas.
+  - Saúde: erros de leitura, disco que sai no meio e o aviso do sistema
+    (SMART), com "risco", "atenção" ou "ok".
+  - Comparar: duas torres, SSDs ou pastas (T70 e T71, ou T70/JOB), pelos
+    nomes e tamanhos dos arquivos: o que está nos dois, só em um, e por pasta.
+  - Espaço: onde tem espaço, onde cabe um job de tal tamanho, cópias inteiras
+    prováveis e o mesmo job em mais de uma torre.
+- No Mac, um aplicativo só: "Leitor de HDs", sem a versão no nome. A versão
+  anterior vai para a pasta das versões antigas, sem apagar nada.
+
+
+O QUE MUDOU NA v5.2 (Beta)
+- Releitura rápida: ao ler de novo um disco, o leitor lista tudo (segundos)
+  e só abre os arquivos novos ou que mudaram (caminho, tamanho ou data). O
+  resto ele copia da leitura anterior do mesmo disco, guardada neste
+  computador. Na primeira leitura com a v5.2 de um disco lido por versão
+  mais antiga, os cabeçalhos das mídias ainda são abertos uma vez.
+- Filme pronto em mais jeitos de arrumar as pastas: além da pasta de
+  entrega, vale o export mais recente de cada pasta de export (EXP, EXPORT,
+  OUT, SAIDA, OUTPUT…), com preferência para ON, ONLINE, FINAL e MASTER; e,
+  se nada disso existir, um vídeo com cara de exportado, marcado como
+  palpite. Nomes em português, inglês e espanhol.
+- As capas vão para o banco de dados: de cada filme pronto, a capa e duas
+  alternativas, comprimidas, para o Acervo mostrar. Vão depois da leitura,
+  com a mesma chave do robô.
+- O programa das imagens (ffmpeg) passa a baixar quando o leitor abre.
+
+
+O QUE MUDOU NA v5.1 (Beta)
+- Quadros dos filmes prontos: na leitura feita à mão, depois dos metadados, o
+  leitor tira 9 imagens de cada filme pronto do disco e guarda num arquivo
+  "_quadros.zip" ao lado da leitura, neste computador. Na torre nada é
+  gravado. Veja OS QUADROS DOS FILMES PRONTOS.
+
+
+OS QUADROS DOS FILMES PRONTOS (desde a v5.1)
+- O que é filme pronto: vídeo (.mov, .mp4, .m4v, .mxf) de 5 segundos a 10
+  minutos, com lado maior de 1280 pontos ou mais, dentro de uma pasta de
+  entrega (ENTREGA, MASTER, FINAL, FINAIS, HERO), ou numa pasta de export
+  (OUT, EXP, EXPORT) com FINAL, APROVADO ou MASTER no nome.
+- O que nunca entra: bruto, proxy, mídia do Avid, making of, pasta pessoal,
+  Meu Drive, referência, teste, e arquivo com OFFLINE, WIP ou PREVIEW no nome.
+- De cada filme saem 9 imagens, entre 10% e 90% da duração. O leitor dá uma
+  nota a cada uma (preta, estourada, lisa, borrada, repetida) e marca a capa
+  e duas alternativas, que são guardadas também em tamanho grande.
+- Quem tira as imagens é o ffmpeg 6.0, um programa de fora. Ele só lê o
+  arquivo e devolve a imagem ao leitor; não grava nada na torre e não fala
+  com a internet. Na primeira vez o leitor baixa o ffmpeg (de 20 a 30 MB) do
+  mesmo lugar das atualizações, confere a impressão digital e guarda em
+  BKP-THE-YOUTH/ferramentas. A leitura feita enquanto ele baixa fica sem os
+  quadros e avisa; eles entram na leitura seguinte do disco.
+- O melhor palpite (desde a v5.2): job sem pasta de entrega nem de export
+  ganha uma imagem de um vídeo com cara de exportado, marcada como palpite.
+  Desde a v5.6, o leitor dá uma nota a cada vídeo do job: nome de clipe de
+  câmera (A001C002, C0001, MVI_1234, Reel1_045…) e pasta de câmera (REEL,
+  DIA 2, 4K, PRORES…) tiram pontos; nome de corte (FINAL, v3, 30s, 16x9,
+  ONLINE…) e pasta de edição (EXPORT, POS, EDICAO, RENDER…) somam. O de nota
+  mais alta é o palpite. Mais dois vídeos do job também dão imagens, de
+  preferência outros clipes (o mesmo clipe em outro formato é a mesma
+  imagem) e de outras pastas: 3 imagens de cada vídeo, e a capa e as duas
+  alternativas saem de vídeos diferentes. As capas por palpite feitas antes
+  da v5.6 são refeitas uma vez, na leitura seguinte da torre; só elas voltam
+  ao ffmpeg, os outros filmes aproveitam os quadros. As opções novas tomam o
+  lugar das antigas no Acervo.
+- A etapa tem teto de 20 minutos por disco. O que faltar fica para a próxima
+  leitura, que aproveita os quadros já tirados dos filmes que não mudaram.
+- O cofre (W13) leva o "_quadros.zip" junto com a leitura.
+- Desde a v5.2, a capa e duas alternativas de cada filme vão para o banco
+  de dados, comprimidas (as outras imagens ficam só neste computador e no
+  cofre).
+
+
+O QUE MUDOU NA BETA (v5.0)
+- A tela de todo dia ficou menor: a linha do banco de dados, os discos ligados
+  e "Ler os marcados". A planilha saiu dela. Se este computador estiver ligado
+  à planilha da equipe (Configurar > Banco de dados), as leituras continuam
+  indo para ela, sem aparecer na janela.
+- O resultado de cada leitura diz se ela já está no banco de dados (o que o
+  Acervo mostra) e quanto tempo levou. O "?" ao lado mostra o tempo de cada
+  etapa.
+- Só é lido disco com código de torre (T77) ou de SSD (W6); o tipo vem do
+  código. Aparelho pessoal nunca entra no banco.
+- Código que já é de outro disco: o leitor pergunta antes de ler.
+- Se o disco sair no meio da leitura, o leitor espera ele voltar e continua
+  (veja SE O DISCO SAIR NO MEIO DA LEITURA).
+- O computador e os discos não adormecem enquanto o leitor lê ou copia.
+- O mutirão passa a se chamar "Ler vários discos em sequência".
+- Em Configurar: "Procurar atualização" e, em Banco de dados, "Conferir a
+  ligação". Na coluna da esquerda: "Acervo", que abre o site no navegador.
+- Na cópia para SSD: uma torre nunca é destino, e a pasta da entrega nasce com
+  o nome AAMMDD COLLECT (dá para trocar).
+
+
+O QUE ELE FAZ
+A coluna da esquerda tem duas partes e a engrenagem:
+- LER DISCOS: mostra as torres e os SSDs ligados, lê os que você marcar e manda
+  o resultado para o banco de dados. Torre que já foi lida antes é lida de novo
+  sozinha quando é ligada (fora da estação, quando ninguém está usando o
+  computador: veja MODO CORTESIA). Disco novo é perguntado antes, e disco
+  pessoal nunca é lido (desde a v4.0).
+- COLLECT (até a v5.15, "Procurar e copiar"): todas as torres, pasta por
+  pasta, para escolher o que copiar para um SSD; e o pedido por texto, que
+  acha em que torre está o bruto de cada clipe.
+- CONFIGURAR (a engrenagem, desde a v4.2): como este computador trabalha
+  (modo cortesia ou dedicado ao leitor), a aparência da janela e as
+  ferramentas de uso raro: Banco de dados e estação (antes, a aba Catálogo),
+  Jobs das torres e Etiquetas.
+Desde a v4.3, a janela mostra só o essencial. A explicação de cada parte fica
+no "?" ao lado dela: passe o mouse, chegue nele com a tecla Tab ou clique;
+Esc fecha. O leitor de tela do sistema lê a explicação junto.
+
+NAS TORRES ELE SÓ LÊ. Não apaga, não move, não renomeia e não grava nada
+nelas. Só grava fora da própria pasta quando você pede a cópia de arquivos
+para um SSD, e só nesse SSD, sem escrever por cima de nada. E só muda arquivo
+de lugar quando você pede para arrumar a pasta de um pedido, e só dentro
+dessa pasta, no SSD. O leitor não apaga nada, em disco nenhum.
+
+Ler um disco é olhar os nomes, os tamanhos e as datas dos arquivos, como o
+Finder e o Explorador de Arquivos fazem. Na leitura feita à mão e na leitura em
+sequência,
+o leitor faz também a COLETA COMPLETA (desde a v3.0): abre, só para ler, os
+arquivos de apoio (ALE, MHL, relatórios, boletins) e o cabeçalho de cada mídia
+(duração, timecode, codec e os outros metadados), para ninguém precisar religar
+a torre depois. Isso soma em geral alguns minutos por torre (numa torre com
+muitas fotos, perto de uma hora). A leitura automática (torre ligada para uma cópia) não faz a coleta e
+continua levando de segundos a poucos minutos.
+
+
+COMO ABRIR
+
+Windows 10 ou 11 (com instalador desde a v4.1)
+  Dois cliques em "Instalar Leitor de HDs v5.6 (Windows).exe". O instalador não
+  pede senha de administrador: o leitor fica só para quem está usando o
+  computador (em %LOCALAPPDATA%\Programs\Leitor de HDs), com o atalho "Leitor
+  de HDs" no menu Iniciar e na área de trabalho, e aparece em Configurações >
+  Aplicativos > Aplicativos instalados, como qualquer outro aplicativo. No fim,
+  "Abrir o Leitor de HDs".
+  Se aparecer "O Windows protegeu o computador": clique em "Mais informações" e
+  depois em "Executar assim mesmo". O aviso aparece porque o instalador não tem
+  assinatura. Isso só acontece na primeira vez: as versões novas, o próprio
+  leitor baixa e instala, sem o aviso.
+  Jeito mais rápido (baixa o instalador da última versão e abre): no menu
+  Iniciar, abra o PowerShell, cole a linha abaixo inteira e dê Enter.
+
+$ProgressPreference='SilentlyContinue'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; $v=irm https://raw.githubusercontent.com/michelvier/leitor-de-hds/main/versao.json; $f=Join-Path $env:TEMP ([uri]::UnescapeDataString(($v.windows_instalador -split '/')[-1])); iwr $v.windows_instalador -OutFile $f -UseBasicParsing; Start-Process $f
+
+  As leituras, a planilha e o banco continuam na pasta BKP-THE-YOUTH, dentro da
+  sua pasta de usuário (C:\Users\seu nome\BKP-THE-YOUTH), como sempre: o
+  instalador não mexe nela. Quem tinha uma versão anterior à v4.1 guardada na
+  BKP-THE-YOUTH pode instalar sem medo. O programa antigo ("Leitor de HDs vX.Y
+  (Windows).exe") fica lá; depois de instalar, ele pode ser apagado à mão (é só
+  o programa, não tem leitura dentro).
+  O programa solto, sem instalador ("Leitor de HDs v5.6 (Windows).exe"),
+  continua no repositório e funciona como antes, mas não aparece em Aplicativos
+  instalados.
+
+Mac (macOS 10.13 High Sierra ou mais novo)
+  Passo a passo em INSTALAR_NO_MAC_v5.2.txt. Mac com chip Apple (M1 em diante)
+  pode usar o "(Mac com chip Apple).zip", que dispensa o Rosetta.
+
+Fechar a janela não encerra o leitor: ele continua no ícone perto do relógio
+(desde a v4.4). Para encerrar, "Fechar o leitor", no ícone ou na janela.
+Abrir o programa de novo com ele já aberto só traz a janela de volta.
+
+
+O ÍCONE PERTO DO RELÓGIO (desde a v4.4)
+Com o leitor aberto, o ícone da The Youth fica perto do relógio:
+- Windows: na bandeja, a área ao lado do relógio. No Windows 11 ele costuma
+  ficar escondido na setinha "^"; para deixar à vista, arraste o ícone para a
+  barra de tarefas.
+- Mac: na barra de menus, no alto da tela, ao lado do relógio. Com a janela
+  fechada, o leitor sai do Dock e fica só ali.
+Fechar a janela (o X, ou Cmd+W no Mac) não encerra o leitor: ele continua no
+ícone e segue lendo sozinho as torres conhecidas, como sempre. Com o modo
+cortesia (veja MODO CORTESIA), ficar aberto o dia todo não pesa no computador.
+- Clique no ícone: a janela volta (no Windows; no Mac o clique abre o menu).
+- Menu do ícone (botão direito, no Windows): o que o leitor está fazendo agora,
+  "Abrir o Leitor de HDs" e "Fechar o leitor".
+- Abrir o programa de novo (menu Iniciar, Finder, Launchpad) também traz a
+  janela de volta.
+Para encerrar o leitor de vez: "Fechar o leitor", no menu do ícone ou na
+janela (no pé da coluna da esquerda); no Mac, também Cmd+Q com a janela aberta.
+Se ele estiver no meio de alguma coisa (uma leitura, uma cópia, leituras em
+sequência esperando o número), ele diz o quê e pergunta antes. Nas torres nada
+muda: é só fazer de novo depois.
+No Windows, na primeira vez que alguém fecha a janela, o ícone avisa que o
+leitor continua ali (só uma vez por computador).
+Se o sistema não deixar pôr o ícone (é raro), o leitor fecha junto com a janela,
+como nas versões anteriores, para nunca ficar rodando sem jeito de chegar nele.
+
+
+DESINSTALAR (desde a v4.1)
+Windows: Configurações > Aplicativos > Aplicativos instalados > Leitor de HDs >
+  Desinstalar (ou pelo Painel de Controle). Feche o leitor antes: com ele
+  aberto, o desinstalador avisa e não faz nada. Saem os programas do leitor, os
+  atalhos e a linha em Aplicativos instalados. A pasta BKP-THE-YOUTH (leituras,
+  planilha, banco, chave do robô) fica.
+Mac: feche o leitor e arraste o "Leitor de HDs vX.Y" da pasta Aplicativos para
+  o Lixo. As versões antigas ficam em BKP-THE-YOUTH/Versoes antigas do Leitor
+  de HDs.noindex e também podem ir para o Lixo. A pasta BKP-THE-YOUTH fica.
+
+
+COMO LER (à mão)
+1. Ligue as torres e os SSDs. Eles aparecem sozinhos na janela em alguns
+   segundos (o botão "Atualizar" continua lá, se precisar).
+2. Marque os discos que quer ler. Nada vem marcado sozinho, e o disco do próprio
+   computador nunca aparece.
+3. Em cada disco marcado, escreva o código dele, como está na etiqueta:
+   T77 para a torre 77, W6 para o SSD W 06. Pelo código o leitor já sabe se é
+   torre (Cold) ou SSD (Hot). Disco que já foi lido vem com o código preenchido.
+   Desde a v2.13 não há limite de número: T1000 e W100 valem, e a ordem é pelo
+   número (a T999 vem antes da T1000). Desde a v5.0, disco sem código de torre
+   ou de SSD não é lido, e código que já é de outro disco é perguntado antes.
+4. Clique em "Ler os marcados". No fim, o resultado de cada disco diz quanto
+   tempo a leitura levou e se ela já está no banco de dados.
+
+
+SE O DISCO SAIR NO MEIO DA LEITURA (desde a v5.0)
+Um disco pode sair sozinho no meio de uma leitura longa: o cabo, a fonte, o
+dock, ou o sistema pondo o disco para dormir. Depois de sair assim, o Mac
+confere o disco inteiro antes de mostrá-lo de novo, e numa torre grande isso
+leva minutos.
+- A janela mostra "Esperando o disco voltar" e até que horas o leitor espera
+  (30 minutos). Não é preciso fazer nada; confira o cabo e a energia.
+- Se o disco voltar: quando saiu durante a lista de nomes, a leitura recomeça;
+  quando saiu durante os metadados das mídias, ela continua do arquivo em que
+  parou.
+- Se não voltar a tempo: a lista de arquivos, se estava completa, fica guardada
+  e vai para o banco. O resultado avisa, em vermelho, que os metadados das
+  mídias ficaram incompletos, e a torre passa a mostrar "Faltam os metadados
+  das mídias" na lista de discos. Com a leitura automática ligada, o leitor
+  completa sozinho quando a torre for ligada de novo (tenta até duas vezes).
+  Ou marque a torre e clique em "Ler os marcados".
+- Na leitura sozinha e na leitura em sequência, a leitura que ficou pela metade
+  não é guardada: ela é refeita quando o disco volta.
+- "Parar" funciona durante a espera.
+Enquanto lê ou copia, o leitor pede ao sistema para o computador e os discos
+não adormecerem por falta de uso (no Mac, com o programa "caffeinate", do
+próprio macOS; no Windows, pelo próprio sistema). Com a leitura em sequência
+ligada, pede também para a tela não apagar. Parado, não pede nada. Fechar a
+tampa do notebook continua adormecendo o computador.
+No Mac da estação, ajuda também desligar o repouso dos discos: Preferências do
+Sistema > Economizador de Energia > desmarcar "Colocar os discos rígidos em
+repouso quando possível".
+
+
+O BANCO DE DADOS, NA JANELA (desde a v5.0)
+No alto de "Ler discos" há uma linha só, que diz como este computador está com
+o banco de dados (é dele que o Acervo tira o que mostra):
+- "Banco de dados em dia": tudo o que este computador leu está no banco.
+- "Mandando as leituras para o banco de dados…" e "N leituras ainda não foram
+  para o banco de dados": o leitor manda sozinho; "tentar agora" manda já.
+- "Entre com a sua conta do Acervo" (desde a v5.5): este computador não tem
+  conta que mande leituras nem a chave do robô. As leituras ficam só nele até
+  alguém entrar (veja A CONTA DO ACERVO NO LEITOR).
+- "O banco de dados não aceita a chave deste computador", ou a conta: avise
+  quem cuida do leitor.
+- "Sem ligação com o banco de dados": em geral, falta internet. Vai sozinho
+  quando voltar.
+- "O banco de dados está cheio": o plano gratuito chegou perto do limite. As
+  leituras que não couberam ficam guardadas neste computador e no cofre e
+  sobem sozinhas quando houver espaço. Avise quem cuida do leitor.
+Nenhuma dessas situações perde leitura: toda leitura é guardada no computador
+antes de qualquer envio.
+Em Configurar > Banco de dados ficam o detalhe, "Conferir a ligação", "Abrir o
+Acervo", a conta do Acervo (desde a v5.5) e a planilha da equipe.
+
+
+LER VÁRIOS DISCOS EM SEQUÊNCIA (desde a v2.13; até a v4.4, "mutirão")
+Para ligar muitos discos em sequência, olhando só o monitor, sem mexer no
+mouse. Fica em "Ler discos", no link "Ler vários discos em sequência…".
+
+1. Escolha torres (T) ou SSDs (W), o número do primeiro disco (o leitor sugere
+   o próximo livre), quantos ler ao mesmo tempo (3 de saída) e se ele ejeta
+   cada disco ao terminar. Clique em "Começar". Os discos que já
+   estão ligados nessa hora (o SSD de destino de uma cópia, por exemplo) ficam
+   de fora.
+2. Ligue um disco. Uns 10 segundos depois, o painel grande diz o que fazer:
+   "Etiquete esta torre como T098". A leitura já começou: etiquete a torre e
+   ligue a próxima, sem esperar.
+3. Quando a leitura acaba, o painel diz "T098 lida e ejetada: pode desligar".
+   Os outros discos continuam lendo; os que passam do limite esperam na fila.
+4. Quando voltar ao teclado: confira os números na lista e clique em
+   "Confirmar todos" (ou um por um). Só então cada leitura é guardada e vai
+   para o banco de dados (e para a planilha da equipe, se este computador
+   estiver ligado a ela).
+
+O número pode ser dado antes (o campo "próximo", ou o primeiro número ao
+começar), durante a leitura ou depois, na lista. Ao trocar o número do último
+disco, a sequência segue dele (trocou para T105, o próximo é a T106). Um número
+que já é de outro disco pode ser usado, mas só um por um, depois de conferir a
+etiqueta (é o caso da torre antiga que volta a ser lida).
+
+O painel também mostra:
+- "Esta é a T045 (já lida antes)": torre que o leitor reconhece pelo volume.
+  Ela fica com o número dela, não gasta número novo e vai para a planilha sem
+  precisar confirmar.
+- "Parece a T045 (mesmo nome de volume)": torre de leitura antiga, sem o ID do
+  volume, cujo nome bate com o de uma torre já lida. Confira a etiqueta.
+- "T097 saiu no meio da leitura", em vermelho: o disco caiu (cabo, energia)
+  e não voltou em 30 minutos (desde a v5.0, o leitor espera esse tempo e, se o
+  disco voltar, continua). Nada daquela leitura foi guardado. Ligue de novo e
+  ela recomeça sozinha.
+- "Não consegui ejetar a T096", em vermelho: ejete pelo Finder antes de
+  desligar. Some quando o disco é desligado.
+- "No teclado, quando voltar: confirmar T098, T099": o que falta confirmar.
+
+"Piscar", na lista, lê o disco por alguns segundos para a luz dele piscar e
+você ver qual é. Só leitura. "descartar" joga fora a leitura de um disco.
+
+Cuidados:
+- A leitura que espera o número confirmado fica só na memória do leitor:
+  confirme antes de fechar o leitor (ele avisa). Se fechar, o disco precisa
+  ser lido de novo.
+- Ejetar não grava nada no disco: é o mesmo que ejetar pelo Finder. Só no Mac;
+  no Windows, ejete pelo sistema.
+- Enquanto uma cópia para SSD ou uma leitura à mão estiver rodando, a leitura
+  em sequência espera (o painel avisa).
+- O Mac pode perguntar se quer usar cada disco novo no Time Machine. É do
+  sistema: dá para responder depois, com o mouse ("Não usar").
+- Não sei quantos discos o seu hub e o computador aguentam lendo juntos. Se a
+  leitura ficar lenta ou discos caírem, diminua o "lendo até".
+
+
+LEITURA AUTOMÁTICA (desde a v2.1)
+Torre que já foi lida antes é lida de novo sozinha, sem ninguém clicar em
+nada. Assim a planilha e o banco ficam com o que a torre tinha na última vez
+em que foi ligada.
+
+Quando o leitor lê sozinho:
+- a torre acabou de ser ligada (uns 10 a 15 segundos depois de aparecer);
+- a torre continua ligada, o espaço livre dela mudou e depois ficou 3 minutos
+  parado (alguém copiou ou apagou coisas pelo Finder). Assim a leitura pega o
+  que mudou antes de a torre ser desligada. No máximo uma vez a cada 10 minutos;
+- o leitor foi aberto com a torre já ligada e o espaço livre não é o da última
+  leitura;
+- desde a v5.0: os metadados das mídias da torre ficaram por completar (o disco
+  saiu no meio de uma leitura). Nesse caso a leitura sozinha faz também a
+  coleta completa, até duas vezes.
+A mesma torre não é lida sozinha duas vezes em menos de 10 minutos, nem
+desligando e ligando de novo.
+
+O que ele não lê sozinho, de propósito:
+- disco que nunca foi lido (a primeira leitura é sempre sua, com o código);
+- SSD e cartão;
+- torre cujo código foi dado depois a outro disco, ou com outra capacidade;
+- disco que já foi lido com dois códigos diferentes (trocou de código, ou é um
+  clone de outro, que leva o mesmo ID). Na dúvida, o leitor não lê sozinho.
+
+Como ele sabe qual torre é: pelo ID do volume, que fica gravado no próprio
+disco e é anotado em toda leitura (coluna ID DO VOLUME da aba LEITURAS). Uma
+torre lida em qualquer computador ligado à mesma planilha é reconhecida nos
+outros. O número de série da caixa não entra nisso: numa caixa ou dock ele é
+igual para todo HD que passar por ela. O Mac e o Windows dão IDs diferentes ao
+mesmo disco: a primeira leitura em cada sistema é à mão.
+
+Se nada mudou desde a leitura anterior (mesmos arquivos, tamanhos e datas, e o
+mesmo espaço livre), a planilha não recebe nada: ela já está certa. O
+resultado mostra "Nada mudou desde a leitura de ..." e fica guardado um
+registro pequeno de que a torre foi conferida naquele dia.
+Se mudou, é uma leitura como qualquer outra: vai para a planilha, para o
+índice e para o banco.
+
+Fora da estação, a leitura automática segue o MODO CORTESIA (logo abaixo):
+espera ninguém estar usando o computador e lê com prioridade baixa.
+
+A leitura automática espera a leitura ou a cópia que estiver em andamento
+acabar. "Parar" funciona igual. Para desligar: em "Discos ligados", desmarque
+"Ler sozinho as torres conhecidas".
+- Se a torre for desligada no meio da leitura automática, essa leitura é
+  descartada: nada é guardado nem enviado.
+- Se a leitura automática de uma torre ficar incompleta duas vezes seguidas
+  (pasta que não abre, disco ou cabo falhando), ela é suspensa para aquela
+  torre e o leitor avisa. Uma leitura sem erro, à mão, libera de novo.
+
+MODO CORTESIA (desde a v4.2)
+O leitor pode ficar aberto no computador de quem está trabalhando sem pesar
+nele. Em todo computador que não é a estação, o padrão é o modo cortesia:
+- a leitura automática de uma torre conhecida espera ninguém estar usando o
+  computador: 2 minutos sem mexer no mouse e no teclado. Enquanto espera, a
+  janela mostra, em "Discos ligados", qual torre vai ser lida e por quê, com o
+  botão "Ler agora" (para ler na hora, se você quiser). Se a torre for
+  desligada antes, ela é lida na próxima vez em que for ligada;
+- quando lê sozinho, o leitor fica com prioridade baixa de disco (no Windows,
+  também de processador e de memória): se alguém voltar a usar o computador
+  no meio da leitura, os outros programas vêm primeiro, e a leitura só fica
+  mais lenta;
+- o trabalho pesado automático que vier nas próximas versões (por exemplo, a
+  conferência dos arquivos pelo conteúdo) só vai rodar com o computador parado
+  há 10 minutos e, no notebook, ligado na tomada, com prioridade baixa, e vai
+  parar quando alguém voltar.
+O que você pede à mão (ler, copiar, ler em sequência) roda na hora, em
+velocidade normal: foi você que pediu. Os envios para a planilha, a nuvem e o cofre são
+leves e continuam como antes.
+
+Em Configurar (a engrenagem) > Este computador:
+- "Cortesia (padrão)" ou "Dedicado ao leitor". Dedicado é para um computador
+  que fica para o leitor, como a estação, sem ser a estação: lê as torres
+  conhecidas assim que são ligadas, a qualquer hora, em velocidade normal.
+  Pede confirmação. A estação já trabalha assim, sem precisar marcar.
+- "Pausar": por 1 hora, ou até as 7h da manhã. Vale em
+  qualquer computador, também na estação e no dedicado. "Retomar agora"
+  desfaz. O que você pede à mão continua funcionando durante a pausa.
+- "Agora:" diz se o leitor vê o computador em uso ou parado.
+A escolha e a pausa ficam guardadas neste computador (no config.json da pasta
+BKP-THE-YOUTH). Como o leitor sabe que o computador está parado e se está na
+tomada: no Mac, pelos comandos "ioreg" (o mesmo dado que o protetor de tela
+usa) e "pmset -g batt", que só consultam; no Windows, perguntando ao próprio
+sistema (a mesma informação que o bloqueio de tela usa). Se não conseguir
+saber, o leitor não lê sozinho, e a janela diz isso.
+
+
+DISCO NOVO E DISCOS PESSOAIS (desde a v4.0)
+O leitor pode ficar aberto em qualquer computador, também no de quem tem
+discos pessoais: ele nunca lê sozinho um disco que não conhece.
+
+Quando é ligado um disco externo de 1 TB ou mais que o leitor não conhece,
+aparece no alto da janela o aviso "Disco novo", com três respostas:
+- "É da produtora…": abre o campo do código, já com uma sugestão (o número do
+  nome do volume, se ele tiver um: o volume "77" vira T077; senão, o próximo
+  número de torre livre). Confira na etiqueta do disco (T77 para torre, W6
+  para SSD) e clique em "Ler". É a mesma leitura feita à mão.
+- "Pessoal: nunca ler": o disco fica anotado como pessoal NESTE computador (no
+  config.json da pasta BKP-THE-YOUTH) e nunca é lido: nem à mão, nem pela
+  leitura automática, nem pela leitura em sequência. Ele sai da lista e aparece
+  embaixo dela como "Disco pessoal deste computador, nunca lido". Para poder
+  ler esse disco um dia, clique em "esquecer" ali.
+- "Perguntar depois": o aviso some até o disco ser desligado e ligado de novo.
+Enquanto ninguém responde, nada é lido. Discos menores que 1 TB não geram o
+aviso (continuam na lista, para quem quiser ler à mão). Pen drives e cartões
+nem aparecem na lista (desde a v5.6).
+O disco do Time Machine e o disco onde ficam as leituras nunca são
+perguntados. O disco pessoal é reconhecido pelo ID do volume; sem ID, pelo
+nome e pelo tamanho.
+
+
+APARÊNCIA (desde a v4.0)
+Em Configurar (a engrenagem, no pé da coluna da esquerda) > Aparência:
+- Etiqueta (padrão): preto e branco, réguas e rótulos em caixa alta, como as
+  etiquetas das torres.
+- Simples: cantos arredondados e cartões, mais parecido com os aplicativos do
+  sistema.
+E, para os dois: Automático (segue o claro ou o escuro do sistema; é o
+padrão), Claro ou Escuro. A escolha fica guardada neste computador. A letra é
+a Inter, que vem dentro do programa: a janela não busca nada na internet.
+
+
+NA ESTAÇÃO, fechar a janela não encerra o leitor: ele continua rodando e lê as
+torres que forem ligadas. Desde a v4.4 isso vale em todo computador, com o ícone
+perto do relógio (veja O ÍCONE PERTO DO RELÓGIO).
+
+
+O QUE MUDOU DESDE A ÚLTIMA LEITURA (desde a v2.1)
+Quando o disco já tem uma leitura guardada neste computador, a leitura nova é
+comparada com ela, arquivo por arquivo, pelo caminho, tamanho e data. O
+resultado mostra quantos arquivos entraram, saíram, foram trocados (mesmo
+caminho, outro tamanho ou outra data) e mudaram de pasta. A mesma frase vai
+para a coluna OBS da leitura, na aba LEITURAS.
+Numa torre, arquivo que saiu vira um aviso em vermelho, com os nomes: nada
+deveria sumir de uma torre sem alguém saber.
+Se a leitura ficar incompleta (alguma pasta não abriu), o leitor não diz que
+arquivo saiu: o que ele não conseguiu ler não conta como saída, nem na janela
+nem no banco.
+
+
+TESTE DE LEITURA (opcional, disco por disco)
+No resultado de cada disco há "testar a leitura de cada arquivo". Ele abre e
+lê cada arquivo do começo ao fim e avisa quais não conseguiu ler. Demora o
+tempo de copiar o disco inteiro: num SSD, minutos; numa torre cheia, muitas
+horas. Ele nunca roda sozinho e não acrescenta nada ao catálogo. Serve para um
+disco suspeito, ou antes de apagar a única outra cópia de um job.
+"Parar o teste" interrompe só o teste: a leitura do disco continua valendo.
+O teste acha arquivo que não dá para ler. Ele não garante que o disco está bom.
+
+
+O QUE IA PARA A PLANILHA (até a v5.4)
+Da v5.5 em diante o leitor não escreve mais na planilha da equipe nem no
+ÍNDICE DE ARQUIVOS (decisão de 08/12/2026): as leituras vão para o banco de
+dados e aparecem no Acervo. Nada foi apagado da planilha. Ela continua sendo
+lida (a aba JOBS e as listas do bruto), e o link da aba ÍNDICES continua
+levando as leituras até a estação (a planilha de transporte). Até a v5.4,
+com o computador ligado à planilha, ia assim:
+- Aba LEITURAS: uma linha para o disco inteiro e uma para cada primeira pasta
+  (as pastas que aparecem quando você abre o disco; em geral, uma por job).
+- Aba LEITURAS DETALHE (se existir): as pastas do 2º e do 3º nível.
+- Aba CONFERÊNCIA (se existir, junto com a aba JOBS): os jobs anotados de cada
+  torre ao lado das pastas achadas nela.
+- Aba COLD TORRES: o ESPAÇO LIVRE da torre lida (a linha do mesmo número) e a
+  ordem das linhas, com mais espaço livre primeiro. Desde a v2.6, também:
+  - PROJETOS: os jobs da torre que estão na aba JOBS, um por linha dentro da
+    célula. A cada leitura da torre e a cada job acrescentado ou removido pela
+    janela. Só se a célula estiver vazia ou tiver apenas jobs que já estão na
+    aba JOBS: texto escrito à mão que não está na aba JOBS nunca é apagado
+    (o leitor avisa e não mexe). Se a célula já tem os mesmos jobs, do jeito
+    que a equipe escreveu, ela fica como está.
+  - ANO e TB, quando estão vazios.
+- Aba SSDS WORKING STATUS (SSDs W01, W02... sem limite desde a v2.13):
+  - STATUS: SSD lido e vazio passa a LIVRE, também se estava EM USO (desde a
+    v2.6). DEFEITO nunca muda. Quando muda, o leitor avisa para conferir JOB
+    e RESPONSÁVEL, que ele não mexe.
+  - TB: o tamanho medido, quando a coluna está vazia ou errada (desde a v2.6).
+  - ESPAÇO LIVRE e ÚLTIMA LEITURA (desde a v2.6): duas colunas no fim da
+    tabela, criadas pelo leitor na primeira leitura de um SSD. ESPAÇO LIVRE é
+    uma fórmula que pega o livre da última leitura do SSD na aba LEITURAS.
+    ÚLTIMA LEITURA tem a data e as primeiras pastas ("vazio" se não tem nada).
+  - Cartões e discos com nome livre: só o STATUS, e EM USO não muda.
+- Aba JOBS: os jobs que você acrescentar ou remover pela janela.
+- Disco novo (desde a v2.12): ao ler uma torre com código (T097) ou um SSD da
+  produtora (W60) que ainda não está na aba dele, o leitor cria a linha. É uma
+  linha nova dentro da tabela, com o formato das outras, só com o número (ou o
+  nome, escrito como os outros da aba: "W 60"). TB, ESPAÇO LIVRE, PROJETOS e
+  STATUS vêm pelas regras acima. O que é da equipe (JOB, RESPONSÁVEL, a foto)
+  fica em branco. Antes era preciso criar a linha à mão antes de ler.
+  Disco com nome livre (cartão, pen drive) não ganha linha: o leitor só avisa.
+O leitor não mexe em JOB, RESPONSÁVEL nem em mais nada, e não apaga nada.
+A lista de todos os arquivos de cada disco vai para outra planilha, o ÍNDICE
+DE ARQUIVOS (o link dela fica na aba ÍNDICES).
+
+
+JOBS DE CADA TORRE
+Da v5.5 em diante a lista fica só para consulta: o leitor não escreve mais na
+aba JOBS. Os jobs de cada torre passam a vir do banco de dados e do Acervo.
+Até a v5.4:
+Em Configurar > Jobs das torres (aparece com a planilha ligada; também pelo
+link "jobs" de cada torre, em Ler discos) já vem a lista da torre ligada. Para ver outra, escreva o código e clique em "Ver".
+- Acrescentar: escreva o ano (pode ficar em branco) e o nome do job e clique
+  em "Acrescentar". Vira uma linha nova na aba JOBS.
+- Remover: clique em "remover" e depois em "confirmar". Nada é apagado: o job
+  sai da lista da torre e a linha fica na aba JOBS, com a data em SAIU EM.
+- Depois de ler uma torre, o leitor mostra as pastas dela que não parecem estar
+  na lista. É só sugestão: ele nunca acrescenta job sozinho. Cada pasta
+  sugerida já vem com o ano: o da pasta de ano em que ela está (2020/NOME DO
+  JOB), o que está escrito no nome (NOME DO JOB 2025) ou, sem isso, o ano em
+  que está a maior parte dos arquivos. "usar o nome" põe o nome e o ano nos
+  campos, para ajustar; "acrescentar" grava direto.
+
+
+COLLECT (ATÉ A v5.15, "PROCURAR E COPIAR")
+Desde a v5.16 a tela começa pelas pastas das torres, em colunas (veja O QUE
+MUDOU NA v5.16), e o pedido por texto fica em "Colar um pedido (lista de
+arquivos)…". O que segue vale para o pedido.
+
+O pedido da pós costuma ser a lista de mídia do Avid: cada linha é um arquivo
+de "Avid MediaFiles" ou de uma pasta de transcodes. Esses arquivos não são o
+bruto. Desde a v2.3, o leitor procura o BRUTO de cada clipe: o original de
+câmera.
+
+Procurar
+- Cole o pedido (um arquivo por linha; pode colar o caminho inteiro ou as
+  linhas da planilha de mídias) e clique em "Procurar nas torres". A caixinha
+  "procurar o bruto de cada clipe" já vem marcada.
+- Como o leitor acha o bruto: pega o nome do clipe (o nome do arquivo sem a
+  extensão e sem a trilha de áudio "_A01") e procura um arquivo com esse nome,
+  de qualquer extensão, numa pasta de bruto. Se o clipe é uma pasta inteira
+  (sequência de DNG, segmentos de R3D), vai a pasta inteira.
+- Pasta de bruto é a que tem no caminho uma das palavras da lista "o que o
+  leitor trata como bruto": OCF, OAF, RAW, BRUTO, SOURCE FOOTAGE, RIP FOOTAGE,
+  CAMERA, MAKINGOF, SOM DIRETO, INGEST. Nunca é bruto o que está em
+  Avid MediaFiles, TRANSCODE, PROXY, PROXIES, DAILIES, FRAMES, REPORT,
+  BOLETIM, TO COLOR e CONSOLIDATED (desde a v2.5: o que vai para a cor é o
+  bruto cortado). As duas listas podem ser mudadas na janela (uma palavra do nome da
+  pasta, ou um caminho com a torre na frente) e ficam guardadas no computador.
+- Só nas pastas do job (desde a v2.5): arquivo de mesmo nome em outro job,
+  de outro cliente, nunca entra. Com "Onde procurar" vazio, o leitor
+  descobre as pastas do job pelo próprio pedido: a torre e a primeira pasta
+  de cada bruto de nome único (A014C002_260511_RO58) e de cada arquivo achado
+  no caminho pedido. Ele mostra essas pastas no alto do resultado e procura
+  só nelas. O mesmo nome achado fora delas aparece em cinza ("mesmo nome
+  fora das pastas do job, não entra"), com o botão "é do mesmo job". Use o
+  botão só se a pasta for mesmo do job: a busca é refeita incluindo ela.
+  Com "Onde procurar" preenchido, vale só o que estiver escrito ali.
+- Nome que é só um contador da câmera (C0038.MP4) se repete a cada dia: vale
+  o do dia que está no caminho do pedido. Se o pedido não diz o dia, o leitor
+  mostra as opções e não escolhe sozinho. Escreva em "Onde procurar" a torre
+  ou a pasta (ex.: T074/NOME_DO_JOB/02_FOOTAGE), ou marque, na cópia, para
+  levar todos.
+- Nome que já é único (A001C003_250101_R1AB) e aparece em mais de um tamanho
+  dentro das pastas de bruto: vai o mais pesado.
+- O resultado vem separado: os brutos que vão; os arquivos do próprio pedido
+  que vão (um áudio, uma arte: o pedido aponta para o arquivo de verdade); os
+  clipes sem bruto cujo nome aparece em outra pasta; os que só existem como
+  mídia do Avid, transcode ou proxy; e os não achados.
+- Clipe sem bruto cujo nome aparece em outra pasta: o leitor mostra as
+  pastas, da mais pesada para a mais leve. Se uma delas guarda o original,
+  clique em "é pasta de bruto" e a busca é refeita.
+- Desmarcando a caixinha, a busca é pelo nome do arquivo, como até a v2.2:
+  quando o mesmo nome existe em tamanhos diferentes, vai o mais pesado.
+
+Conferir por dentro das pastas (desde a v2.4)
+- Abaixo do resultado fica a árvore das torres lidas: torre, pasta, subpasta,
+  arquivo, cada linha com uma caixinha. O que o pedido achou já vem marcado.
+  Abra as pastas e marque ou desmarque o que quiser. A cópia leva exatamente
+  o que estiver marcado.
+- Cada pasta mostra quanto dela está marcado ("38 de 412 arquivos · 96 GB de
+  1,2 TB"). A caixinha de uma pasta marca ou desmarca tudo o que há dentro.
+- Sem pedido colado, a árvore abre desmarcada: dá para montar o lote só pelas
+  caixinhas.
+- No alto fica a conta: quantos arquivos e quanto pesam, quantos vieram do
+  pedido, quantos foram marcados à mão, quantos do pedido foram desmarcados,
+  de que torres saem e se cabe no SSD escolhido.
+- Cada arquivo diz de onde veio a marca: "do pedido", "à mão", "da entrega"
+  (veio da lista guardada no SSD) ou "do pedido, desmarcado". Quando o mesmo
+  arquivo existe em mais de uma torre, o pedido marca um lugar só, e os outros
+  lugares avisam "o pedido marcou este arquivo na T0xx". O lugar marcado é,
+  nesta ordem (desde a v2.12): o que você desmarcou à mão (continua
+  desmarcado); a torre de onde o arquivo já foi copiado para a pasta de
+  destino; a torre que a entrega dessa pasta já tinha escolhido; uma torre
+  ligada; a primeira. O que foi planejado para a T074 não passa para a T070
+  só porque a T070 é a que está ligada.
+- Avisos da conta: clipe que é uma pasta inteira (DNG, R3D) marcado pela
+  metade; arquivos marcados que estão em torre desligada; dois arquivos
+  marcados com o mesmo nome e o mesmo tamanho (vão os dois, cada um na pasta
+  dele: se for repetido, desmarque um).
+- As pastas que nunca são bruto (Avid MediaFiles, proxies) aparecem apagadas,
+  mas podem ser marcadas: a decisão é sua.
+- Procurar de novo não desfaz o que foi marcado ou desmarcado à mão. "voltar
+  ao que o pedido marcou" desfaz; "desmarcar tudo" limpa.
+- Navegar pela árvore não toca nos discos: ela vem da última leitura de cada
+  torre. Por isso dá para conferir com a torre desligada; para copiar, ela
+  precisa estar ligada.
+
+Copiar
+- Desde a v5.0: o destino é sempre um SSD (uma torre nunca recebe cópia), e a
+  pasta da entrega nasce com o nome AAMMDD COLLECT, que dá para trocar.
+- Ligue a(s) torre(s) e o SSD, escolha o SSD e a pasta e clique em "Copiar
+  para o SSD". Cada arquivo vai para a mesma pasta que tinha na torre:
+  <pasta do pedido>/<torre>/<caminho na torre>. No Mac, quem copia é o Finder.
+  Nada é escrito por cima no SSD, e no fim fica um relatório da cópia na pasta.
+  O relatório lista à parte o que foi marcado à mão e o que era do pedido e
+  foi desmarcado.
+- Na busca pelo bruto, o que já está no SSD no lugar espelhado dele, com o
+  tamanho certo, não é copiado de novo. Na busca por nome, vale o que está em
+  qualquer subpasta da pasta do pedido, com o mesmo nome e o mesmo tamanho.
+- Entrega em mais de um SSD: leia o primeiro SSD (em Ler discos) e, na cópia
+  para o segundo, escreva o código dele em "Já está em outro SSD". O leitor
+  pula o que a última leitura daquele SSD mostra. Leia o SSD logo antes: o que
+  vale é a última leitura.
+
+Conferir e arrumar
+- "Conferir o que já está nessa pasta" diz, clipe por clipe, se o bruto está
+  inteiro no SSD e de que torre vem o que falta. Não copia nada.
+- "Arrumar essa pasta" serve para uma pasta copiada do jeito antigo (tudo
+  junto, com mídia do Avid no meio). Cada arquivo que veio de torre vai para
+  a pasta espelhada (<torre>/<caminho na torre>); o que é mídia derivada vai
+  para a pasta "_nao e bruto", separada em "1 - tem bruto nas torres lidas" e
+  "2 - sem bruto achado nas torres lidas"; o que o leitor não reconhece (não
+  veio de torre lida, tem outro tamanho) fica onde está.
+  O leitor mostra antes o que vai mudar e só continua com o seu sim. Ele só
+  muda arquivos de lugar, dentro da pasta do pedido, no SSD: não apaga nada e
+  não escreve por cima. No fim fica um relatório na pasta. Só arruma pasta
+  que ele mesmo copiou (que tem relatório de cópia dele) e nunca numa torre.
+  Apagar a pasta "_nao e bruto" depois é decisão sua, pelo Finder.
+
+A busca em todas as torres só funciona na estação, que tem o banco. Nos
+outros computadores, o leitor procura nas leituras feitas neles.
+Só entram na busca, arquivo por arquivo, os discos lidos a partir da v0.28. As
+torres lidas antes entram só com o nome das pastas e aparecem como "reler" em
+Configurar > Banco de dados e estação, até serem lidas de novo.
+
+
+SEM INTERNET, SEM CHAVE: NADA SE PERDE
+Toda leitura é guardada em arquivo no computador antes de qualquer envio. Se na
+hora não havia internet, nem conta do Acervo que mande leituras, nem a chave do
+robô, a linha do banco de dados diz quantas leituras ainda não foram. Elas vão
+sozinhas depois, da mais antiga para a mais nova ("tentar agora" manda já), e o
+banco nunca recebe a mesma leitura duas vezes.
+
+
+O QUE CADA LEITURA GUARDA (leitura completa, desde a v2.0)
+Para não ser preciso ler as torres de novo mais tarde, o arquivo de cada
+leitura guarda mais do que vai para a planilha, sem demorar mais:
+- a árvore de pastas até o terceiro nível, com tamanho, quantidade de
+  arquivos, datas e a "impressão" de cada pasta (duas pastas com a mesma
+  impressão têm os mesmos arquivos, pelos nomes e tamanhos);
+- a lista de todos os arquivos: caminho, tamanho, data de modificação, data de
+  criação e, no Mac, o espaço que cada um ocupa no disco e se o mesmo arquivo
+  aparece em mais de um lugar;
+- as pastas vazias e os atalhos (que ficam fora da conta), com o lugar de cada
+  um;
+- a lista inteira do que não deu para ler (na planilha, a OBS mostra só os
+  cinco primeiros);
+- qual computador leu, com que sistema, quanto tempo levou e, desde a v5.0,
+  quanto levou cada etapa (a lista de nomes, os MHL, os arquivos de apoio, os
+  cabeçalhos das mídias, os pacotes e, se o disco saiu, a espera por ele);
+- no Mac, o número de série e a velocidade da ligação USB do aparelho;
+- o que mudou desde a leitura anterior;
+- os arquivos MHL que já estão no disco. O MHL é a lista que os programas de
+  descarga de set gravam junto do material, com o hash de cada arquivo (a
+  "impressão digital" do conteúdo). O leitor lê esses arquivos (só eles) e
+  guarda o hash de cada arquivo que continua no mesmo lugar e com o mesmo
+  tamanho. É o que vai permitir, mais tarde, apontar duplicados com certeza
+  sem ler a torre inteira.
+
+
+A ESTAÇÃO E O BANCO DE DADOS
+A estação é o computador que fica sempre ligado na produtora. Só ela guarda o
+banco de dados (BKP-THE-YOUTH/banco/catalogo_v2.sqlite), com todos os arquivos
+de todos os discos lidos, em qualquer computador. Só existe uma estação, e ela
+já está escolhida. Desde a v2.8 não há botão para outro computador virar a
+estação (um segundo banco ficaria separado do verdadeiro). Para trocar a
+estação de verdade: em Configurar > Banco de dados e estação, segure Option
+(Alt no Windows) e clique no texto sobre o banco de dados; aparece um campo
+onde é preciso escrever ESTACAO para confirmar.
+- As leituras feitas nos outros computadores chegam à estação sozinhas, pela
+  planilha TRANSPORTE DE LEITURAS (o link fica na aba ÍNDICES, célula C2). A
+  estação olha de 5 em 5 minutos e confere cada arquivo que chega.
+- O banco guarda o histórico: cada leitura de cada disco e o que mudou entre
+  uma e outra (o que entrou, o que saiu, o que foi trocado, o que só mudou de
+  pasta). Ele é montado a partir das leituras guardadas e pode ser refeito a
+  qualquer momento: a fonte são as leituras, que nunca são alteradas.
+- Cópias do banco: em Configurar > Banco de dados e estação, marque os discos
+  internos que guardam uma cópia inteira. Em cada um fica a pasta
+  "BKP-THE-YOUTH (copia do banco)" com duas cópias (A e B), conferidas pelo
+  conteúdo. Só discos internos do próprio computador; nunca torres nem SSDs.
+- Cópia das leituras (desde a v2.2): a mesma pasta guarda uma cópia de todas
+  as leituras, as da estação e as que chegaram de outros computadores, cada
+  arquivo conferido pelo conteúdo. As leituras são a fonte de tudo (o banco é
+  refeito a partir delas). A cópia só cresce: o leitor nunca tira dela uma
+  leitura. Banco de dados e estação mostra, em cada disco, quantas já foram
+  copiadas.
+- Banco de dados e estação mostra os totais, o espaço livre de cada disco e os
+  prováveis duplicados (mesmo nome e tamanho, 100 MB ou mais). O leitor só
+  aponta: ele nunca apaga nada.
+
+
+VER A CÓPIA ARQUIVO POR ARQUIVO (desde a v2.11)
+- Antes de copiar, o leitor mostra de que torre vem cada arquivo (quantos e
+  quanto de cada torre) e a lista inteira, em "Ver os arquivos que vão ser
+  copiados". O "Copiar" e o "Cancelar" ficam ali mesmo, embaixo.
+- Durante a cópia, o cartão diz quantos arquivos já chegaram e qual está
+  chegando agora. "ver os arquivos, um por um" abre a lista com a situação de
+  cada um: na fila, copiando (com a porcentagem), chegou, ok (conferido), já
+  estava ou falhou (com o motivo).
+- Cada arquivo marcado vem só da torre marcada. Para aceitar o mesmo arquivo
+  de outra torre ligada, marque "aceitar o mesmo arquivo de outra torre".
+
+
+QUANDO A CÓPIA DÁ ERRO (desde a v2.15)
+- Torre que sai do computador no meio da cópia (desligou, desmontou, o cabo
+  ou a energia falhou): o leitor percebe, para de mandar arquivos dela ao
+  Finder e mostra um aviso só, no alto: "A T076 saiu do computador no meio da
+  cópia (às 15:31): 4.133 arquivo(s), 453 GB, ficaram para depois". Confira o
+  cabo, a energia e se a torre aparece no Finder; ligue de novo e clique em
+  "Continuar a entrega". Até a v2.14 isso aparecia como milhares de erros do
+  Finder, um por arquivo.
+- Um arquivo com problema não derruba mais os outros: o Finder recebe até 400
+  arquivos por vez, e quando um deles falha o lote vai de novo, um arquivo por
+  vez. Só fica com erro o que falhar sozinho.
+- Os erros do Finder vêm explicados: "-36" é erro de leitura ou gravação (a
+  torre ou o SSD não respondeu: cabo, energia ou defeito no disco); "-1700" é
+  arquivo que não estava no caminho na hora da cópia.
+
+
+CONTINUAR A ENTREGA, UMA TORRE DE CADA VEZ (desde a v2.12)
+Uma entrega é uma pasta de pedido num SSD, enchida aos poucos: uma torre de
+cada vez, às vezes em mais de um computador. Para o leitor saber o que falta de
+cada torre, a pasta guarda dois textos, que qualquer pessoa abre e lê:
+- "_LISTA DA ENTREGA (data).txt": a lista inteira do pedido. Cada arquivo, a
+  torre de onde ele vem (ligada ou não na hora), as outras torres onde o mesmo
+  arquivo está, o que foi marcado à mão e o que foi desmarcado. É gravada
+  quando a cópia começa. Não apague.
+- "_RELATORIO DA COPIA (data).txt": o que cada cópia fez, arquivo por arquivo,
+  inclusive o que ficou para as torres desligadas.
+Para continuar, em qualquer computador: ligue o SSD e a próxima torre, escolha
+o SSD em "Copiar para um SSD" e clique em "Continuar a entrega". O leitor põe
+a lista na árvore de pastas e mostra uma tabela por torre antes de copiar:
+quanto é da entrega, quanto já está no SSD, quanto copia agora e quanto falta
+ligar. Clique em "Copiar". Repita a cada torre.
+- Cada arquivo vem só da torre em que está marcado. Se o mesmo arquivo já
+  chegou ao SSD vindo de outra torre, ele não vai de novo.
+- Se o SSD tem entrega em mais de uma pasta, escreva qual em "Pasta no SSD".
+- O que foi desmarcado à mão numa cópia continua desmarcado nas seguintes (a
+  janela avisa quantos são e deixa marcar de novo).
+- Pasta com relatório antigo (até a v2.11): o relatório não diz quais
+  arquivos faltam das torres que estavam desligadas, só "ligue a torre". A
+  janela avisa. Cole o pedido e clique em "Procurar nas torres" uma vez: o que
+  já era da entrega continua na torre de antes, e a lista inteira passa a
+  ficar guardada no SSD.
+- Nada para copiar agora, mas falta torre? "Guardar no SSD a lista do que
+  falta" deixa a lista pronta para continuar depois.
+- O computador precisa ter as listas das torres (leia a torre ou use "Trazer
+  para este computador").
+
+
+LEVAR PARA OUTRO COMPUTADOR (desde a v2.9)
+Para usar o leitor num computador novo, ou continuar nele uma cópia começada
+em outro:
+1. No computador de origem (a estação, por exemplo), ligue um SSD pessoal ou
+   pen drive. Configurar > Banco de dados e estação > "Levar para outro
+   computador" > "Gravar no disco".
+   Vão juntos: as listas de arquivos das leituras, a ligação com a planilha
+   (com a chave do robô), as regras do bruto e as cópias para SSD.
+2. No outro computador, abra o leitor e ligue o mesmo disco. Aparece uma faixa
+   azul: clique em "Trazer para este computador". A planilha fica ligada e a
+   busca funciona na hora.
+3. As cópias aparecem em Procurar e copiar, em "Cópias trazidas de outro
+   computador". Ligue as torres e o SSD de destino e clique em "continuar": o
+   que já está no SSD não é copiado de novo.
+O computador que recebe nunca vira a estação. Guarde esse disco com cuidado: a
+chave do robô vai junto. A conta do Acervo não vai (desde a v5.5): no outro
+computador, a pessoa entra com a conta dela. O leitor só cria arquivos novos
+dentro da pasta "LEITOR DE HDs - LEVAR PARA OUTRO COMPUTADOR"; não grava em
+torre nem no SSD que está recebendo uma cópia.
+
+
+LIGAR O COMPUTADOR À PLANILHA (uma vez por computador)
+Jeito mais fácil: "Levar para outro computador" (acima). Ou à mão:
+O leitor escreve na planilha em nome de um "robô" do Google (conta de serviço).
+O robô é criado uma vez só: passo a passo em CRIAR_O_ROBO_v5.6.txt.
+Em cada computador:
+1. Coloque a chave do robô (chave-leitor-de-hds.json) na pasta BKP-THE-YOUTH,
+   dentro da sua pasta de usuário.
+2. Abra o leitor, cole o link da planilha no campo do alto da janela e clique
+   em "Ligar". (Para trocar de planilha depois: "trocar", ao lado do nome dela.)
+
+
+A NUVEM (desde a v2.16)
+O banco da produtora fica também na nuvem (Supabase, em São Paulo), para achar
+torres e arquivos de qualquer lugar. Cada computador manda para lá, sozinho, as
+leituras que tem: ao abrir o leitor, depois de cada leitura e a cada 10 minutos.
+- Vão da mais antiga para a mais nova. A nuvem fica com a leitura mais recente
+  de cada disco, venha de qual computador vier, e guarda o histórico do que
+  mudou (o que entrou, saiu, foi trocado ou mudou de pasta). A leitura que não
+  achou mudança não vira registro novo: só conta como "conferido".
+- A nuvem ignora o que já tem: não faz mal dois computadores mandarem a mesma
+  leitura.
+- Os pedidos vão com a conta do Acervo de quem entrou no computador (desde a
+  v5.5) ou, até alguém entrar, assinados com a chave do robô. Sem nenhum dos
+  dois, nada vai, e a nuvem não aceita pedido de fora.
+- O leitor só lê os arquivos das leituras. Ao lado de cada leitura que já foi,
+  ele grava uma marca pequena (o mesmo nome, terminando em _nuvem1.txt). Nada é
+  apagado nem mudado.
+- No pé da janela aparece o andamento ("Nuvem: mandando a leitura T074..."). Sem
+  internet, ele tenta de novo em 10 minutos, do ponto onde parou.
+- No plano gratuito, a nuvem aceita até 500 MB. Quando ela encher, recusa as
+  leituras novas: elas ficam no computador e no cofre (ver "O COFRE DAS
+  LEITURAS"), e o leitor continua tentando a cada 10 minutos. Quando a produtora
+  passar para o plano pago, tudo o que ficou para trás sobe sozinho.
+
+
+A COLETA COMPLETA (desde a v3.0)
+Na leitura feita à mão e na leitura em sequência, além da lista de sempre, o
+leitor guarda
+ao lado de cada leitura um arquivo "..._coleta.zip" com o que só o disco sabe:
+- os arquivos de apoio do set: ALE, MHL (também o ASC MHL), XML das câmeras,
+  RMD da RED, EDL, os arquivos XMP de metadados, e os relatórios, logs e
+  boletins (txt, csv, rtf, xlsx, docx e, desde a v3.1, PDF, HTML, ODT e ODS)
+  que estão em pastas ou com nomes de relatório, log ou boletim. PDF, HTML e
+  documentos viram texto. PDF escaneado (só imagem) fica só anotado;
+- uma cópia compacta do cabeçalho de cada mídia (mov, mp4, mxf, r3d, braw,
+  wav, cine, dpx, exr, fotos RAW e JPEG...): só os pedaços do arquivo que
+  dizem o que ele é. Nunca a imagem nem o som. Desde a v3.1 entram também o
+  timecode e o primeiro registro das trilhas de metadados (lente, GPS) dos
+  .mov, o índice e os metadados do primeiro quadro do MXF, a quantidade de
+  quadros do R3D e, nas fotos RAW e no DNG, o bloco de metadados inteiro;
+- desde a v3.1, os metadados de cada mídia já calculados: duração, fps,
+  quadros, timecode inicial, resolução, codec, canais e amostragem do som (e
+  o fps e a duração de cada sequência de quadros). O resultado de cada
+  leitura mostra as horas de vídeo do disco. A conta é feita só com os
+  pedaços guardados: o banco consegue refazer sem religar a torre;
+- a "impressão rápida" de cada mídia (tamanho, começo e fim do arquivo), para
+  achar o mesmo arquivo em outra torre sem ler tudo;
+- cada sequência de quadros (DPX, EXR, CinemaDNG...) como um item só, com os
+  quadros que faltam. Só o primeiro e o último quadro são abertos;
+- o que tem dentro dos .tar e .zip (sem extrair nada);
+- quando o material chegou no disco (pelas datas dos arquivos "._" que o Mac
+  cria ao copiar) e as pastas que o sistema criou sozinho (por exemplo, a
+  "System Volume Information" que o Windows grava nos discos).
+Dado pessoal da equipe não é guardado: nos relatórios, logs, boletins e MHL,
+o leitor tira nome, telefone, e-mail, nome de computador e de usuário, e fica
+só a parte técnica. Nos XMP saem o autor, o dono da câmera, os direitos, o
+crédito e o contato. Texto que não parece relatório (roteiro, anotação pessoal,
+contrato) não entra. Um nome de pessoa escrito solto no meio do texto, sem
+rótulo, pode ficar. Os cabeçalhos das mídias vão como estão (podem trazer o GPS
+do celular, o número de série da câmera ou o nome do dono configurado nela).
+A coleta só lê. Arquivo que não abre ou disco que sai no meio deixam a coleta
+marcada como incompleta, e a lista de arquivos continua valendo.
+
+
+O COFRE DAS LEITURAS (desde a v3.0; sem senha desde a v4.3)
+O cofre junta as leituras de todos os computadores num SSD da equipe (por
+exemplo, o W13). É a garantia enquanto a nuvem gratuita não tem espaço: a
+leitura das torres nunca para por falta de nuvem.
+- Escolher o SSD (uma vez): em Configurar > Banco de dados e estação, em
+  "Cofre das leituras", escolha o SSD e clique em "Usar este SSD como cofre".
+  Não tem senha.
+- Daí em diante, o computador grava cada leitura nele sozinho, sempre que o
+  SSD estiver ligado. O que foi lido com o SSD desligado fica na fila (o pé de
+  Ler discos diz quantas esperam) e entra quando ele voltar.
+- Outro computador: com o SSD do cofre ligado, clique uma vez em "Guardar as
+  leituras neste cofre". Um SSD qualquer com uma pasta de cofre nunca recebe
+  as leituras sozinho: alguém tem de escolher.
+- As leituras vão para o cofre como estão (os mesmos arquivos da pasta
+  BKP-THE-YOUTH/leituras), e cada leitura leva um arquivo .sha256 com a
+  impressão digital de cada arquivo. "Conferir o cofre" relê tudo e compara,
+  sem gravar nada. No Mac, dá para conferir também no Terminal:
+  shasum -a 256 -c <arquivo>.sha256, dentro da pasta "leituras" do cofre.
+- Sem senha, quem tiver o SSD consegue ler as listas de arquivos e os
+  metadados (nenhuma imagem nem som sai das torres; é o mesmo que já está na
+  pasta BKP-THE-YOUTH de cada computador). A proteção é o SSD ficar com a
+  equipe.
+- Cofre criado com senha (v3.0 a v4.2): o computador que já usava aquele
+  cofre passa sozinho para o cofre sem senha, no mesmo SSD; os outros, com o
+  clique acima. Os arquivos cifrados de antes ficam no SSD como estavam: nada
+  é apagado. As leituras do computador entram de novo, agora sem cifra.
+- As leituras continuam também no computador que leu e continuam indo para a
+  nuvem sozinhas. O cofre é a cópia que junta tudo.
+- A pasta do cofre ("LEITOR DE HDs - COFRE DAS LEITURAS") fica fora da leitura
+  do SSD e fora das cópias. Não apague nem mexa nela. O leitor nunca apaga nada
+  nela; só cria arquivos novos.
+
+
+ONDE AS LEITURAS FICAM GUARDADAS
+Na pasta BKP-THE-YOUTH/leituras deste computador. Para a equipe toda guardar no
+mesmo lugar, dá para usar uma pasta do Google Drive ou do Dropbox: no pé da
+janela, clique em "trocar", cole o caminho da pasta e clique em "Usar".
+Ficam só no computador: a chave do robô e a ligação com a planilha. A chave dá
+acesso de edição à planilha, por isso não vai para a pasta compartilhada.
+Essa pasta é a fonte de tudo (o banco é refeito a partir dela). Na estação, o
+leitor guarda uma cópia dela nos discos internos marcados em Configurar >
+Banco de dados e estação.
+
+
+VERSÃO NOVA
+As versões são publicadas em https://github.com/the-youth-co/leitor-de-hds (até 02/12/2026 em
+https://github.com/michelvier/leitor-de-hds; da v2.14 em diante o leitor procura nos dois)
+Desde a v3.2, o leitor se atualiza sozinho no Mac e no Windows, também com ele
+aberto. Ao abrir e depois a cada hora, ele olha se saiu versão nova (desde a
+v5.0, "Procurar atualização", em Configurar, olha na hora). Se saiu:
+1. Baixa do próprio repositório e confere a impressão digital (SHA-256) do
+   arquivo, publicada junto com a versão. Arquivo que não confere não é
+   instalado: aparece só a faixa amarela com o link, como antes.
+2. Instala a nova ao lado da atual, com a versão no nome: no Mac, em
+   Aplicativos ("Leitor de HDs vX.Y"); no Windows instalado pelo instalador
+   (desde a v4.1), pelo instalador da versão nova, que o leitor guarda na
+   BKP-THE-YOUTH\instaladores e roda em silêncio (o atalho e Aplicativos
+   instalados passam a mostrar a versão nova); no programa solto do Windows,
+   na pasta do programa, se ela for a BKP-THE-YOUTH, e na BKP-THE-YOUTH se não
+   for. A antiga não é apagada.
+3. Troca quando o leitor está parado: sem leitura (nem em sequência), cópia,
+   arrumação, "levar" nem envio para a planilha, a nuvem, o banco ou o cofre,
+   e sem ninguém mexendo na janela há 10 minutos. A faixa amarela mostra "A vX.Y do
+   leitor já está instalada", com "Atualizar agora" (troca já, se o leitor
+   estiver parado) e "Segurar" (deixa para quando o leitor for aberto de novo).
+   Com cópias na janela, a troca espera o botão ou a próxima vez que o leitor
+   abrir, para o resumo delas não sumir.
+4. A antiga abre a nova e só fecha depois que a nova responde. A janela vai
+   sozinha para a versão nova, sem ninguém fechar nada. Com a janela fechada
+   (o leitor só no ícone perto do relógio), a troca acontece sem janela.
+Se a versão nova não abrir em 1 minuto, o leitor continua na atual e a faixa
+diz que ela falhou ("Tentar de novo" e "Baixar à mão"). A versão que falhou
+fica anotada em atualizacao.json, na BKP-THE-YOUTH, e não é tentada de novo
+sozinha.
+Abrir uma versão antiga (um atalho, o ícone do Dock) com uma mais nova
+instalada ao lado abre a mais nova. Abrir uma versão nova à mão com uma antiga
+aberta pede a vez à antiga; se ela estiver trabalhando (ou for anterior à
+v3.2), aparece um aviso para fechá-la antes.
+No Mac, desde a v4.1, uns minutos depois de a versão nova abrir, as anteriores
+saem da pasta Aplicativos para a pasta "Versoes antigas do Leitor de HDs.noindex",
+dentro da BKP-THE-YOUTH: fica um "Leitor de HDs" só no Launchpad e no Finder.
+Nada é apagado (só muda de pasta, no mesmo disco). Um ícone fixado no Dock de
+uma versão antiga continua abrindo o leitor: ele passa para a versão da pasta
+Aplicativos. Se quiser, tire o antigo do Dock e fixe o novo.
+Nos dois sistemas, as leituras, os códigos dos discos, a chave e a ligação com
+a planilha continuam.
+O Windows com versão anterior à v3.2 precisa instalar a versão nova uma vez à
+mão (veja COMO ABRIR); dela em diante, se atualiza sozinho.
+Para voltar a uma versão anterior: ela continua ao lado (o leitor não apaga
+nada) e na pasta versoes do GitHub.
+
+
+SE DER ERRADO
+- O disco não aparece na lista: veja se ele aparece no Explorador de Arquivos
+  (no Mac, no Finder). Se aparece lá e não na lista, marque "Mostrar também os
+  discos de dentro do computador".
+- A torre foi ligada e não foi lida sozinha: ela nunca foi lida neste sistema
+  (Mac ou Windows), ou a caixinha da leitura automática está desmarcada, ou há
+  outra leitura ou cópia em andamento. Leia à mão: o código já vem preenchido.
+- O Mac diz que a torre não pode ser ejetada porque o Leitor de HDs está
+  usando: há uma leitura dela em andamento (pode ser a automática). Espere
+  acabar ou clique em "Parar", e ejete de novo.
+- Disco formatado para Mac não abre no Windows. Se o Windows oferecer para
+  FORMATAR o disco, NÃO ACEITE: formatar apaga tudo.
+- "A lista de discos mudou depois que você marcou": um disco foi ligado ou
+  desligado nesse meio tempo. Confira e clique de novo.
+- O disco saiu no meio da leitura: veja SE O DISCO SAIR NO MEIO DA LEITURA.
+- "Metadados: N arquivos não abriram": o disco não saiu; foram esses arquivos
+  que não deram para ler. O resultado diz o primeiro e o motivo, e a lista de
+  todos fica no arquivo _coleta.zip, ao lado da leitura. O resto dos metadados
+  foi guardado e a lista de arquivos vale. Se o mesmo arquivo falhar de novo,
+  ele pode estar com defeito: "testar a leitura de cada arquivo" lê todos.
+- A linha do banco de dados não diz "em dia": veja O BANCO DE DADOS, NA JANELA.
+  A leitura está sempre guardada no computador.
+- "não está compartilhada com o robô": compartilhe a planilha com o e-mail do
+  robô (aparece na janela, com o botão "copiar") como Editor.
+- "Quota exceeded" ou "o Google limitou os pedidos": o leitor espera e tenta
+  de novo sozinho; se ainda assim não der, a leitura fica guardada.
+- A janela não abriu: depois de um minuto o leitor mostra um aviso com o
+  endereço. Copie esse endereço no navegador.
+
+
+SEGURANÇA DOS ARQUIVOS
+- Nos discos lidos, o leitor só lista as pastas e abre arquivos para ler: os
+  MHL, na leitura; os arquivos de apoio e o começo e o fim de cada mídia, na
+  coleta completa (desde a v3.0); cada arquivo, se você pedir o teste de
+  leitura; e os arquivos pedidos, na cópia para o SSD. O programa não tem nenhuma função de
+  apagar, mover, renomear, formatar, trocar data ou permissão de arquivo em
+  disco lido. Um teste automático confere isso a cada versão.
+- Ele só grava na pasta BKP-THE-YOUTH e na pasta de leituras que você escolher.
+  Recusa pasta que fique dentro de um disco externo, e o disco onde a pasta
+  de leituras está nunca aparece na lista para ser lido. As exceções: a cópia
+  de arquivos para um SSD (só cria arquivo novo), a cópia do banco e das
+  leituras em disco interno da estação e, desde a v3.0, o cofre das leituras
+  num SSD que você escolheu (só cria arquivo novo, dentro da pasta do cofre;
+  nunca numa torre). Desde a v4.3 o cofre não é cifrado: a proteção é o SSD
+  ficar com a equipe.
+- A única mudança de lugar que o leitor faz em disco é a arrumação da pasta de
+  um pedido, no SSD, a seu pedido e depois de mostrar o que vai mudar: só
+  dentro dessa pasta, sem escrever por cima e sem apagar. Nunca numa torre.
+- No próprio computador (desde a v4.1): no Mac, as versões antigas do próprio
+  leitor mudam da pasta Aplicativos para a BKP-THE-YOUTH, sem apagar; no
+  Windows instalado, o leitor roda o instalador da versão nova, baixado do
+  repositório e conferido pela impressão digital (SHA-256).
+- A leitura automática só lê torre reconhecida com certeza (o ID do volume, o
+  código e a capacidade têm de bater). Na dúvida, não lê.
+- Modo cortesia (desde a v4.2): para saber se o computador está parado e na
+  tomada, o leitor só consulta o sistema (no Mac, "ioreg" e "pmset -g batt",
+  que o teste automático de segurança permite só nesse arquivo). Não lê nem
+  grava nada nos discos para isso. A prioridade baixa vale para o próprio
+  leitor e volta ao normal quando a leitura automática acaba.
+- Disco marcado como pessoal num computador nunca é lido nele, de jeito nenhum
+  (desde a v4.0). Disco novo de 1 TB ou mais é perguntado antes.
+- Na leitura em sequência (desde a v2.13), o leitor lê também disco novo, mas a
+  leitura só é guardada e enviada depois que você confirma o número. Ele pode ejetar o
+  disco ao terminar (o mesmo que ejetar pelo Finder; nada é gravado nele) e
+  "Piscar" só lê. O teste automático de segurança permite, além das consultas
+  de sempre, só o "diskutil eject".
+- Manter acordado (desde a v5.0): enquanto lê ou copia, o leitor pede ao
+  sistema para o computador e os discos não adormecerem por falta de uso (e,
+  na leitura em sequência, para a tela não apagar). No
+  Mac, com o programa "caffeinate" do próprio macOS (o teste automático de
+  segurança permite só esse comando, só nesse arquivo); ele sai junto com o
+  leitor. Não lê nem grava nada nos discos e não muda ajuste do sistema.
+- Só entra no banco disco com código de torre (T) ou de SSD (W), e uma torre
+  nunca é destino de cópia (desde a v5.0).
+- A saúde do disco (desde a v5.4): o smartctl só pergunta ao disco o que ele
+  guarda sobre ele mesmo ("-j -a"; o teste automático de segurança permite só
+  esse comando, só num arquivo). A verificação do sistema de arquivos, no Mac,
+  é o "diskutil verifyVolume", só verificando, só na leitura pedida e só em
+  HFS+ e APFS; o leitor nunca interrompe a verificação no meio.
+- O único detalhe que o sistema do computador pode mudar sozinho ao ler é a
+  "data do último acesso" de um arquivo (em discos FAT/exFAT). O conteúdo, o
+  nome e a data de modificação não mudam.
+- Na planilha, o leitor só escreve o que está em "O QUE VAI PARA A PLANILHA".
+- Se o Windows oferecer para FORMATAR um disco, ou o Mac para "Inicializar",
+  isso vem do sistema, não do leitor. Não aceite.
+
+
+O QUE MUDOU EM CADA VERSÃO (da mais nova para a mais antiga)
+v5.6  Vários discos ao mesmo tempo; ler de novo uma torre que não mudou leva
+      segundos; verificação uma por vez, valendo por um dia; pen drive e
+      cartão fora da lista; capa por palpite de até 3 vídeos, fugindo do
+      clipe de câmera; atalhos no alto de Espaço.
+v5.5  A conta do Acervo no leitor, no lugar da chave do robô para o banco; o
+      leitor para de escrever na planilha da equipe; Torres, Saúde e Espaço
+      com o banco inteiro; o Tetris das torres, com as jogadas.
+v5.4  A saúde inteira de cada disco (SMART em toda leitura; verificação do
+      sistema de arquivos na leitura pedida, no Mac); Torres | SSDs; quadros
+      sem repetir o mesmo filme; no Mac, um aplicativo só, sempre, e a janela
+      sempre a do leitor; nenhuma leitura nova com menos de 10 GB livres.
+v5.3  Torres reconhecidas em qualquer computador; cadeado no código; a leitura
+      sozinha completa o que falta; Torres, Saúde, Comparar e Espaço.
+v5.2  Releitura que só abre o que mudou; filme pronto pelo export mais
+      recente e por palpite; capas enviadas ao banco de dados para o Acervo.
+v5.1  Quadros dos filmes prontos: 9 imagens de cada filme pronto, com capa e
+      alternativas, num "_quadros.zip" ao lado da leitura (nada na torre).
+v5.0  A Beta. A tela de todo dia mostra o banco de dados no lugar da planilha
+      (que continua recebendo as leituras, sem aparecer). Só disco com código
+      de torre ou de SSD é lido. O disco que sai no meio da leitura é esperado
+      por 30 minutos, e a leitura continua de onde parou; o que faltar, o leitor
+      completa sozinho depois. O computador não adormece enquanto o leitor
+      trabalha. Cada leitura guarda o tempo de cada etapa. "Procurar
+      atualização", "Conferir a ligação" e o botão do Acervo. O mutirão passa a
+      se chamar "Ler vários discos em sequência".
+v4.4  O leitor de fundo: fechar a janela não encerra o leitor. Ele fica num
+      ícone perto do relógio (a bandeja, no Windows; a barra de menus, no Mac)
+      e segue lendo as torres; o menu do ícone diz o que ele está fazendo e tem
+      "Abrir o Leitor de HDs" e "Fechar o leitor", que pergunta antes se algo
+      pararia no meio.
+v4.3  O cofre das leituras deixa de ter senha: cada leitura vai como está,
+      com a impressão digital (SHA-256) de cada arquivo, e o cofre antigo
+      passa sozinho, sem apagar nada. A janela fica com bem menos texto: as
+      explicações vão para o "?" ao lado de cada parte.
+v4.2  Modo cortesia: fora da estação, o leitor só lê sozinho com ninguém usando
+      o computador (2 minutos sem mouse e teclado) e com prioridade baixa; a
+      janela mostra a torre que espera, com "Ler agora". "Dedicado ao leitor"
+      para um computador que fica para o leitor, e "Pausar" por 1 hora ou até
+      as 7h. Jobs das torres, Catálogo e Etiquetas saem da coluna da esquerda
+      e vão para Configurar (a engrenagem), junto com a Aparência.
+v4.1  O leitor vira um aplicativo como os outros. Windows: instalador (menu
+      Iniciar, Aplicativos instalados, desinstalar sem mexer na BKP-THE-YOUTH),
+      e as versões novas vêm por ele. Mac: as versões antigas saem da pasta
+      Aplicativos para uma pasta na BKP-THE-YOUTH, para ficar um ícone só.
+v4.0  Visual novo: Etiqueta (padrão) e Simples, em claro, escuro ou automático,
+      com a letra Inter dentro do programa. Leitura segura em qualquer
+      computador: disco novo de 1 TB ou mais é perguntado antes de qualquer
+      leitura, com o código sugerido; disco pessoal nunca é lido, nem à mão,
+      nem sozinho, nem na leitura em sequência.
+v3.2  Atualização sozinha no Mac e no Windows, também com o leitor aberto: baixa,
+      confere a impressão digital (SHA-256), instala ao lado e troca quando o
+      leitor está parado, com "Atualizar agora" e "Segurar". A versão antiga só
+      fecha depois que a nova responde; versão que não abre fica anotada e o
+      leitor continua. Abrir uma versão antiga abre a mais nova instalada.
+v3.1  Metadados completos: duração, fps, quadros, timecode inicial, resolução e
+      codec de cada mídia (e das sequências de quadros), com as horas de vídeo
+      de cada disco. A coleta guarda também o timecode dos .mov, o índice e os
+      metadados do primeiro quadro do MXF, os quadros do R3D, o bloco de
+      metadados inteiro das fotos RAW e do DNG (sem a imagem), o cabeçalho
+      inteiro do EXR, do DPX e do CINE, e os arquivos XMP. Boletins e
+      relatórios em PDF, HTML, ODT e ODS viram texto, sem dado pessoal.
+v3.0  Coleta completa: na leitura à mão e no mutirão, o leitor guarda também os
+      arquivos de apoio (sem dado pessoal), o cabeçalho compacto e a impressão
+      rápida de cada mídia, as sequências de quadros, o conteúdo dos .tar e
+      .zip e a data de chegada no disco. Cofre das leituras: as leituras de
+      todos os computadores, cifradas, num SSD. A ida automática para a nuvem
+      continua igual.
+v2.16 A nuvem: cada computador manda sozinho as suas leituras para o banco da
+      produtora na nuvem, da mais antiga para a mais nova, assinadas com a
+      chave do robô. Ver "A NUVEM".
+v2.15 Cópia para SSD no Mac: torre que sai no meio da cópia vira um aviso só e o
+      que faltou fica para "Continuar a entrega"; um arquivo com erro não derruba
+      o lote inteiro; erros -36 e -1700 do Finder explicados.
+v2.14 Mudança para a organização da The Youth no GitHub (the-youth-co): o leitor
+      procura versão nova primeiro lá e depois no endereço antigo, e aceita os dois.
+      Nenhuma função nova.
+v2.13 Mutirão de leitura: cada disco ligado é lido sozinho, vários ao mesmo
+      tempo, com o número dado antes, durante ou depois; painel grande com o
+      próximo passo; a planilha só recebe depois da confirmação; ejeta ao
+      terminar. Sem limite de T999 e W99.
+v2.12 "Continuar a entrega": a lista inteira da entrega fica no SSD e as torres
+      entram uma de cada vez, com uma tabela por torre antes de copiar; o que
+      é de uma torre não vem de outra. Torre ou SSD novo ganha a linha na
+      planilha sozinho.
+v2.11 A cópia mostra os arquivos um por um (antes e durante); cada arquivo
+      marcado vem só da torre marcada.
+v2.10 "Continuar pelo relatório": refaz uma cópia que parou, com os marcados à
+      mão, a partir do relatório que ficou no SSD.
+v2.9  "Levar para outro computador": listas, planilha, regras do bruto e
+      cópias num SSD pessoal; no outro computador, um clique para trazer.
+v2.8  O botão "Este computador é a estação" sumiu da janela. Trocar a estação
+      ficou escondido e pede confirmação (ESTACAO).
+      O cartão de cada cópia mostra o SSD e a pasta de destino.
+v2.7  Correção: "Onde procurar" e as pastas do job não achavam a torre cujo
+      volume se chama só com o número (a T075, com o volume "75"). Por isso
+      a v2.5 e a v2.6 deixavam de fora o que só estava nessas torres.
+v2.6  Os jobs da aba JOBS aparecem na coluna PROJETOS da COLD TORRES, um por
+      linha (texto escrito à mão nunca é apagado); ANO e TB vazios são
+      preenchidos. Nos SSDs: STATUS LIVRE mesmo se estava EM USO, TB medido e
+      as colunas ESPAÇO LIVRE e ÚLTIMA LEITURA.
+v2.5  Procurar e copiar só procura nas pastas do job do pedido: arquivo de
+      mesmo nome em outro job nunca entra. TO COLOR e CONSOLIDATED passam a
+      ser "nunca é bruto". Linha com o caminho de um bruto de nome repetido
+      (C0038.MP4) leva o arquivo desse caminho.
+v2.4  Árvore de pastas com caixinhas em Procurar e copiar: o pedido marca o
+      bruto sozinho e você confere por dentro das pastas, marca e desmarca
+      antes de copiar. Sem pedido, o lote pode ser montado só pelas caixinhas.
+v2.3  Procurar e copiar acha o bruto de cada clipe do pedido (o original de
+      câmera), e não a mídia do Avid com o mesmo nome. A cópia mantém as
+      pastas da torre. Entrega em mais de um SSD. Conferência pelo bruto e
+      arrumação da pasta de um pedido já copiado.
+v2.2  Na estação, cópia de todas as leituras nos discos internos, junto da
+      cópia do banco.
+v2.1  Leitura automática das torres já lidas, quando são ligadas. A lista de
+      discos se atualiza sozinha. Cada leitura mostra o que mudou desde a
+      anterior e avisa quando um arquivo sai de uma torre. Na estação, fechar
+      a janela não encerra o leitor.
+v2.0  Leitura completa (data de criação, pastas vazias, atalhos, lista inteira
+      de erros, computador e duração, USB no Mac, hashes dos arquivos MHL) e
+      banco de dados com histórico (catalogo_v2.sqlite).
+v1.10 Jobs das torres: o ano da pasta já vem preenchido; botão "acrescentar".
+v1.9  Várias cópias para SSD ao mesmo tempo.
+v1.7  Cópia de todas as versões diferentes de cada nome.
+v1.6  A cópia olha o que já está no SSD; troca de versão mais leve.
+v1.5  Leituras de qualquer computador chegam ao banco da estação.
+v1.4  Na cópia, vale a versão mais pesada.
+v1.3  Conferir o que já está na pasta do SSD.
+v1.2  O caminho pedido escolhe a versão quando o nome se repete.
+v1.1  O banco fica só na estação, com cópias nos discos internos.
+v1.0  Janela própria no Mac, banco de dados, Catálogo e Etiquetas.
+v0.32 No Mac, a cópia para o SSD é feita pelo Finder.
+v0.30 Índice de arquivos na nuvem.
+v0.29 No Mac, o leitor se atualiza sozinho ao abrir.
+v0.28 Lista de todos os arquivos de cada disco e busca por nome.
+v0.20 Leituras guardadas vão depois para a planilha; Mac antigo (10.13).
+v0.19 Leitura rápida (só nomes, tamanhos e datas); teste de leitura opcional.
+
+
+COMPONENTES DE TERCEIROS
+O leitor é escrito em Go e usa, compilados dentro dele:
+- a biblioteca padrão do Go, Copyright (c) 2009 The Go Authors (licença BSD
+  de 3 cláusulas, abaixo);
+- desde a v3.1, a leitura de PDF github.com/ledongthuc/pdf, derivada do
+  rsc.io/pdf, Copyright (c) 2009 The Go Authors (licença BSD de 3 cláusulas,
+  abaixo; uma cópia fixa do código fica dentro do leitor);
+- o SQLite em Go (modernc.org/sqlite), Copyright (c) 2017 The Sqlite Authors
+  (licença BSD de 3 cláusulas), e o purego (github.com/ebitengine/purego,
+  licença Apache 2.0);
+- desde a v4.0, a letra Inter (Inter Variable, só o recorte latino, do pacote
+  @fontsource-variable/inter 5.1.1), Copyright 2016 The Inter Project Authors
+  (https://github.com/rsms/inter), licença SIL Open Font License 1.1. O texto
+  inteiro da licença vem no kit, em LICENCA_DA_LETRA_INTER.txt;
+- desde a v4.1, o instalador do Windows é feito com o NSIS (Nullsoft Scriptable
+  Install System, https://nsis.sourceforge.io), licença zlib/libpng;
+- desde a v5.1, fora do leitor e baixado à parte: o FFmpeg 6.0
+  (https://ffmpeg.org), nas compilações de evermeet.cx (Mac Intel),
+  osxexperts.net (Mac Apple) e gyan.dev (Windows), reunidas pelo pacote
+  ffmpeg-static b6.0 (https://github.com/eugeneware/ffmpeg-static). Licença
+  GNU GPL versão 3; o código-fonte é o do FFmpeg 6.0, em
+  https://ffmpeg.org/releases/ffmpeg-6.0.tar.xz. A licença e a descrição de
+  cada compilação ficam ao lado dos arquivos, em ferramentas/ffmpeg-6.0 do
+  repositório dos programas.
+
+Licença BSD de 3 cláusulas (o texto em inglês é o que vale):
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+   * Redistributions of source code must retain the above copyright notice,
+     this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in the
+     documentation and/or other materials provided with the distribution.
+   * Neither the name of Google Inc. nor the names of its contributors may be
+     used to endorse or promote products derived from this software without
+     specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
