@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.17 em diante, a tela Ler discos é uma lista só: cada disco ligado aparece uma vez, num cartão, com o que está acontecendo com ele. Há um botão só para ler ("Ler todos", ou "Ler os marcados" quando há disco marcado) e a chave "ler sozinho o que eu ligar", que é a antiga leitura em sequência. O X de cada cartão tira da tela a leitura que já acabou, e os discos já lidos e desligados somem sozinhos depois de 2 minutos; a leitura continua guardada e aparece no Histórico. O resultado de cada leitura é uma linha, com o resto em "detalhes".
+
 Da v5.16 em diante, "Procurar e copiar" se chama Collect: a tela começa pelas pastas de todas as torres, em colunas lado a lado, sem precisar ligar nenhuma (com a conta do Acervo, aparecem também as torres que o computador nunca leu, pelo banco de dados). Há filtros por job, ano, torres ligadas e sem mídia derivada, e uma barra fixa diz quanto está marcado e de que torres sai. O pedido por texto fica recolhido. Arquivo de nome repetido não é mais escolhido pelo leitor: os candidatos aparecem lado a lado, com miniatura, e só vai o que a pessoa apontar. Os jobs das pastas podem ser anotados sem a torre ligada, com um palpite do job e do ano (sem ano: S/A).
 
 Da v5.15 em diante, a leitura pedida (à mão ou em sequência) roda sempre na velocidade máxima, mesmo com uma torre sendo lida sozinha ao mesmo tempo; as duas formas de ler dividem as vagas, e quantos discos ao mesmo tempo (de 1 a 8) é escolhido ao lado dos botões. O código do disco pode ser dado durante a leitura, e o job de cada pasta pode ser anotado para o Acervo. Ejetar confere que o disco saiu mesmo. Continua só lendo.
@@ -55,15 +57,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.16 (Beta)**
+Última versão: **v5.17 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.16 (Windows).exe](versoes/v5.16/Instalar%20Leitor%20de%20HDs%20v5.16%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.16](versoes/v5.16))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.16 (Mac).zip](versoes/v5.16/Leitor%20de%20HDs%20v5.16%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.16 (Mac com chip Apple).zip](versoes/v5.16/Leitor%20de%20HDs%20v5.16%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.17 (Windows).exe](versoes/v5.17/Instalar%20Leitor%20de%20HDs%20v5.17%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.17](versoes/v5.17))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.17 (Mac).zip](versoes/v5.17/Leitor%20de%20HDs%20v5.17%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.17 (Mac com chip Apple).zip](versoes/v5.17/Leitor%20de%20HDs%20v5.17%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.16](versoes/v5.16)):
+Textos da versão, na mesma pasta ([versoes/v5.17](versoes/v5.17)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
