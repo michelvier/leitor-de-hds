@@ -17,6 +17,12 @@ O QUE MUDOU NA v6.1 (Beta)
 - Cada disco tem um estado só, e o verde é só do "Pronta: pode desligar".
   "Guardada" não é mais verde: a torre ainda pode estar fazendo as
   miniaturas. No Windows, as miniaturas aparecem no cartão também.
+- Etiquetas (Configurar > Etiquetas): a etiqueta com o número de cada
+  disco, no modelo certo de cada tipo: a faixa larga para o HD numa case
+  (T069 a T073, T075, T076 e os HDs sem caixa própria), o retângulo para
+  LaCie, Seagate e HDs externos em geral, e o selo redondo para os SSDs.
+  Escreva "69-73, 75, W6": o leitor escolhe o modelo pelo HD e mostra a
+  escolha antes de gerar. O atalho "etiqueta" em Torres já preenche.
 
 O QUE MUDOU NA v6.0 (Beta)
 Uma ligada por torre: ligou, o leitor faz tudo o que falta dela e diz
