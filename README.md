@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v6.0 em diante, uma ligada por torre resolve tudo: o leitor lê todos os discos ligados ao mesmo tempo (sem escolher quantos), e cada cartão termina em "Completa: pode desligar" quando a torre tem a lista, os metadados e as miniaturas. A leitura pode ser pausada e continua de onde parou, também depois de atualizar o leitor no meio dela. "Ler sozinho o que eu ligar" fica ligado entre uma abertura e outra, e torre que já está em dia não é relida só por ser ligada. O código escrito no campo do disco fica guardado. Há estimativa de tempo em cada etapa e por torre, e "Faltam ler" ganhou filtro por formato, ordem pela versão da leitura e o desenho do tipo de caixa do HD. As fotos RAW também ganham miniatura.
+
 Da v5.20 em diante, o Windows reconhece com certeza as torres em exFAT já lidas no Mac (e o Mac, as lidas no Windows), sem pedir o código de novo; o quadro "Disco novo" não fica mais na tela para o disco que já está sendo lido ou já foi lido; o disco "na fila" não fica parado com vaga sobrando; e a torre que espera as miniaturas só é ejetada quando elas acabam.
 
 Da v5.19 em diante, as miniaturas dos arquivos são feitas durante a leitura: depois de guardar a lista e os metadados, a torre fica ligada fazendo uma imagem bem pequena (160 por 90 pontos, só o quadro-chave do vídeo) de cada vídeo, sequência e foto, e só então é ejetada; o cartão mostra quanto falta e tem "pular as miniaturas". Várias torres fazem as suas ao mesmo tempo. Elas vão para o banco em folhas de contato (as de uma pasta juntas, até 100 por imagem), e o que está em sigilo continua só no computador. No Windows, "Faltam ler" abre só com as torres que ele consegue ler (exFAT); as de formato de Mac ficam num link à parte, e nos Macs as torres em exFAT levam "também no Windows".
@@ -63,15 +65,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.20 (Beta)**
+Última versão: **v6.0 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.20 (Windows).exe](versoes/v5.20/Instalar%20Leitor%20de%20HDs%20v5.20%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.20](versoes/v5.20))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.20 (Mac).zip](versoes/v5.20/Leitor%20de%20HDs%20v5.20%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.20 (Mac com chip Apple).zip](versoes/v5.20/Leitor%20de%20HDs%20v5.20%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v6.0 (Windows).exe](versoes/v6.0/Instalar%20Leitor%20de%20HDs%20v6.0%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v6.0](versoes/v6.0))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v6.0 (Mac).zip](versoes/v6.0/Leitor%20de%20HDs%20v6.0%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v6.0 (Mac com chip Apple).zip](versoes/v6.0/Leitor%20de%20HDs%20v6.0%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.20](versoes/v5.20)):
+Textos da versão, na mesma pasta ([versoes/v6.0](versoes/v6.0)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
