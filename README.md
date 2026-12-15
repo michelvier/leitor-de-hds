@@ -11,6 +11,8 @@ Para isso ele só lê os arquivos das leituras, no próprio computador.
 
 Da v3.0 em diante, na leitura feita à mão e na leitura em sequência, ele também abre o começo de alguns arquivos do disco (relatórios, listas de mídia, cabeçalhos dos vídeos, sons e fotos) para o catálogo. Continua só lendo: nada é gravado no disco lido.
 
+Da v5.20 em diante, o Windows reconhece com certeza as torres em exFAT já lidas no Mac (e o Mac, as lidas no Windows), sem pedir o código de novo; o quadro "Disco novo" não fica mais na tela para o disco que já está sendo lido ou já foi lido; o disco "na fila" não fica parado com vaga sobrando; e a torre que espera as miniaturas só é ejetada quando elas acabam.
+
 Da v5.19 em diante, as miniaturas dos arquivos são feitas durante a leitura: depois de guardar a lista e os metadados, a torre fica ligada fazendo uma imagem bem pequena (160 por 90 pontos, só o quadro-chave do vídeo) de cada vídeo, sequência e foto, e só então é ejetada; o cartão mostra quanto falta e tem "pular as miniaturas". Várias torres fazem as suas ao mesmo tempo. Elas vão para o banco em folhas de contato (as de uma pasta juntas, até 100 por imagem), e o que está em sigilo continua só no computador. No Windows, "Faltam ler" abre só com as torres que ele consegue ler (exFAT); as de formato de Mac ficam num link à parte, e nos Macs as torres em exFAT levam "também no Windows".
 
 Da v5.18 em diante, "Faltam ler" separa as torres pelo que falta na leitura mais nova de cada uma (nunca lida, sem a lista de arquivos, sem os metadados das mídias, metadados de antes da v5.10, leitura cortada), com a lista vinda do banco de dados; a data passa a ser um filtro a mais. O cartão do disco ligado diz se a leitura está em dia, e "Ler todos" lê primeiro as desatualizadas. Os cartões de Ler discos somem sozinhos com o tempo, também os que têm aviso ou erro; só fica o que se perderia.
@@ -61,15 +63,15 @@ Este repositório tem só as versões prontas do programa. Nada da planilha, das
 
 ## Baixar
 
-Última versão: **v5.19 (Beta)**
+Última versão: **v5.20 (Beta)**
 
-- Windows 10 ou 11: [Instalar Leitor de HDs v5.19 (Windows).exe](versoes/v5.19/Instalar%20Leitor%20de%20HDs%20v5.19%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.19](versoes/v5.19))
-- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.19 (Mac).zip](versoes/v5.19/Leitor%20de%20HDs%20v5.19%20(Mac).zip)
-- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.19 (Mac com chip Apple).zip](versoes/v5.19/Leitor%20de%20HDs%20v5.19%20(Mac%20com%20chip%20Apple).zip)
+- Windows 10 ou 11: [Instalar Leitor de HDs v5.20 (Windows).exe](versoes/v5.20/Instalar%20Leitor%20de%20HDs%20v5.20%20(Windows).exe) (o instalador; o programa solto, sem instalador, continua em [versoes/v5.20](versoes/v5.20))
+- Mac (macOS 10.13 High Sierra ou mais novo): [Leitor de HDs v5.20 (Mac).zip](versoes/v5.20/Leitor%20de%20HDs%20v5.20%20(Mac).zip)
+- Mac com chip Apple (M1 em diante), opcional: [Leitor de HDs v5.20 (Mac com chip Apple).zip](versoes/v5.20/Leitor%20de%20HDs%20v5.20%20(Mac%20com%20chip%20Apple).zip)
 
 Clique no arquivo e depois em "Download" (ou no ícone de baixar, à direita).
 
-Textos da versão, na mesma pasta ([versoes/v5.19](versoes/v5.19)):
+Textos da versão, na mesma pasta ([versoes/v5.20](versoes/v5.20)):
 
 - `LEIA-ME`: como instalar, usar e desinstalar, o que mudou na Beta e em cada versão
 - `INSTALAR_NO_MAC`: instalação passo a passo
