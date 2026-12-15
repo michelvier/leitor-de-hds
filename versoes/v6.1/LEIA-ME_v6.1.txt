@@ -10,7 +10,13 @@ O ÍCONE PERTO DO RELÓGIO).
 O QUE MUDOU NA v6.1 (Beta)
 - Enquanto as miniaturas são feitas, o cartão mostra a torre ainda lendo
   ("lendo · faltam as miniaturas"), com a barra, quanto falta e "Não
-  desligue". O verde de "guardada" só aparece quando tudo acabou.
+  desligue".
+- No alto da lista de discos, um resumo: "Pode desligar: T056, T053",
+  "Não desligue" (o que ainda lê ou faz miniaturas, com o tempo que
+  falta) e "Precisam de você" (falta o código ou confirmar o número).
+- Cada disco tem um estado só, e o verde é só do "Pronta: pode desligar".
+  "Guardada" não é mais verde: a torre ainda pode estar fazendo as
+  miniaturas. No Windows, as miniaturas aparecem no cartão também.
 
 O QUE MUDOU NA v6.0 (Beta)
 Uma ligada por torre: ligou, o leitor faz tudo o que falta dela e diz
