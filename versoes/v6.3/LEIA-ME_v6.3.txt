@@ -24,6 +24,9 @@ O QUE MUDOU NA v6.3 (Beta)
   arquivos: a leitura para, fica por completar e a torre continua em
   "Faltam ler". Confira o cabo e a energia e leia de novo. As miniaturas
   que não saíram por isso voltam a faltar.
+- A torre lida e guardada que o leitor só reconhecia pelo nome do volume
+  ficava "conferindo se falta algo (as miniaturas)" para sempre. Agora
+  ela faz as miniaturas pelo código da leitura.
 
 O QUE MUDOU NA v6.2 (Beta)
 - A torre que faz as miniaturas sozinha (sem uma leitura pedida na tela)

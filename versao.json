@@ -6,15 +6,15 @@
   "windows_instalador": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/v6.3/Instalar%20Leitor%20de%20HDs%20v6.3%20(Windows).exe",
   "pagina": "https://github.com/michelvier/leitor-de-hds",
   "sha256": {
-    "windows": "d34b893e1504ade109c71ff7f639c65fecf1fb368164eee1e848082450ce97e8",
-    "mac": "4750ad632c713cd8c1a53522d8db7353036b3c4dce923b9a1fbc57c39a458e14",
-    "mac_apple": "4eda543c91fa17b7d8cc3dc6e2319cc9df6c46650031576499ec0fd29e908856",
-    "windows_instalador": "3f5dd9df63b31f8def24a63a868ff63b07ce8ffa412c75893f51ad72d092ada0"
+    "windows": "c38f6e697f913c3a7b87cc44fc22e06f73acd1012dee7f69a891ac0b74216b4c",
+    "mac": "a0d78621bd7725f8aa92958f27c7d47656079e2b15f94e4b1e4b61b779f0b670",
+    "mac_apple": "c54da3579e397649319f42e1e0140fb76502bf6e7598c7a7a5200cd3023ef43a",
+    "windows_instalador": "c18266f797f8af832c3e3f96893ec91fe631a2feba6066f1298e5dcbe53c3351"
   },
   "tamanho": {
-    "windows": 21736960,
-    "mac": 11931660,
-    "mac_apple": 11501070,
-    "windows_instalador": 10970827
+    "windows": 21734912,
+    "mac": 11932172,
+    "mac_apple": 11501520,
+    "windows_instalador": 10974220
   }
 }
