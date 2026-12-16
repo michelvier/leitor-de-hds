@@ -1,0 +1,8 @@
+{
+  "versao": "0.2",
+  "windows": "https://github.com/michelvier/leitor-de-hds/raw/main/versoes/leitor-mac/v0.2/Leitor%20Mac%20v0.2.exe",
+  "sha256": "8855a138356265a73151410c476209441d795a1ceada940fa363e2a7820f88f5",
+  "tamanho": 9381888,
+  "leia_me": "https://github.com/michelvier/leitor-de-hds/blob/main/versoes/leitor-mac/v0.2/LEIA-ME%20Leitor%20Mac%20v0.2.txt",
+  "codigo": "https://github.com/michelvier/bkp-theyouth/tree/leitor-mac-v0.2/leitor-mac"
+}

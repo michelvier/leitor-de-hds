@@ -1,0 +1,43 @@
+LEITOR MAC v0.2
+Os HDs formatados no Mac (Mac OS Expandido / HFS+ e APFS) no Windows, só para leitura.
+
+O QUE ELE FAZ
+- Cada HD de Mac ligado no PC aparece como uma unidade (de Z: para trás), como um HD comum, no Explorer e no
+  Leitor de HDs.
+- Só leitura: nada é gravado, apagado ou mudado no HD de Mac. Gravar ou apagar dá erro.
+- Os nomes, as datas, os tamanhos e o ID do volume saem exatamente como o Mac mostra. Por isso a leitura de uma
+  torre no Windows é igual à leitura dela num Mac, e o Leitor de HDs reconhece a torre nos dois.
+- Quando o HD é desligado, a unidade sai sozinha.
+
+INSTALAR (uma vez por PC)
+1. Abra o "Leitor Mac v0.2.exe" com dois cliques e permita como administrador.
+2. Digite I e Enter. Ele instala o WinFsp (o componente gratuito do Windows que deixa um programa criar uma
+   unidade; vai junto, dentro do Leitor Mac) e o serviço "Leitor Mac", que fica rodando sozinho.
+3. Pronto. Ligue os HDs de Mac.
+Quando o Windows perguntar se quer formatar um HD de Mac, clique em CANCELAR.
+
+ATUALIZAÇÕES
+O serviço procura versão nova no GitHub (michelvier/leitor-de-hds, leitor-mac.json) a cada 6 horas e só se
+atualiza quando nenhum HD de Mac está ligado, para nunca cortar uma leitura no meio. A impressão digital (sha256)
+do arquivo baixado é conferida antes de instalar.
+
+O QUE AINDA FICA DE FORA
+- Volume APFS criptografado (FileVault), Fusion e o volume de sistema de um Mac: aparecem como "não montado".
+- O Leitor Mac não verifica o sistema de arquivos (o "Primeiros Socorros" do Mac).
+
+OUTRAS FUNÇÕES (no menu do programa)
+1 Ver as pastas de um volume · 2 Conferir com a leitura de um Mac (o _arquivos.tsv.gz do Leitor de HDs) ·
+3 Copiar uma pasta para o PC · 4 Catálogo completo · D Tirar o Leitor Mac do PC.
+O registro do que o serviço fez fica em C:\ProgramData\Leitor Mac\registro.txt.
+
+TESTES DESTA VERSÃO
+- 5 volumes feitos num Mac (macOS 15): HFS+, HFS+ sem journal, HFS+ que diferencia maiúsculas, APFS e APFS que
+  diferencia maiúsculas; ~6.100 arquivos cada, com nomes que o Windows não aceita (: * ? " < > | \), acentos,
+  6.000 arquivos numa pasta, 45 níveis de pastas, elos, atalhos, arquivo esparso, arquivos fragmentados e os três
+  tipos de compressão do Mac. Conferidos arquivo por arquivo com o catálogo do próprio Mac: caminho, tamanho,
+  data (em nanossegundos), criação e conteúdo; UUID, formato e espaço livre do volume.
+- Num Windows de verdade (GitHub Actions): instalação, os HDs montados sozinhos, a conferência de cada unidade, o
+  Leitor de HDs lendo as torres igual ao Mac, gravar e apagar recusados, e as unidades saindo com o HD.
+
+Código: github.com/michelvier/bkp-theyouth (pasta leitor-mac). Licença MIT. WinFsp 2.1 (Bill Zissimopoulos,
+GPLv3 com exceção para software livre).
